@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Her yolculuğun rehberlik bulduğu yer. Nashik ve Trimbakeshwar'daki Simhastha Kumbh Mela 2027'nin geleneklerini, kutsal mekânlarını ve zamansız maneviyatını keşfedin."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Eksiksiz Kumbh Rehberiniz",
+    "tagline": "Her yolculuğun rehberlik bulduğu yer.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Maharaştra, Hindistan"
+  },
+  "a11y": {
+    "skipToContent": "Ana içeriğe geç",
+    "mainNav": "Ana gezinme",
+    "mobileNav": "Mobil gezinme",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "scrollToExplore": "Kumbh deneyimini keşfetmek için kaydırın",
+    "languageSelector": "Dil seçin",
+    "languageList": "Mevcut diller",
+    "selectedLanguage": "Seçili dil",
+    "socialLinks": "Sosyal medya",
+    "footerNav": "Alt bilgi gezinmesi",
+    "breadcrumb": "Sayfa yolu"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "discover": "Keşfet",
+    "experiences": "Deneyimler",
+    "planYourVisit": "Planla",
+    "volunteer": "Gönüllü Ol",
+    "partners": "Ortaklar",
+    "about": "Hakkımızda",
+    "cta": "Yolculuğu Planla"
+  },
+  "language": {
+    "menuTitle": "Dil seçin",
+    "searchLabel": "Dil ara",
+    "searchPlaceholder": "Ada göre ara",
+    "clearSearch": "Aramayı temizle",
+    "closeLabel": "Dil seçiciyi kapat",
+    "noResults": "Eşleşen dil bulunamadı.",
+    "footerLabel": "Dil"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Maharaştra, Hindistan",
+    "title": "İnancın sonsuzlukla buluştuğu yer.",
+    "description": "İnsanlığın olağanüstü manevi buluşmasını keşfedin. Simhastha Kumbh'un geleneklerini, kültürünü ve zamansız maneviyatını deneyimleyin.",
+    "primaryCta": "Deneyimi keşfet",
+    "secondaryCta": "Yolculuğu planla",
+    "imageAlt": "Hindistan'ın Nashik kentinde Godavari nehrinin tarihi basamakları ve tapınak kuleleri üzerinde parlayan altın şafak ışığı ve yağ kandilleri"
+  },
+  "experience": {
+    "eyebrow": "Kumbh'u Yaşa",
+    "title": "Bir buluşmadan fazlası. Zamansız bir deneyim.",
+    "subtitle": "Kutsal Godavari kıyısındaki yüzyıllık adanmışlıktan beslenen Simhastha Kumbh, dünyanın dört bir yanından gezginleri yaşayan mirasa davet ediyor.",
+    "exploreCta": "Keşfet",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Kutsal sular",
+        "title": "Kutsal ghatlar",
+        "description": "Şafak ritüellerinin, dingin tefekkürün ve kutsal banyo geleneklerinin kuşakları buluşturduğu Godavari'nin sakin sularına taş basamaklardan inin.",
+        "imageAlt": "Sabah ışığıyla aydınlanan eski köşklerle çevrili dingin zümrüt tapınak sularına inen simetrik taş basamaklar"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Kadim silsileler",
+        "title": "Akhadas",
+        "description": "Hindistan'ın kadim manastır düzenleri ve manevi topluluklarıyla tanışın. Disiplinli geleneklere ve felsefi sohbetlere tanıklık edin.",
+        "imageAlt": "Safran renkli cüppeli manevi zahitler pirinç kaplar ve kadife çiçeği çelenkleriyle güneşli tapınak avlusunda huzurla yürüyor"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Miras ve misafirperverlik",
+        "title": "Yaşayan kültür",
+        "description": "Akşam aarti ezgileri ve klasik müzikten çiçek sunularına, yöresel lezzetlere ve tapınak zanaatına kadar Maharaştra'nın sıcaklığını hissedin.",
+        "imageAlt": "Kutsal bir banyan ağacının gölgesinde yanan pirinç lambalar ve çiçek çelenkleriyle tarihi tapınak avlusu"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Nashik ve Trimbakeshwar'ı Keşfet",
+    "title": "Kutsal toprakları keşfedin.",
+    "subtitle": "Simhastha Kumbh'un manevi coğrafyasını şekillendiren beş saygın mabet ve nehir kıyısı noktası.",
+    "cardCta": "Mekânı keşfet",
+    "sectionCta": "Tüm destinasyonlar",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Nashik Nehir Kıyısı",
+        "description": "Nashik'te Godavari'nin manevi kalbi; zamansız banyo ritüelleri ve şafak ile gün batımı dualarıyla saygı görür.",
+        "imageAlt": "Sakin suda yansıyan tapınak kuleleriyle kutsal Ramkund kıyılarında altın gün doğumu panoraması"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Brahmagiri Etekleri",
+        "description": "Sisli Sahyadri zirveleri önünde oyma siyah bazalttan inşa edilmiş, Hindistan'ın on iki kutsal Jyotirlinga'sından biri.",
+        "imageAlt": "Sabah sisi içindeki yeşil Sahyadri dağları önünde Trimbakeshwar tapınağının oyma siyah bazalt kuleleri"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Eski Nashik",
+        "description": "Kutsal banyan ağaçlarının gölgesinde, Ramayana ile bağlantılı tapınaklar ve taş avlularla dolu huzurlu tarihi semt.",
+        "imageAlt": "Panchavati'de kadife çiçekleri ve pirinç lambalarla süslü tapınak sütunlarını gölgeleyen yaşlı banyan ağacı"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Oyma revaklarla çevrili sakin basamaklı kutsal havuz; Godavari nehrinin simgesel kaynağı olarak onurlandırılır.",
+        "imageAlt": "Oyma bazalt basamaklar ve geleneksel köşklerle çevrili Kushavarta Kund'un sakin yeşil suyu"
+      },
+      "godavari": {
+        "name": "Godavari Ghatları",
+        "location": "Nashik",
+        "description": "Antik tapınakları, canlı çiçek sunularını ve akşam aarti ışıklarını buluşturan kilometrelerce tarihi kıyı basamağı.",
+        "imageAlt": "Koyu indigo suda yüzen yüzlerce sıcak toprak kandille aydınlanan Godavari ghatlarının alacakaranlık görünümü"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Ziyaretinizi Planlayın",
+    "title": "Yolculuğunuz burada başlıyor.",
+    "subtitle": "Yerli ve yabancı ziyaretçilerin sakin biçimde hazırlanıp güvenle seyahat etmeleri için tasarlanmış dört adımlı yol.",
+    "cta": "Planlamaya başla",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Yolculuğu hazırlayın",
+        "description": "Gelmeden önce yerel adabı, bavul önerilerini ve bölgesel yönlendirmeyi öğrenin."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Konaklama bulun",
+        "description": "Nashik ve Trimbakeshwar genelindeki semtleri ve konaklama seçeneklerini keşfedin."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Kumbh'u keşfedin",
+        "description": "Özenle seçilmiş yürüyüş rotalarıyla kutsal ghatları, tapınakları ve kültür alanlarını gezin."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Destek alın",
+        "description": "İhtiyaç duyduğunuzda ziyaretçi rehberliğine, erişilebilirlik bilgilerine ve destek hatlarına ulaşın."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Olağanüstü bir şeyin parçası olun.",
+    "description": "Kumbh'un ruhunu keşfedin, gelenekleriyle bağ kurun ve unutulmaz bir yolculuğa çıkın.",
+    "button": "Kumbh yolculuğunu planla",
+    "imageAlt": "Mor alacakaranlıkta yüzlerce yüzen kandille aydınlanan Godavari nehrinin huzurlu akşam panoraması"
+  },
+  "footer": {
+    "description": "Her gezgine Nashik ve Trimbakeshwar'daki Simhastha Kumbh Mela 2027'nin kutsal mirasında, mekânlarında ve misafirperverliğinde rehberlik eden uluslararası yol arkadaşı.",
+    "tagline": "Her yolculuğun rehberlik bulduğu yer.",
+    "languageLabel": "Dil",
+    "columns": {
+      "discover": {
+        "title": "Keşfet",
+        "links": {
+          "aboutKumbh": "Kumbh Hakkında",
+          "destinations": "Destinasyonlar",
+          "experiences": "Deneyimler",
+          "events": "Etkinlikler"
+        }
+      },
+      "plan": {
+        "title": "Planla",
+        "links": {
+          "travelGuide": "Seyahat Rehberi",
+          "accommodation": "Konaklama",
+          "transportation": "Ulaşım",
+          "visitorAssistance": "Ziyaretçi Desteği"
+        }
+      },
+      "involved": {
+        "title": "Katılın",
+        "links": {
+          "volunteer": "Gönüllülük",
+          "college": "Üniversite Katılımı",
+          "corporate": "Kurumsal Katılım",
+          "partner": "Ortak Olun"
+        }
+      },
+      "support": {
+        "title": "Destek",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Sık Sorulanlar",
+          "emergency": "Acil Yardım",
+          "contact": "İletişim"
+        }
+      }
+    },
+    "social": {
+      "instagram": "Instagram'da OJAS 360",
+      "youtube": "YouTube'da OJAS 360",
+      "x": "X'te OJAS 360",
+      "linkedin": "LinkedIn'de OJAS 360"
+    },
+    "legal": {
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "copyright": "© {{year}} OJAS 360. Tüm hakları saklıdır."
+    }
+  },
+  "common": {
+    "comingSoon": "Yakında",
+    "backHome": "Ana sayfaya dön",
+    "exploreHome": "Ana sayfayı incele",
+    "sectionPreview": "Bu bölüm neleri kapsayacak",
+    "inPreparation": "Simhastha Kumbh Mela 2027 için hazırlanıyor",
+    "separator": "·",
+    "getDirections": "Yol tarifi",
+    "retry": "Tekrar dene",
+    "loading": "Yükleniyor...",
+    "clearFilters": "Filtreleri temizle",
+    "all": "Tümü",
+    "backToList": "Geri",
+    "informationComingSoon": "Bilgiler yakında",
+    "openExternal": "Open link",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "share": "Paylaş",
+    "close": "Kapat"
+  },
+  "forms": {
+    "submit": "Gönder",
+    "cancel": "İptal",
+    "reset": "Sıfırla",
+    "required": "Bu alan zorunludur.",
+    "invalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+    "success": "Teşekkürler. Talebiniz alındı.",
+    "submitting": "Gönderiliyor...",
+    "next": "İleri",
+    "back": "Geri",
+    "requiredIndicator": "Zorunlu",
+    "optionalLabel": "İsteğe bağlı",
+    "referenceIdLabel": "Referans Numaranız",
+    "copyReference": "ID'yi kopyala",
+    "copied": "Kopyalandı",
+    "trackApplication": "Başvurunuzu takip edin",
+    "submitAnother": "Yeni başvuru gönder",
+    "errorTitle": "İsteğiniz gönderilemedi",
+    "errorRetry": "Bilgileriniz kaydedilirken bir hata oluştu. Bağlantınızı kontrol edip tekrar deneyin.",
+    "spamTooFast": "Göndermeden önce bilgilerinizi kontrol etmek için kısa bir an ayırın.",
+    "consentPrefix": "Verilen bilgilerin doğru olduğunu onaylıyorum ve",
+    "consentLink": "Gizlilik Politikasını",
+    "consentSuffix": " kabul ediyorum.",
+    "selectPlaceholder": "Bir seçenek seçin",
+    "searchCountry": "Ülke ara",
+    "noCountryFound": "Eşleşen ülke bulunamadı.",
+    "addParticipant": "Katılımcı ekle",
+    "removeParticipant": "Kaldır",
+    "participantCount": "{{count}} / {{max}} katılımcı",
+    "validation": {
+      "required": "Bu alan zorunludur.",
+      "tooLong": "Bu metin izin verilen maksimum uzunluğu aşıyor.",
+      "invalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+      "invalidPhone": "Lütfen geçerli bir telefon numarası girin (7–20 rakam).",
+      "invalidNumber": "Lütfen geçerli bir tam sayı girin.",
+      "minOne": "Lütfen en az 1 girin.",
+      "maxVisitors": "Kayıt başına en fazla 50 ziyaretçi.",
+      "maxCount": "Grup başvurusu başına en fazla 5.000 katılımcı.",
+      "maxParticipants": "Gönderim başına en fazla 100 listelenen katılımcı.",
+      "atLeastOneParticipant": "Lütfen en az bir katılımcı ekleyin.",
+      "selectAtLeastOne": "Lütfen en az bir seçenek belirleyin.",
+      "invalidDate": "Lütfen geçerli bir tarih seçin.",
+      "dateOrder": "Ayrılış tarihi varış tarihinde veya sonrasında olmalıdır.",
+      "ageMinimum": "Bireysel gönüllüler 18 yaş veya üzerinde olmalıdır.",
+      "invalidAge": "Lütfen geçerli bir yaş girin.",
+      "consentRequired": "Devam etmek için beyanı onaylayın.",
+      "spamBlocked": "Gönderim kabul edilemedi."
+    }
+  },
+  "errors": {
+    "generic": "Bir sorun oluştu. Lütfen tekrar deneyin.",
+    "notFoundTitle": "Sayfa bulunamadı",
+    "notFoundDescription": "Aradığınız sayfa taşınmış olabilir veya hâlâ hazırlanıyor olabilir. OJAS 360 ana sayfasına dönün.",
+    "network": "Şu anda bağlantı kurulamıyor. İnternet bağlantınızı kontrol edin."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Keşfet",
+      "title": "Nashik ve Trimbakeshwar'ın kutsal toprakları",
+      "description": "Her iki kutsal şehir için kapsamlı rehberler, miras yürüyüşleri, mimari bilgiler ve sakin seyir noktaları hazırlanıyor.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Nehir mabedinin tarihi, kutsal banyo adabı ve huzurlu sabah manzaraları."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Tapınak mimarisi, Brahmagiri patikaları ve ziyaret hazırlık notları."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Tarihi mabetler, kadim banyan koruları ve kendi kendine gezilebilen sokaklar."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Kutsal havuz gelenekleri, oyma revaklar ve dingin tefekkür noktaları."
+        },
+        "godavari": {
+          "title": "Godavari Ghatları",
+          "detail": "Bağlantılı nehir basamakları, akşam aarti noktaları ve restore edilen miras."
+        },
+        "events": {
+          "title": "Etkinlikler",
+          "detail": "Resmi duyurunun ardından kültürel buluşmalar, müzik akşamları ve törenler."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Deneyimler",
+      "title": "Özenle seçilmiş manevi ve kültürel yolculuklar",
+      "description": "Uluslararası ziyaretçilerin Simhastha Kumbh geleneklerini saygıyla anlamalarına yardımcı olacak rehberler yakında burada.",
+      "highlights": {
+        "ghats": {
+          "title": "Kutsal ghatlar",
+          "detail": "Şafak ritüellerinin, çiçek sunularının ve Godavari banyolarının ritmini anlamak."
+        },
+        "akhadas": {
+          "title": "Akhadas",
+          "detail": "Hindistan'ın kadim manastır silsileleri hakkında saygılı kültürel bağlam."
+        },
+        "culture": {
+          "title": "Yaşayan kültür",
+          "detail": "Geleneksel Maharaştra misafirperverliği, klasik sanatlar, vejetaryen mutfak ve zanaat."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Planla",
+      "title": "Seyahat planlama ve ziyaretçi rehberliği",
+      "description": "Kapsamlı rotalar, bölgesel seyahat bilgileri, konaklama özetleri ve destek kaynakları özenle hazırlanıyor.",
+      "highlights": {
+        "prepare": {
+          "title": "Seyahat Rehberi",
+          "detail": "Nashik ve Trimbakeshwar'a ulaşım, iklim ve kültürel adap bilgileri."
+        },
+        "stay": {
+          "title": "Konaklama",
+          "detail": "Oteller, tarihi konaklamalar ve misafir bölgelerini kapsayan semt özetleri."
+        },
+        "transportation": {
+          "title": "Ulaşım",
+          "detail": "Tren, karayolu, havayolu bağlantıları ve yaya yolları hakkında net bilgiler."
+        },
+        "assistance": {
+          "title": "Ziyaretçi Desteği",
+          "detail": "Çok dilli yönlendirme, erişilebilirlik, OJAS AI, SSS ve acil yardım kanalları."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Katılın",
+      "title": "Özen ve amaçla hizmet edin",
+      "description": "Bireyler, üniversiteler ve kurumlar için uluslararası misafirperverliği destekleme fırsatları yakında açıklanacak.",
+      "highlights": {
+        "individual": {
+          "title": "Gönüllülük",
+          "detail": "Dil desteği, kültürel yönlendirme, sürdürülebilirlik ve karşılama masaları."
+        },
+        "college": {
+          "title": "Üniversite Katılımı",
+          "detail": "Akademik kurumlarla birlikte hazırlanan öğrenci elçilik programları."
+        },
+        "corporate": {
+          "title": "Kurumsal Katılım",
+          "detail": "Sorumlu ziyaretçi deneyimine odaklanan ekip gönüllülüğü."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Ortaklar",
+      "title": "Misafirperver bir buluşma için iş birliği",
+      "description": "Kültür kurumları, otel grupları, üniversiteler ve seyahat ortakları için bilgiler yakında yayınlanacak.",
+      "highlights": {
+        "hospitality": {
+          "title": "Misafirperverlik ve kültür",
+          "detail": "Sakin ve saygın deneyimler için yerel zanaatkârlar ve ev sahipleriyle iş birliği."
+        },
+        "civic": {
+          "title": "Ortak Olun",
+          "detail": "Ortaklık başvuru kanalları 2027 öncesinde açılacaktır."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Hakkımızda",
+      "title": "OJAS 360'ın arkasındaki vizyon",
+      "description": "OJAS 360, Nashik ve Trimbakeshwar'daki Simhastha Kumbh Mela 2027 ziyaretçileri için sakin ve modern bir rehber olarak tasarlanmaktadır.",
+      "highlights": {
+        "mission": {
+          "title": "Kumbh Hakkında",
+          "detail": "Simhastha Kumbh'un kalıcı anlamını dünyaya tanıtan açık ve saygılı anlatı."
+        },
+        "faqs": {
+          "title": "Sık Sorulanlar",
+          "detail": "İlk kez gelen ziyaretçilerin yaygın sorularına sade yanıtlar."
+        },
+        "contact": {
+          "title": "İletişim",
+          "detail": "Ziyaretçi ve medya iletişim kanalları açılış öncesinde paylaşılacaktır."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Yasal",
+      "title": "Gizlilik Politikası",
+      "description": "Kapsamlı gizlilik politikamız yakında yayınlanacaktır. Bu önizleme kişisel veri toplamaz."
+    },
+    "terms": {
+      "eyebrow": "Yasal",
+      "title": "Kullanım Koşulları",
+      "description": "OJAS 360 kullanımına ilişkin tam koşullar halka açık hizmetlerden önce burada yayınlanacaktır."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Gönüllülük",
+    "title": "Değişimin Parçası Olun. Kumbh'un Parçası Olun.",
+    "subtitle": "Bu ölçekte bir etkinlik binlerce özverili insan sayesinde mümkün olur. Ziyaretçileri karşılamak, toplulukları desteklemek ve milyonlar için anlamlı bir deneyim oluşturmak için bize katılın.",
+    "registerCta": "Gönüllü Olarak Kayıt Ol",
+    "trackCta": "Başvurunuzu Takip Edin",
+    "opportunitiesEyebrow": "Hizmet Alanları",
+    "opportunitiesTitle": "Gönüllü Fırsat Kategorileri",
+    "opportunitiesSubtitle": "Gönüllülerin misafirperverlik, yönlendirme, temizlik ve ziyaretçi bakımına destek olduğu on alanı keşfedin.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Uluslararası Ziyaretçi Desteği",
+        "description": "Küresel konuklara yerel gelenekler ve temel yönlendirme konusunda yardımcı olun."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Turist Rehberliği ve Misafirperverlik",
+        "description": "Gezginleri sıcak şekilde karşılayın ve kutsal alanlar hakkında saygılı bilgiler paylaşın."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Kalabalık ve Yönlendirme Desteği",
+        "description": "Yaya akışına yardımcı olun ve açıkça işaretlenmiş girişleri gösterin."
+      },
+      "informationDeskManagement": {
+        "title": "Bilgi Masası Yönetimi",
+        "description": "Karşılama noktalarında doğru bilgiler ve sakin iletişimle destek verin."
+      },
+      "languageTranslation": {
+        "title": "Dil Çevirisi",
+        "description": "Uluslararası ve yerel ziyaretçiler arasında dil köprüsü kurun."
+      },
+      "medicalSupportCoordination": {
+        "title": "Tıbbi Destek Koordinasyonu",
+        "description": "Ziyaretçileri resmi sağlık noktalarına yönlendirin ve klinik dışı lojistiğe destek olun."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Dijital ve Teknik Destek",
+        "description": "Dijital haritalar, çok dilli araçlar ve temel bağlantı konularında yardımcı olun."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Çevre Bilinci ve Temizlik",
+        "description": "Atık ayrıştırma, plastik azaltma ve Godavari çevresinde özeni teşvik edin."
+      },
+      "culturalEventAssistance": {
+        "title": "Kültürel Etkinlik Desteği",
+        "description": "Kültürel buluşmalarda erişilebilirlik, oturma düzeni ve lojistiği destekleyin."
+      },
+      "communitySupport": {
+        "title": "Topluluk Desteği",
+        "description": "Yaşlılara, ailelere ve ek desteğe ihtiyaç duyan ziyaretçilere özenli yardım sunun."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Gönüllü Kaydı",
+    "title": "Nasıl gönüllü olmak istersiniz?",
+    "subtitle": "Size en uygun katılım yolunu seçin. Dil değiştirirseniz form verileriniz korunur.",
+    "noteNoBenefits": "Gönüllülük gönüllü bir topluluk hizmetidir. Kayıt; sertifika, harçlık veya maddi avantaj vaat etmez.",
+    "paths": {
+      "college": {
+        "title": "Üniversitem Aracılığıyla",
+        "description": "Bireysel öğrenci olarak kayıt olun veya okul koordinasyonunda grup gönderin."
+      },
+      "corporate": {
+        "title": "Şirketim Aracılığıyla",
+        "description": "Çalışan gönüllülüğünü ve topluluk katılımını koordine edin."
+      },
+      "individual": {
+        "title": "Bireysel Olarak",
+        "description": "Ziyaretçi desteği gönüllüsü olarak bağımsız katılın (18 yaş ve üzeri)."
+      }
+    },
+    "collegeMode": {
+      "label": "Katılım şeklini seçin",
+      "individual": "Bireysel öğrenci",
+      "group": "Üniversite koordineli grup"
+    },
+    "fields": {
+      "fullName": "Ad soyad",
+      "email": "E-posta adresi",
+      "officialEmail": "Resmi e-posta adresi",
+      "phone": "Telefon numarası",
+      "college": "Üniversite / okul",
+      "department": "Bölüm",
+      "academicYear": "Akademik yıl",
+      "studentId": "Öğrenci numarası",
+      "skills": "Beceriler",
+      "languages": "Bilinen diller",
+      "interests": "İlgi alanları",
+      "preferredDates": "Tercih edilen tarihler",
+      "availability": "Uygunluk",
+      "organizationName": "Kurum / okul adı",
+      "companyName": "Şirket adı",
+      "organizationType": "Kuruluş türü",
+      "representativeName": "Koordinatör / temsilci adı",
+      "designation": "Unvan",
+      "participantCount": "Katılan çalışan sayısı",
+      "csrInterest": "KSS / topluluk katılımı ilgisi",
+      "message": "Ek mesaj",
+      "participantsTitle": "Katılımcı Listesi",
+      "participantsHelp": "Her katılımcının bilgilerini ekleyin (en fazla 100 satır).",
+      "employeesTitle": "Çalışan Listesi (İsteğe bağlı)",
+      "employeesHelp": "İsterseniz katılacak ekip üyelerini şimdi listeleyin (en fazla 100 satır).",
+      "age": "Yaş",
+      "ageHelper": "Bireysel gönüllüler en az 18 yaşında olmalıdır.",
+      "city": "Şehir",
+      "emergencyContactName": "Acil durum kişisi (ad)",
+      "emergencyContactPhone": "Acil durum kişisi (telefon)",
+      "roleOrDept": "Bölüm / rol",
+      "yearOrNote": "Akademik yıl / not"
+    },
+    "skills": {
+      "communication": "İletişim",
+      "hospitality": "Misafirperverlik",
+      "firstAid": "İlk yardım farkındalığı",
+      "crowdManagement": "Kamu yönlendirmesi",
+      "translation": "Çeviri",
+      "itSupport": "Dijital / BT desteği",
+      "eventCoordination": "Etkinlik koordinasyonu",
+      "accessibility": "Erişilebilirlik desteği",
+      "sustainability": "Sürdürülebilirlik",
+      "documentation": "Belgelendirme"
+    },
+    "orgTypes": {
+      "corporation": "Şirket / Kurum",
+      "startup": "Girişim / KOBİ",
+      "ngo": "STK / Kâr amacı gütmeyen",
+      "university": "Üniversite / Yüksekokul",
+      "hospitalityGroup": "Konaklama grubu",
+      "culturalInstitution": "Kültür kurumu",
+      "publicBody": "Kamu kurumu",
+      "other": "Diğer"
+    },
+    "success": {
+      "title": "Başvuru Alındı",
+      "description": "Simhastha Kumbh ziyaretçilerine destek olmak için adım attığınız için teşekkürler. Referans numaranızı saklayın."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Başvuru Durumu",
+    "title": "Gönüllü Başvurunuzu Takip Edin",
+    "subtitle": "Kayıt sırasında kullandığınız referans numarasını ve e-posta adresini girin. Gizliliğiniz için yalnızca mevcut durum gösterilir.",
+    "referenceLabel": "Referans numarası",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "E-posta adresi",
+    "submit": "Durumu Kontrol Et",
+    "notFound": "Eşleşen başvuru bulunamadı. Referans numaranızı ve e-posta adresinizi kontrol edin.",
+    "submittedOn": "Gönderim tarihi",
+    "categoryLabel": "Kategori",
+    "timelineTitle": "Durum Zaman Çizelgesi",
+    "statuses": {
+      "pending": "Beklemede",
+      "under_review": "İnceleniyor",
+      "approved": "Onaylandı",
+      "rejected": "Reddedildi"
+    },
+    "categories": {
+      "college": "Üniversite",
+      "corporate": "Kurumsal",
+      "individual": "Bireysel"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Ortaklar",
+    "title": "Birlikte Mümkün Kılıyoruz.",
+    "subtitle": "OJAS 360, Nashik ve Trimbakeshwar'da küresel ziyaretçileri ağırlamaya adanmış sorumlu kuruluşlar ve kurumlarla iş birliği yapar.",
+    "cta": "OJAS 360 Ortağı Olun",
+    "placeholderTile": "Kuruluşunuz Burada",
+    "categoriesNote": "Onaylanan ve yayınlanan ortaklar burada görünecektir.",
+    "categories": {
+      "title-partners": "Ana Ortaklar",
+      "associate-partners": "İştirak Ortaklar",
+      "technology-partners": "Teknoloji Ortakları",
+      "hospitality-partners": "Konaklama Ortakları",
+      "community-csr-partners": "Topluluk ve KSS Ortakları",
+      "knowledge-institutional-partners": "Bilgi ve Kurumsal Ortaklar"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Ortaklık Başvurusu",
+    "title": "OJAS 360 Ortağı Olun",
+    "subtitle": "Kuruluşunuzun Simhastha Kumbh için misafirperverlik, ziyaretçi desteği, teknoloji veya kültüre nasıl katkıda bulunmak istediğini paylaşın.",
+    "fields": {
+      "organizationName": "Kuruluş adı",
+      "organizationType": "Kuruluş türü",
+      "contactPerson": "İlgili kişi",
+      "designation": "Unvan",
+      "email": "Resmi e-posta",
+      "phone": "Telefon",
+      "partnershipCategory": "Ortaklık kategorisi",
+      "proposedContribution": "Önerilen katkı",
+      "message": "Mesaj"
+    },
+    "success": {
+      "title": "Ortaklık Talebi Alındı",
+      "description": "Bizimle iletişime geçtiğiniz için teşekkürler. Referans numaranızı saklayın."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Ziyaretçi Hazırlığı",
+    "title": "Kumbh Yolculuğunuzu Hazırlayın",
+    "subtitle": "Örnek bir gezi planı için birkaç tercih paylaşın. Dil değiştirmek yanıtlarınızı silmeden siteyi hemen günceller.",
+    "stepProgress": "Adım {{current}} / {{total}}",
+    "steps": {
+      "preferences": "Dil ve Ülke",
+      "travel": "Seyahat Detayları",
+      "interests": "İlgi Alanları ve Konaklama",
+      "review": "İncele ve Onayla"
+    },
+    "fields": {
+      "preferredLanguage": "Tercih edilen dil",
+      "preferredLanguageHelp": "Dil seçmek siteyi anında değiştirir.",
+      "country": "Ülke",
+      "fullName": "Ad soyad",
+      "email": "E-posta adresi",
+      "arrivalLocation": "Varış noktası",
+      "arrivalDate": "Varış tarihi",
+      "departureDate": "Ayrılış tarihi",
+      "numberOfVisitors": "Ziyaretçi sayısı",
+      "interests": "İlgi alanları",
+      "accommodationPreference": "Konaklama tercihi",
+      "notes": "Ek notlar"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Nashik Road Tren İstasyonu",
+      "nashikAirport": "Nashik Havalimanı (Ozar)",
+      "mumbaiAirport": "Mumbai Uluslararası Havalimanı",
+      "puneAirport": "Pune Havalimanı",
+      "roadHighway": "Karayolu ile",
+      "other": "Diğer / kararsız"
+    },
+    "interests": {
+      "ghats": "Kutsal ghatlar",
+      "temples": "Tapınaklar ve mabetler",
+      "akhadas": "Akhadas ve sohbetler",
+      "culture": "Sanat ve yaşayan kültür",
+      "cuisine": "Bölgesel mutfak",
+      "heritage": "Miras yürüyüşleri",
+      "nature": "Sahyadri doğası",
+      "reflection": "Sakin tefekkür"
+    },
+    "accommodations": {
+      "hotel": "Otel",
+      "heritageStay": "Tarihi konaklama",
+      "guestHouse": "Konukevi",
+      "ashram": "Aşram / topluluk konaklaması",
+      "undecided": "Henüz karar verilmedi"
+    },
+    "submit": "Planı Kaydet ve Örneği Gör",
+    "success": {
+      "title": "Seyahat Planınız Kaydedildi",
+      "description": "Kayıt referans numaranızı saklayın."
+    },
+    "itinerary": {
+      "title": "Örnek gezi planı (gösterim)",
+      "disclaimer": "Bu taslak, seçtiğiniz tercihlere dayalı örnek bir plandır. Seyahat öncesinde resmi tarihleri, rotaları, saatleri ve rezervasyonları her zaman resmi kaynaklardan doğrulayın.",
+      "dayLabel": "Gün {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Varış ve Godavari Boyunca Oryantasyon",
+          "description": "Nashik'e yerleşin, ghatlar boyunca sakin bir yürüyüş yapın ve yerel rehberliğe göz atın."
+        },
+        "temples": {
+          "title": "Kutsal Tapınaklar ve Trimbakeshwar",
+          "description": "Trimbakeshwar Jyotirlinga dahil kutsal mekanlara sakin bir ziyaret planlayın."
+        },
+        "akhadas": {
+          "title": "Manevi Gelenekler ve Açık Konuşmalar",
+          "description": "Duyurulan konuşmaları ve Akhadas manastır geleneklerini keşfedin."
+        },
+        "culture": {
+          "title": "Yaşayan Miras, Müzik ve Mutfak",
+          "description": "Maharashtra misafirperverliğini, klasik müziği, el sanatlarını ve vejetaryen mutfağı deneyimleyin."
+        },
+        "heritage": {
+          "title": "Panchavati ve Tarihi Semtler",
+          "description": "Gölgeli banyan avluları, tarihi tapınaklar ve eski Nashik sokaklarında yürüyün."
+        },
+        "nature": {
+          "title": "Brahmagiri Tepeleri ve Kushavarta Kund",
+          "description": "Trimbakeshwar çevresinde ve Kushavarta Kund sütunları arasında sabah dinginliğinin tadını çıkarın."
+        },
+        "departure": {
+          "title": "Sakin Tefekkür ve Ayrılış",
+          "description": "Ayrılış öncesinde huzurlu bir sabah zamanı ayırın."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Ziyaretçi Desteği",
+    "title": "Yardım ve Kayıp Eşya",
+    "subtitle": "Acil olmayan bir destek talebi gönderin veya kayıp bir eşya bildirin.",
+    "emergencyBannerTitle": "Önemli Duyuru",
+    "emergencyBannerText": "Bu form acil servislerle iletişime geçmez. Acil durumlarda resmi acil durum numaralarını arayın.",
+    "emergencyNumbersLabel": "Resmi acil durum numaraları",
+    "emergencyNumbersPlaceholder": "Doğrulanmış resmi acil durum numaraları yöneticiler tarafından burada yayınlanacaktır.",
+    "fields": {
+      "type": "Talep türü",
+      "name": "Ad soyad",
+      "phone": "Telefon",
+      "email": "E-posta adresi",
+      "message": "Nasıl yardımcı olabileceğimizi açıklayın"
+    },
+    "types": {
+      "support": "Genel Destek",
+      "lost_found": "Kayıp ve Buluntu Eşya",
+      "missing_person": "Kayıp Kişi Bildirimi (Acil Olmayan Takip)",
+      "other": "Diğer"
+    },
+    "success": {
+      "title": "Talep Gönderildi",
+      "description": "Ziyaretçi desteğine ulaştığınız için teşekkürler. Referans numaranızı saklayın."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Ziyaretçi Hazırlığını Başlat",
+    "safetyRequest": "Yardım ve Kayıp Eşya",
+    "stay": "Konaklama",
+    "transport": "Ulaşım",
+    "map": "Haritayı aç",
+    "safety": "Güvenlik ve Destek"
+  },
+  "experienceActions": {
+    "guide": "Simhastha Kumbh Rehberi"
+  },
+  "badges": {
+    "verified": "Doğrulandı",
+    "source": "Kaynak",
+    "sampleData": "Örnek veri",
+    "comingSoon": "Bilgiler yakında"
+  },
+  "categories": {
+    "destination": "Yerler",
+    "hospital": "Hastane",
+    "police": "Polis",
+    "parking": "Otopark",
+    "toilet": "Tuvalet",
+    "food": "Yemek",
+    "drinking_water": "İçme suyu",
+    "transport_hub": "Ulaşım merkezi",
+    "accommodation": "Konaklama",
+    "information_centre": "Danışma merkezi",
+    "ghat": "Ghat",
+    "temple": "Tapınak",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Nashik ve Trimbakeshwar’ın Kutsal Yerleri",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Haritayı aç",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Bilgiler yakında",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Nashik ve Trimbakeshwar’ı Keşfet",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Canlı yoğunluk bilgisi mevcut değildir.",
+    "notConfiguredTitle": "Harita yapılandırılmadı",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Konumumu kullan",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Yol tarifi",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Bilgiler yakında",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Konaklama",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "İletişim bilgileri yakında",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Ulaşım",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Kumbh’u Tanımlayan Anlar.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Resmî tarihler açıklanacaktır. Resmî kaynakları kontrol edin.",
+    "exploreEvent": "Etkinliği incele",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Simhastha Kumbh Rehberi",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Güvenlik ve Destek",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Bu web sitesi acil servislerle iletişime geçmez. Resmî acil numaraları kullanın.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Resmî numaralar burada görünecektir",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Konumumu paylaş",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Kişisel Kumbh Rehberiniz",
+    "subtitle": "Gelenekler, yerler, seyahat hazırlığı, görgü kuralları ve OJAS 360 kullanımı hakkında kendi dilinizde anlaşılır sorular sorun.",
+    "fabLabel": "OJAS AI’ye sor",
+    "panelTitle": "OJAS AI Asistan",
+    "openFullPage": "Tam sayfada aç",
+    "closeWidget": "Asistanı kapat",
+    "demoBadge": "Demo modu",
+    "demoBanner": "Demo modu: örnek yanıtlar, canlı yapay zeka değildir",
+    "disclaimer": "OJAS AI hata yapabilir. Resmi bilgiler ve acil durumlar için resmi kaynakları kullanın.",
+    "inputPlaceholder": "Gelenekler, yerler veya hazırlık hakkında sorun...",
+    "inputLabel": "OJAS AI’ye mesaj",
+    "send": "Gönder",
+    "stop": "Durdur",
+    "newConversation": "Yeni sohbet",
+    "deleteConversation": "Sohbeti sil",
+    "deletedNotice": "Sohbet bu oturumdan temizlendi.",
+    "copyMessage": "Yanıtı kopyala",
+    "copied": "Kopyalandı",
+    "listen": "Sesli giriş",
+    "stopListening": "Dinlemeyi durdur",
+    "readAloud": "Sesli oku",
+    "stopReading": "Okumayı durdur",
+    "typing": "OJAS AI yazıyor...",
+    "welcomeTitle": "Namaste! Size nasıl rehberlik edebilirim?",
+    "welcomeBody": "Desteklenen 22 dilden herhangi birinde sorabilirsiniz. Resmi tarih, ücret veya acil durum numarası uydurmam.",
+    "followUpsTitle": "Önerilen takip soruları",
+    "suggestionsTitle": "Şunları sorabilirsiniz",
+    "errorGeneric": "Şu anda yanıt alınamadı. Lütfen tekrar deneyin.",
+    "errorNetwork": "OJAS AI bağlantı sorunu. Lütfen yeniden deneyin.",
+    "errorOffline": "Çevrimdışı görünüyorsunuz. Bağlantınızı kontrol edin.",
+    "errorRateLimit": "Kısa sürede çok fazla mesaj gönderdiniz. Lütfen biraz bekleyin.",
+    "errorEmpty": "Göndermeden önce bir soru yazın.",
+    "errorTooLong": "Mesajlar en fazla 1.000 karakter olabilir.",
+    "retry": "Tekrar dene",
+    "voiceError": "Sesli giriş başlatılamadı. Mikrofon izinlerini kontrol edin.",
+    "safetyLinkLabel": "Güvenlik ve resmi iletişim",
+    "youLabel": "Siz",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Kumbh’u özel kılan nedir?",
+      "Trimbakeshwar’a nasıl ulaşırım?",
+      "Nerede konaklayabilirim?",
+      "Uluslararası ziyaretçiler neleri bilmeli?",
+      "En yakın hastane nerede?",
+      "Ghatları ziyaret ederken yanıma ne almalıyım?"
+    ]
+  }
+}

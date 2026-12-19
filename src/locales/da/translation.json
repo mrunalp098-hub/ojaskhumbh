@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Hvor enhver rejse finder vejledning. Oplev traditionerne, de hellige steder og den tidløse spiritualitet ved Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Din komplette Kumbh-ledsager",
+    "tagline": "Hvor enhver rejse finder vejledning.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Maharashtra, Indien"
+  },
+  "a11y": {
+    "skipToContent": "Spring til hovedindhold",
+    "mainNav": "Hovednavigation",
+    "mobileNav": "Mobilnavigation",
+    "openMenu": "Åbn navigationsmenu",
+    "closeMenu": "Luk navigationsmenu",
+    "scrollToExplore": "Rul for at udforske Oplev Kumbh",
+    "languageSelector": "Vælg sprog",
+    "languageList": "Tilgængelige sprog",
+    "selectedLanguage": "Valgt sprog",
+    "socialLinks": "Sociale medier",
+    "footerNav": "Sidefodsnavigation",
+    "breadcrumb": "Brødkrummesti"
+  },
+  "nav": {
+    "home": "Hjem",
+    "discover": "Opdag",
+    "experiences": "Oplevelser",
+    "planYourVisit": "Planlæg",
+    "volunteer": "Frivillig",
+    "partners": "Partnere",
+    "about": "Om os",
+    "cta": "Planlæg din rejse"
+  },
+  "language": {
+    "menuTitle": "Vælg sprog",
+    "searchLabel": "Søg i sprog",
+    "searchPlaceholder": "Søg efter navn",
+    "clearSearch": "Ryd søgning",
+    "closeLabel": "Luk sprogvælger",
+    "noResults": "Intet matchende sprog fundet.",
+    "footerLabel": "Sprog"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Maharashtra, Indien",
+    "title": "Hvor tro møder evighed.",
+    "description": "Opdag menneskehedens enestående spirituelle samling. Oplev traditionerne, kulturen og den tidløse spiritualitet ved Simhastha Kumbh.",
+    "primaryCta": "Udforsk oplevelsen",
+    "secondaryCta": "Planlæg din rejse",
+    "imageAlt": "Gyldent morgenlys over de historiske ghat-trapper ved floden Godavari og tempelspir i Nashik, Indien, med tændte olielamper"
+  },
+  "experience": {
+    "eyebrow": "Oplev Kumbh",
+    "title": "Mere end en samling. En tidløs oplevelse.",
+    "subtitle": "Forankret i århundreders hengivenhed langs den hellige Godavari byder Simhastha Kumbh rejsende fra hele verden ind i en levende kulturarv.",
+    "exploreCta": "Udforsk",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Hellige vande",
+        "title": "De hellige ghats",
+        "description": "Gå ned ad udhuggede stentrapper til Godavaris rolige vand, hvor morgenritualer, eftertanke og hellige bade forener generationer.",
+        "imageAlt": "Symmetriske stentrapper, der fører ned i stille smaragdgrønt tempelvand omgivet af gamle pavilloner i morgenlys"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Gamle linjer",
+        "title": "Akhadas",
+        "description": "Mød Indiens gamle klosterordener og spirituelle fællesskaber. Oplev disciplinerede traditioner, filosofiske samtaler og værdige linjer.",
+        "imageAlt": "Spirituelle asketer i safranfarvede klæder går roligt gennem en solbeskinnet tempelgård med messingkar og morgenfruer"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Kulturarv og gæstfrihed",
+        "title": "Den levende kultur",
+        "description": "Fordyb dig i Maharashtras varme – fra aftenens aarti-sange og klassisk musik til blomsteroffergaver, lokal mad og tempelhåndværk.",
+        "imageAlt": "Historisk tempelgård i skyggen af et helligt banyantræ med tændte messinglamper samt guirlander af morgenfrue og jasmin"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Opdag Nashik & Trimbakeshwar",
+    "title": "Udforsk det hellige land.",
+    "subtitle": "Fem ærede helligdomme og flodsteder, der former den spirituelle geografi omkring Simhastha Kumbh.",
+    "cardCta": "Udforsk sted",
+    "sectionCta": "Se alle destinationer",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Nashiks flodbred",
+        "description": "Det spirituelle hjerte af Godavari i Nashik, æret for tidløse baderitualer og stemningsfulde bønner ved daggry og skumring.",
+        "imageAlt": "Gylden solopgang over de hellige ghat-trapper ved Ramkund med templer spejlet i roligt vand"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Brahmagiris skråninger",
+        "description": "Et gammelt tempel i sort basalt mod de disede Sahyadri-bjerge, fejret som et af Indiens tolv hellige Jyotirlingas.",
+        "imageAlt": "Udskårne sorte basaltspir på Trimbakeshwar-templet foran grønne Sahyadri-bjerge i morgendis"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Gamle Nashik",
+        "description": "Et fredfyldt historisk kvarter i skyggen af hellige banyantræer med helligdomme og stengårde knyttet til Ramayana.",
+        "imageAlt": "Trækrone fra et gammelt banyantræ over tempelsøjler pyntet med morgenfruer og messinglamper i Panchavati"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Et roligt helligt bassin med stentrapper og søjlegange, æret som Godavaris symbolske udspring.",
+        "imageAlt": "Stille grønt vand i Kushavarta Kund omgivet af basalttrapper og traditionelle pavilloner"
+      },
+      "godavari": {
+        "name": "Godavari Ghats",
+        "location": "Nashik",
+        "description": "Kilometerlange historiske trapper langs floden, der forbinder gamle templer, blomsteroffergaver og aftenens aarti.",
+        "imageAlt": "Skumringsudsigt over Godavari Ghats oplyst af hundredvis af varme olielamper, der flyder på mørkt vand"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Planlæg dit besøg",
+    "title": "Din rejse begynder her.",
+    "subtitle": "En gennemtænkt vej i fire trin, der hjælper internationale og nationale gæster med at forberede sig trygt og roligt.",
+    "cta": "Begynd planlægning",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Forbered din rejse",
+        "description": "Lær om lokal etikette, pakketips og regional orientering, før du ankommer."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Find din overnatning",
+        "description": "Udforsk kvarterer og gæstfrie opholdsmuligheder i Nashik og Trimbakeshwar."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Udforsk Kumbh",
+        "description": "Oplev hellige ghats, templer og kulturarenaer via udvalgte vandreruter."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Få hjælp",
+        "description": "Få adgang til besøgsvejledning, tilgængelighedsoplysninger og støttekanaler."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Bliv en del af noget ekstraordinært.",
+    "description": "Opdag ånden i Kumbh, mærk traditionerne og tag del i en uforglemmelig rejse.",
+    "button": "Planlæg din Kumbh-rejse",
+    "imageAlt": "Fredfyldt aftenpanorama over floden Godavari i lilla skumring med hundredvis af flydende olielamper"
+  },
+  "footer": {
+    "description": "En international rejseledsager, der guider hver rejsende gennem den hellige kulturarv, destinationerne og gæstfriheden ved Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar.",
+    "tagline": "Hvor enhver rejse finder vejledning.",
+    "languageLabel": "Sprog",
+    "columns": {
+      "discover": {
+        "title": "Opdag",
+        "links": {
+          "aboutKumbh": "Om Kumbh",
+          "destinations": "Destinationer",
+          "experiences": "Oplevelser",
+          "events": "Begivenheder"
+        }
+      },
+      "plan": {
+        "title": "Planlæg",
+        "links": {
+          "travelGuide": "Rejseguide",
+          "accommodation": "Overnatning",
+          "transportation": "Transport",
+          "visitorAssistance": "Besøgshjælp"
+        }
+      },
+      "involved": {
+        "title": "Deltag",
+        "links": {
+          "volunteer": "Frivillig",
+          "college": "Studiedeltagelse",
+          "corporate": "Virksomhedsdeltagelse",
+          "partner": "Bliv partner"
+        }
+      },
+      "support": {
+        "title": "Support",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Ofte stillede spørgsmål",
+          "emergency": "Nødhjælp",
+          "contact": "Kontakt os"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 på Instagram",
+      "youtube": "OJAS 360 på YouTube",
+      "x": "OJAS 360 på X",
+      "linkedin": "OJAS 360 på LinkedIn"
+    },
+    "legal": {
+      "privacy": "Privatlivspolitik",
+      "terms": "Vilkår og betingelser",
+      "copyright": "© {{year}} OJAS 360. Alle rettigheder forbeholdes."
+    }
+  },
+  "common": {
+    "comingSoon": "Kommer snart",
+    "backHome": "Tilbage til forsiden",
+    "exploreHome": "Se forsiden",
+    "sectionPreview": "Hvad denne sektion vil indeholde",
+    "inPreparation": "Under forberedelse til Simhastha Kumbh Mela 2027",
+    "separator": "·",
+    "getDirections": "Rutevejledning",
+    "retry": "Prøv igen",
+    "loading": "Indlæser...",
+    "clearFilters": "Ryd filtre",
+    "all": "Alle",
+    "backToList": "Tilbage",
+    "informationComingSoon": "Information kommer snart",
+    "openExternal": "Open link",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "share": "Del",
+    "close": "Luk"
+  },
+  "forms": {
+    "submit": "Send",
+    "cancel": "Annuller",
+    "reset": "Nulstil",
+    "required": "Dette felt er påkrævet.",
+    "invalidEmail": "Indtast venligst en gyldig e-mailadresse.",
+    "success": "Tak. Din forespørgsel er modtaget.",
+    "submitting": "Sender...",
+    "next": "Næste",
+    "back": "Tilbage",
+    "requiredIndicator": "Påkrævet",
+    "optionalLabel": "Valgfrit",
+    "referenceIdLabel": "Dit reference-ID",
+    "copyReference": "Kopiér ID",
+    "copied": "Kopieret",
+    "trackApplication": "Følg din ansøgning",
+    "submitAnother": "Send en mere",
+    "errorTitle": "Vi kunne ikke sende din forespørgsel",
+    "errorRetry": "Noget gik galt under lagring. Tjek forbindelsen og prøv igen.",
+    "spamTooFast": "Tag et øjeblik til at gennemgå dine oplysninger, før du sender.",
+    "consentPrefix": "Jeg bekræfter, at oplysningerne er korrekte, og accepterer",
+    "consentLink": "Privatlivspolitikken",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Vælg en mulighed",
+    "searchCountry": "Søg land",
+    "noCountryFound": "Intet matchende land fundet.",
+    "addParticipant": "Tilføj deltager",
+    "removeParticipant": "Fjern",
+    "participantCount": "{{count}} / {{max}} deltagere",
+    "validation": {
+      "required": "Dette felt er påkrævet.",
+      "tooLong": "Teksten overskrider den maksimale længde.",
+      "invalidEmail": "Indtast en gyldig e-mailadresse.",
+      "invalidPhone": "Indtast et gyldigt telefonnummer (7–20 cifre).",
+      "invalidNumber": "Indtast et gyldigt heltal.",
+      "minOne": "Indtast mindst 1.",
+      "maxVisitors": "Maks. 50 besøgende pr. registrering.",
+      "maxCount": "Maks. 5.000 deltagere pr. gruppehenvendelse.",
+      "maxParticipants": "Maks. 100 deltagere pr. indsendelse.",
+      "atLeastOneParticipant": "Tilføj mindst én deltager.",
+      "selectAtLeastOne": "Vælg mindst én mulighed.",
+      "invalidDate": "Vælg en gyldig dato.",
+      "dateOrder": "Afrejsedato skal være samme dag eller efter ankomstdato.",
+      "ageMinimum": "Individuelle frivillige skal være mindst 18 år.",
+      "invalidAge": "Indtast en gyldig alder.",
+      "consentRequired": "Bekræft erklæringen for at fortsætte.",
+      "spamBlocked": "Indsendelsen kunne ikke accepteres."
+    }
+  },
+  "errors": {
+    "generic": "Noget gik galt. Prøv venligst igen.",
+    "notFoundTitle": "Side ikke fundet",
+    "notFoundDescription": "Siden, du leder efter, kan være flyttet eller stadig under forberedelse. Vend tilbage til forsiden på OJAS 360.",
+    "network": "Kan ikke oprette forbindelse lige nu. Tjek din internetforbindelse."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Opdag",
+      "title": "Udforsk det hellige land Nashik & Trimbakeshwar",
+      "description": "Detaljerede guider, kulturarvsvandringer, arkitekturkontekst og rolige udsigtspunkter er under forberedelse.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Flodhelligdommens historie, etikette ved hellige bade og rolige morgenudsigter."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Tempelarkitektur, stier ved Brahmagiri og råd før besøget."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Historiske helligdomme, gamle banyantræer og selvguidede kulturgader."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Traditioner ved det hellige bassin, søjlegange og stille steder."
+        },
+        "godavari": {
+          "title": "Godavari Ghats",
+          "detail": "Sammenhængende flodtrapper, udsigtspunkter til aftenens aarti og restaureret arv."
+        },
+        "events": {
+          "title": "Begivenheder",
+          "detail": "Kultursamlinger, musikaftener og åndelige fejringer, når de er annonceret."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Oplevelser",
+      "title": "Udvalgte spirituelle og kulturelle rejser",
+      "description": "Omtænksomme guider til internationale gæster, der ønsker at forstå og respektere traditionerne i Simhastha Kumbh, kommer snart.",
+      "highlights": {
+        "ghats": {
+          "title": "De hellige ghats",
+          "detail": "Forstå rytmen i morgenritualer, blomsteroffergaver og bade langs Godavari."
+        },
+        "akhadas": {
+          "title": "Akhadas",
+          "detail": "Respektfuld kulturel kontekst om Indiens gamle klosterlinjer."
+        },
+        "culture": {
+          "title": "Den levende kultur",
+          "detail": "Traditionel gæstfrihed i Maharashtra, klassisk kunst, vegetarmad og håndværk."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Planlæg",
+      "title": "Rejseplanlægning & besøgsvejledning",
+      "description": "Omfattende rejseruter, regionale rejseråd, overnatningsoversigter og hjælpemidler forberedes nøje.",
+      "highlights": {
+        "prepare": {
+          "title": "Rejseguide",
+          "detail": "Rejseveje til Nashik og Trimbakeshwar, klima og kulturel etikette."
+        },
+        "stay": {
+          "title": "Overnatning",
+          "detail": "Verificeret oversigt over kvarterer med hoteller, traditionelle ophold og gæstezoner."
+        },
+        "transportation": {
+          "title": "Transport",
+          "detail": "Klar vejledning om tog, vej, fly og gangruter."
+        },
+        "assistance": {
+          "title": "Besøgshjælp",
+          "detail": "Flersproget orientering, tilgængelighed, OJAS AI, spørgsmål og nødhjælp."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Deltag",
+      "title": "Hjælp med omtanke og formål",
+      "description": "Muligheder for privatpersoner, universiteter og virksomheder for at støtte international gæstfrihed kommer snart.",
+      "highlights": {
+        "individual": {
+          "title": "Frivillig",
+          "detail": "Sprogstøtte, kulturvejledning, bæredygtighed og velkomstskranker."
+        },
+        "college": {
+          "title": "Studiedeltagelse",
+          "detail": "Ambassadørprogrammer for studerende i samarbejde med uddannelsesinstitutioner."
+        },
+        "corporate": {
+          "title": "Virksomhedsdeltagelse",
+          "detail": "Teambaseret frivillighed rettet mod en ansvarlig gæsteoplevelse."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Partnere",
+      "title": "Samarbejde for en gæstfri samling",
+      "description": "Information for kulturinstitutioner, hotelgrupper, universiteter og rejsepartnere offentliggøres snart.",
+      "highlights": {
+        "hospitality": {
+          "title": "Gæstfrihed & kultur",
+          "detail": "Samarbejde med lokale kunsthåndværkere og værter for rolige, værdige oplevelser."
+        },
+        "civic": {
+          "title": "Bliv partner",
+          "detail": "Særlige kanaler for partnerskabshenvendelser åbner før 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Om os",
+      "title": "Visionen bag OJAS 360",
+      "description": "OJAS 360 skabes som en rolig, moderne ledsager for gæster under Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar.",
+      "highlights": {
+        "mission": {
+          "title": "Om Kumbh",
+          "detail": "Klar og respektfuld fortælling om den varige betydning af Simhastha Kumbh."
+        },
+        "faqs": {
+          "title": "Ofte stillede spørgsmål",
+          "detail": "Enkle svar på typiske spørgsmål fra førstegangsbesøgende."
+        },
+        "contact": {
+          "title": "Kontakt os",
+          "detail": "Direkte kontaktkanaler for besøgende og medier udgives før lancering."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Juridisk",
+      "title": "Privatlivspolitik",
+      "description": "Vores fulde privatlivspolitik udgives snart. Denne forhåndsvisning indsamler ingen personoplysninger."
+    },
+    "terms": {
+      "eyebrow": "Juridisk",
+      "title": "Vilkår og betingelser",
+      "description": "Fuldstændige vilkår for brug af OJAS 360 offentliggøres her før den offentlige lancering."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Frivillig",
+    "title": "Vær forandringen. Vær en del af Kumbh.",
+    "subtitle": "En begivenhed af denne størrelse bliver mulig takket være tusindvis af engagerede mennesker. Vær med til at byde besøgende velkommen, støtte lokalsamfund og skabe en meningsfuld oplevelse for millioner.",
+    "registerCta": "Tilmeld dig som frivillig",
+    "trackCta": "Følg din ansøgning",
+    "opportunitiesEyebrow": "Indsatsområder",
+    "opportunitiesTitle": "Kategorier for frivillige",
+    "opportunitiesSubtitle": "Udforsk de ti områder, hvor frivillige støtter gæstfrihed, vejledning, renlighed og omsorg.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Hjælp til internationale besøgende",
+        "description": "Hjælp globale gæster med lokale skikke og grundlæggende orientering."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Turistvejledning og gæstfrihed",
+        "description": "Byde rejsende varmt velkommen med respektfuld viden om hellige steder."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Publikumsvejledning",
+        "description": "Støt fodgængerstrømmen og vis tydeligt markerede indgange."
+      },
+      "informationDeskManagement": {
+        "title": "Informationsskranker",
+        "description": "Bemande informationssteder med præcis vejledning og rolig kommunikation."
+      },
+      "languageTranslation": {
+        "title": "Sprogoversættelse",
+        "description": "Skab forståelse på tværs af sprog for internationale og lokale gæster."
+      },
+      "medicalSupportCoordination": {
+        "title": "Koordinering af medicinsk støtte",
+        "description": "Vis besøgende til officielle lægestationer og støt ikke-klinisk logistik."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Digital og teknisk støtte",
+        "description": "Hjælp med digitale kort, flersprogede værktøjer og forbindelse."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Miljøbevidsthed og renlighed",
+        "description": "Frem affaldssortering, mindre plastik og omtanke langs Godavari."
+      },
+      "culturalEventAssistance": {
+        "title": "Støtte til kulturarrangementer",
+        "description": "Hjælp med tilgængelighed, pladser og logistik ved kulturelle samlinger."
+      },
+      "communitySupport": {
+        "title": "Samfundsstøtte",
+        "description": "Giv omsorgsfuld hjælp til ældre, familier og besøgende med ekstra behov."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Frivilligtilmelding",
+    "title": "Hvordan vil du være frivillig?",
+    "subtitle": "Vælg den vej, der passer bedst. Dine oplysninger bevares, hvis du skifter sprog.",
+    "noteNoBenefits": "Frivilligt arbejde er en frivillig samfundsindsats. Tilmelding lover ingen certifikater, vederlag eller økonomiske fordele.",
+    "paths": {
+      "college": {
+        "title": "Gennem mit uddannelsessted",
+        "description": "Tilmeld dig som individuel studerende eller send en gruppe."
+      },
+      "corporate": {
+        "title": "Gennem min virksomhed",
+        "description": "Koordinér medarbejderfrivillighed og samfundsengagement."
+      },
+      "individual": {
+        "title": "Som enkeltperson",
+        "description": "Deltag uafhængigt i besøgsstøtte (18 år eller ældre)."
+      }
+    },
+    "collegeMode": {
+      "label": "Vælg deltagelsesform",
+      "individual": "Individuel studerende",
+      "group": "Gruppe fra uddannelsessted"
+    },
+    "fields": {
+      "fullName": "Fulde navn",
+      "email": "E-mailadresse",
+      "officialEmail": "Officiel e-mail",
+      "phone": "Telefonnummer",
+      "college": "Universitet / skole",
+      "department": "Afdeling",
+      "academicYear": "Studieår",
+      "studentId": "Studie-ID",
+      "skills": "Færdigheder",
+      "languages": "Sprog",
+      "interests": "Interesseområder",
+      "preferredDates": "Foretrukne datoer",
+      "availability": "Tilgængelighed",
+      "organizationName": "Institutionens navn",
+      "companyName": "Virksomhedsnavn",
+      "organizationType": "Organisationstype",
+      "representativeName": "Koordinator / repræsentant",
+      "designation": "Titel",
+      "participantCount": "Antal deltagende medarbejdere",
+      "csrInterest": "CSR- / samfundsinteresse",
+      "message": "Yderligere besked",
+      "participantsTitle": "Deltagerliste",
+      "participantsHelp": "Tilføj detaljer for hver deltager (op til 100 rækker).",
+      "employeesTitle": "Medarbejderliste (valgfri)",
+      "employeesHelp": "Valgfrit angiv teammedlemmer nu (op til 100 rækker).",
+      "age": "Alder",
+      "ageHelper": "Individuelle frivillige skal være mindst 18 år.",
+      "city": "By",
+      "emergencyContactName": "Nødkontakt (navn)",
+      "emergencyContactPhone": "Nødkontakt (telefon)",
+      "roleOrDept": "Afdeling / rolle",
+      "yearOrNote": "Studieår / note"
+    },
+    "skills": {
+      "communication": "Kommunikation",
+      "hospitality": "Gæstfrihed",
+      "firstAid": "Grundlæggende førstehjælp",
+      "crowdManagement": "Publikumsvejledning",
+      "translation": "Oversættelse",
+      "itSupport": "Digital / IT-støtte",
+      "eventCoordination": "Eventkoordinering",
+      "accessibility": "Tilgængelighed",
+      "sustainability": "Bæredygtighed",
+      "documentation": "Dokumentation"
+    },
+    "orgTypes": {
+      "corporation": "Virksomhed / koncern",
+      "startup": "Startup / SMV",
+      "ngo": "Nonprofit / NGO",
+      "university": "Universitet / skole",
+      "hospitalityGroup": "Hotelgruppe",
+      "culturalInstitution": "Kulturinstitution",
+      "publicBody": "Offentlig instans",
+      "other": "Andet"
+    },
+    "success": {
+      "title": "Ansøgning modtaget",
+      "description": "Tak fordi du vil støtte besøgende under Simhastha Kumbh. Gem dit reference-ID."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Ansøgningsstatus",
+    "title": "Følg din frivilligansøgning",
+    "subtitle": "Indtast reference-ID og e-mail fra tilmeldingen. Af hensyn til privatlivet vises kun aktuel status.",
+    "referenceLabel": "Reference-ID",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "E-mailadresse",
+    "submit": "Tjek status",
+    "notFound": "Ingen matchende ansøgning fundet. Tjek reference-ID og e-mailadresse.",
+    "submittedOn": "Indsendt",
+    "categoryLabel": "Kategori",
+    "timelineTitle": "Statustidslinje",
+    "statuses": {
+      "pending": "Afventer",
+      "under_review": "Under gennemgang",
+      "approved": "Godkendt",
+      "rejected": "Afvist"
+    },
+    "categories": {
+      "college": "Uddannelse",
+      "corporate": "Virksomhed",
+      "individual": "Individ"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Partnere",
+    "title": "Sammen gør vi det muligt.",
+    "subtitle": "OJAS 360 samarbejder med ansvarlige organisationer, hotelgrupper og institutioner om at byde gæster velkommen i Nashik og Trimbakeshwar.",
+    "cta": "Bliv partner med OJAS 360",
+    "placeholderTile": "Din organisation her",
+    "categoriesNote": "Bekræftede partnere vises her, når de er godkendt og offentliggjort.",
+    "categories": {
+      "title-partners": "Hovedpartnere",
+      "associate-partners": "Associerede partnere",
+      "technology-partners": "Teknologipartnere",
+      "hospitality-partners": "Gæstfrihedspartnere",
+      "community-csr-partners": "Samfunds- & CSR-partnere",
+      "knowledge-institutional-partners": "Videns- & institutionspartnere"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Partnerhenvendelse",
+    "title": "Bliv partner med OJAS 360",
+    "subtitle": "Fortæl, hvordan din organisation vil bidrage til gæstfrihed, besøgsstøtte, teknologi eller kultur under Simhastha Kumbh.",
+    "fields": {
+      "organizationName": "Organisationsnavn",
+      "organizationType": "Organisationstype",
+      "contactPerson": "Kontaktperson",
+      "designation": "Titel",
+      "email": "Officiel e-mail",
+      "phone": "Telefonnummer",
+      "partnershipCategory": "Partnerkategori",
+      "proposedContribution": "Foreslået bidrag",
+      "message": "Besked"
+    },
+    "success": {
+      "title": "Partnerhenvendelse modtaget",
+      "description": "Tak for din henvendelse. Gem dit reference-ID."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Besøgsforberedelse",
+    "title": "Forbered din Kumbh-rejse",
+    "subtitle": "Del nogle rejsepræferencer for en eksempelplan. Sprogskift opdaterer siden straks uden at rydde dine svar.",
+    "stepProgress": "Trin {{current}} af {{total}}",
+    "steps": {
+      "preferences": "Sprog & oprindelse",
+      "travel": "Rejsedetaljer",
+      "interests": "Interesser & ophold",
+      "review": "Gennemgang"
+    },
+    "fields": {
+      "preferredLanguage": "Foretrukket sprog",
+      "preferredLanguageHelp": "Sprogvalg opdaterer siden med det samme.",
+      "country": "Land",
+      "fullName": "Fulde navn",
+      "email": "E-mailadresse",
+      "arrivalLocation": "Ankomststed",
+      "arrivalDate": "Ankomstdato",
+      "departureDate": "Afrejsedato",
+      "numberOfVisitors": "Antal besøgende",
+      "interests": "Interesser",
+      "accommodationPreference": "Indkvarteringsønske",
+      "notes": "Yderligere noter"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Nashik Road station",
+      "nashikAirport": "Nashik lufthavn (Ozar)",
+      "mumbaiAirport": "Mumbais internationale lufthavn",
+      "puneAirport": "Pune lufthavn",
+      "roadHighway": "Via vej",
+      "other": "Andet / uafklaret"
+    },
+    "interests": {
+      "ghats": "Hellige ghats",
+      "temples": "Templer & helligdomme",
+      "akhadas": "Akhadas & samtaler",
+      "culture": "Kunst & levende kultur",
+      "cuisine": "Regionalt køkken",
+      "heritage": "Kulturarvsvandringer",
+      "nature": "Sahyadri-natur",
+      "reflection": "Stille fordybelse"
+    },
+    "accommodations": {
+      "hotel": "Hotel",
+      "heritageStay": "Historisk ophold",
+      "guestHouse": "Gæstehus",
+      "ashram": "Ashram / fællesskabsophold",
+      "undecided": "Ikke besluttet endnu"
+    },
+    "submit": "Gem plan & vis eksempel",
+    "success": {
+      "title": "Din rejseplan er gemt",
+      "description": "Gem dit registrerings-ID."
+    },
+    "itinerary": {
+      "title": "Eksempelplan (demonstration)",
+      "disclaimer": "Dette er et illustrativt eksempel baseret på dine valg. Kontrollér altid officielle datoer, ruter, tider og bookinger hos officielle kilder.",
+      "dayLabel": "Dag {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Ankomst & orientering langs Godavari",
+          "description": "Find dig til rette i Nashik, gå en rolig tur ved ghatene og læs lokal vejledning."
+        },
+        "temples": {
+          "title": "Hellige templer & Trimbakeshwar",
+          "description": "Planlæg et roligt besøg til helligdomme inklusive Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Åndelige linjer & offentlige samtaler",
+          "description": "Udforsk annoncerede samtaler og de gamle klostertraditioner i Akhadas."
+        },
+        "culture": {
+          "title": "Levende arv, musik & mad",
+          "description": "Oplev gæstfriheden i Maharashtra, klassisk musik, håndværk og vegetarmad."
+        },
+        "heritage": {
+          "title": "Panchavati & historiske kvarterer",
+          "description": "Gå gennem skyggefulde banyangårde, gamle templer og gader i det gamle Nashik."
+        },
+        "nature": {
+          "title": "Brahmagiri-højene & Kushavarta Kund",
+          "description": "Nyd morgenroen omkring Trimbakeshwar og søjlegangene ved Kushavarta Kund."
+        },
+        "departure": {
+          "title": "Stille fordybelse & afrejse",
+          "description": "Giv dig selv en rolig morgen inden afrejse."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Besøgsstøtte",
+    "title": "Assistance & hittegods",
+    "subtitle": "Send en ikke-akut henvendelse eller meld en tabt genstand.",
+    "emergencyBannerTitle": "Vigtig meddelelse",
+    "emergencyBannerText": "Denne formular kontakter ikke nødtjenester. Ring til de officielle nødnumre i en nødsituation.",
+    "emergencyNumbersLabel": "Officielle nødnumre",
+    "emergencyNumbersPlaceholder": "Verificerede officielle nødnumre offentliggøres her af administratorer.",
+    "fields": {
+      "type": "Type henvendelse",
+      "name": "Fulde navn",
+      "phone": "Telefonnummer",
+      "email": "E-mailadresse",
+      "message": "Beskriv hvordan vi kan hjælpe"
+    },
+    "types": {
+      "support": "Generel støtte",
+      "lost_found": "Hittegods",
+      "missing_person": "Savnet person (ikke-akut opfølgning)",
+      "other": "Andet"
+    },
+    "success": {
+      "title": "Henvendelse sendt",
+      "description": "Tak fordi du kontaktede besøgsstøtten. Gem dit reference-ID."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Start besøgsforberedelse",
+    "safetyRequest": "Assistance & hittegods",
+    "stay": "Overnatning",
+    "transport": "Transport",
+    "map": "Åbn kort",
+    "safety": "Sikkerhed og hjælp"
+  },
+  "experienceActions": {
+    "guide": "Forstå Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Verificeret",
+    "source": "Kilde",
+    "sampleData": "Eksempeldata",
+    "comingSoon": "Information kommer snart"
+  },
+  "categories": {
+    "destination": "Steder",
+    "hospital": "Hospital",
+    "police": "Politi",
+    "parking": "Parkering",
+    "toilet": "Toiletter",
+    "food": "Mad",
+    "drinking_water": "Drikkevand",
+    "transport_hub": "Trafikknudepunkt",
+    "accommodation": "Overnatning",
+    "information_centre": "Infocenter",
+    "ghat": "Ghat",
+    "temple": "Tempel",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Hellige steder i Nashik og Trimbakeshwar",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Åbn kort",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Information kommer snart",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Udforsk Nashik og Trimbakeshwar",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Live oplysninger om menneskemængder er ikke tilgængelige.",
+    "notConfiguredTitle": "Kort ikke konfigureret",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Brug min placering",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Rutevejledning",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Information kommer snart",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Overnatning",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Kontaktoplysninger kommer snart",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Transport",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Øjeblikke der definerer Kumbh.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Officielle datoer offentliggøres senere. Tjek officielle kilder.",
+    "exploreEvent": "Se begivenhed",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Forstå Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Sikkerhed og hjælp",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Dette websted kontakter ikke alarmtjenester. Brug officielle nødnumre.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Officielle numre vises her",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Del min placering",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Din Personlige Kumbh-guide",
+    "subtitle": "Stil enkle spørgsmål om traditioner, steder, rejseforberedelser, etikette og brug af OJAS 360 på dit sprog.",
+    "fabLabel": "Spørg OJAS AI",
+    "panelTitle": "OJAS AI Assistent",
+    "openFullPage": "Åbn fuld side",
+    "closeWidget": "Luk assistent",
+    "demoBadge": "Demotilstand",
+    "demoBanner": "Demotilstand: eksempelsvar, ikke live-AI",
+    "disclaimer": "OJAS AI kan begå fejl. Brug officielle kilder til officiel information og nødsituationer.",
+    "inputPlaceholder": "Spørg om traditioner, steder eller rejseforberedelse...",
+    "inputLabel": "Besked til OJAS AI",
+    "send": "Send",
+    "stop": "Stop",
+    "newConversation": "Ny samtale",
+    "deleteConversation": "Slet samtale",
+    "deletedNotice": "Samtalen blev slettet fra denne session.",
+    "copyMessage": "Kopiér svar",
+    "copied": "Kopieret",
+    "listen": "Stemmeinput",
+    "stopListening": "Stop med at lytte",
+    "readAloud": "Læs højt",
+    "stopReading": "Stop oplæsning",
+    "typing": "OJAS AI skriver...",
+    "welcomeTitle": "Namaste! Hvordan kan jeg guide dig?",
+    "welcomeBody": "Spørg på et af de 22 understøttede sprog. Jeg opfinder aldrig officielle datoer, priser eller nødnumre.",
+    "followUpsTitle": "Opfølgende spørgsmål",
+    "suggestionsTitle": "Prøv at spørge",
+    "errorGeneric": "Kunne ikke hente et svar lige nu. Prøv igen.",
+    "errorNetwork": "Forbindelsesproblem til OJAS AI. Prøv igen.",
+    "errorOffline": "Du ser ud til at være offline. Tjek din forbindelse.",
+    "errorRateLimit": "For mange beskeder på kort tid. Vent et øjeblik.",
+    "errorEmpty": "Indtast et spørgsmål før afsendelse.",
+    "errorTooLong": "Beskeder er begrænset til 1.000 tegn.",
+    "retry": "Prøv igen",
+    "voiceError": "Stemmeinput kunne ikke startes. Tjek mikrofontilladelser.",
+    "safetyLinkLabel": "Sikkerhed og officielle kontakter",
+    "youLabel": "Dig",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Hvad gør Kumbh specielt?",
+      "Hvordan kommer jeg til Trimbakeshwar?",
+      "Hvor kan jeg finde overnatning?",
+      "Hvad bør internationale besøgende vide?",
+      "Hvor ligger det nærmeste hospital?",
+      "Hvad skal jeg tage med til ghatene?"
+    ]
+  }
+}

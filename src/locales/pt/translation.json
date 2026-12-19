@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Onde cada jornada encontra orientação. Descubra as tradições, destinos sagrados e a espiritualidade atemporal da Simhastha Kumbh Mela 2027 em Nashik e Trimbakeshwar."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Seu companheiro completo para o Kumbh",
+    "tagline": "Onde cada jornada encontra orientação.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Maharashtra, Índia"
+  },
+  "a11y": {
+    "skipToContent": "Ir para o conteúdo principal",
+    "mainNav": "Navegação principal",
+    "mobileNav": "Navegação móvel",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "scrollToExplore": "Rolar para explorar Viva o Kumbh",
+    "languageSelector": "Selecionar idioma",
+    "languageList": "Idiomas disponíveis",
+    "selectedLanguage": "Selecionado atualmente",
+    "socialLinks": "Redes sociais",
+    "footerNav": "Navegação do rodapé",
+    "breadcrumb": "Caminho de navegação"
+  },
+  "nav": {
+    "home": "Início",
+    "discover": "Descobrir",
+    "experiences": "Experiências",
+    "planYourVisit": "Planejar",
+    "volunteer": "Voluntariado",
+    "partners": "Parceiros",
+    "about": "Sobre nós",
+    "cta": "Planeje sua viagem"
+  },
+  "language": {
+    "menuTitle": "Selecionar idioma",
+    "searchLabel": "Pesquisar idiomas",
+    "searchPlaceholder": "Pesquisar por nome",
+    "clearSearch": "Limpar pesquisa",
+    "closeLabel": "Fechar seletor de idioma",
+    "noResults": "Nenhum idioma correspondente encontrado.",
+    "footerLabel": "Idioma"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Maharashtra, Índia",
+    "title": "Onde a fé encontra a eternidade.",
+    "description": "Descubra o extraordinário encontro espiritual da humanidade. Vivencie as tradições, a cultura e a espiritualidade atemporal da Simhastha Kumbh.",
+    "primaryCta": "Explorar a experiência",
+    "secondaryCta": "Planeje sua viagem",
+    "imageAlt": "Luz dourada do amanhecer sobre os históricos ghats do rio Godavari e torres de templos em Nashik, Índia, com lamparinas acesas nos degraus"
+  },
+  "experience": {
+    "eyebrow": "Viva o Kumbh",
+    "title": "Mais que um encontro. Uma experiência eterna.",
+    "subtitle": "Enraizada em séculos de devoção às margens do sagrado Godavari, a Simhastha Kumbh convida viajantes do mundo todo a conhecer um patrimônio vivo.",
+    "exploreCta": "Explorar",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Águas sagradas",
+        "title": "Os ghats sagrados",
+        "description": "Desça degraus de pedra esculpida até as águas tranquilas do Godavari, onde rituais do amanhecer, reflexão e banhos sagrados unem gerações.",
+        "imageAlt": "Degraus simétricos de pedra descendo para as tranquilas águas esmeralda de um templo cercado por antigos pavilhões ao amanhecer"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Linhagens antigas",
+        "title": "As Akhadas",
+        "description": "Conheça as antigas ordens monásticas e comunidades espirituais da Índia. Testemunhe tradições disciplinadas, diálogos filosóficos e linhagens preservadas com dignidade.",
+        "imageAlt": "Ascetas espirituais em vestes açafrão caminhando serenamente pelo pátio ensolarado de um templo de pedra com vasos de latão e guirlandas de calêndula"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Patrimônio e hospitalidade",
+        "title": "A cultura viva",
+        "description": "Mergulhe no calor de Maharashtra: cânticos aarti ao entardecer, música clássica, oferendas florais, culinária regional e arte ancestral dos templos.",
+        "imageAlt": "Pátio histórico de templo sob uma figueira-de-bengala sagrada com lamparinas de latão acesas e guirlandas de calêndula e jasmim branco"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Descubra Nashik e Trimbakeshwar",
+    "title": "Explore a terra sagrada.",
+    "subtitle": "Cinco santuários reverenciados e marcos fluviais que moldam a geografia espiritual da Simhastha Kumbh.",
+    "cardCta": "Explorar destino",
+    "sectionCta": "Ver todos os destinos",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Orla de Nashik",
+        "description": "O coração espiritual do Godavari em Nashik, reverenciado por seus rituais de banho atemporais e orações ao amanhecer e ao entardecer.",
+        "imageAlt": "Vista panorâmica ao nascer do sol dos ghats sagrados de Ramkund com templos refletidos na água calma"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Encostas de Brahmagiri",
+        "description": "Um antigo templo esculpido em basalto negro diante dos picos enevoados de Sahyadri, celebrado como um dos doze Jyotirlingas sagrados da Índia.",
+        "imageAlt": "Torres esculpidas em basalto negro do templo de Trimbakeshwar emolduradas pelas verdes montanhas Sahyadri envoltas em névoa matinal"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Antiga Nashik",
+        "description": "Um sereno bairro histórico sombreado por árvores sagradas, pontilhado de santuários e pátios de pedra ligados ao Ramayana.",
+        "imageAlt": "Copa de uma árvore antiga sobre pilares de templo adornados com guirlandas de calêndula e lamparinas de latão em Panchavati"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Um tranquilo tanque sagrado de degraus cercado por colunatas esculpidas, honrado como a nascente simbólica do rio Godavari.",
+        "imageAlt": "Água verde calma de Kushavarta Kund cercada por degraus de basalto esculpido e pavilhões tradicionais"
+      },
+      "godavari": {
+        "name": "Ghats do Godavari",
+        "location": "Nashik",
+        "description": "Quilômetros de degraus históricos ligando templos antigos, oferendas florais vibrantes e luminosas cerimônias aarti ao cair da noite.",
+        "imageAlt": "Vista ao entardecer dos ghats do Godavari iluminados por centenas de lamparinas de barro flutuando sobre água escura"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Planeje sua visita",
+    "title": "Sua jornada começa aqui.",
+    "subtitle": "Um percurso de quatro etapas pensado para ajudar visitantes internacionais e nacionais a se prepararem com calma e viajarem com confiança.",
+    "cta": "Começar a planejar",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Prepare sua jornada",
+        "description": "Conheça a etiqueta local, itens essenciais e a orientação regional antes de chegar."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Encontre sua hospedagem",
+        "description": "Explore bairros e opções de hospitalidade em Nashik e Trimbakeshwar."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Explore o Kumbh",
+        "description": "Percorra ghats sagrados, templos e espaços culturais com rotas a pé selecionadas."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Obtenha assistência",
+        "description": "Acesse orientações ao visitante, detalhes de acessibilidade e contatos de apoio."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Faça parte de algo extraordinário.",
+    "description": "Descubra o espírito do Kumbh, conecte-se às suas tradições e viva uma jornada inesquecível.",
+    "button": "Planeje sua viagem Kumbh",
+    "imageAlt": "Panorama sereno ao anoitecer do rio Godavari sob crepúsculo púrpura e centenas de lamparinas flutuantes"
+  },
+  "footer": {
+    "description": "Um companheiro internacional dedicado a guiar cada viajante pelo patrimônio sagrado, destinos e hospitalidade da Simhastha Kumbh Mela 2027 em Nashik e Trimbakeshwar.",
+    "tagline": "Onde cada jornada encontra orientação.",
+    "languageLabel": "Idioma",
+    "columns": {
+      "discover": {
+        "title": "Descobrir",
+        "links": {
+          "aboutKumbh": "Sobre o Kumbh",
+          "destinations": "Destinos",
+          "experiences": "Experiências",
+          "events": "Eventos"
+        }
+      },
+      "plan": {
+        "title": "Planeje sua visita",
+        "links": {
+          "travelGuide": "Guia de viagem",
+          "accommodation": "Hospedagem",
+          "transportation": "Transporte",
+          "visitorAssistance": "Assistência ao visitante"
+        }
+      },
+      "involved": {
+        "title": "Participe",
+        "links": {
+          "volunteer": "Voluntariado",
+          "college": "Participação universitária",
+          "corporate": "Participação corporativa",
+          "partner": "Seja parceiro"
+        }
+      },
+      "support": {
+        "title": "Suporte",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Perguntas frequentes",
+          "emergency": "Apoio de emergência",
+          "contact": "Contato"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 no Instagram",
+      "youtube": "OJAS 360 no YouTube",
+      "x": "OJAS 360 no X",
+      "linkedin": "OJAS 360 no LinkedIn"
+    },
+    "legal": {
+      "privacy": "Política de privacidade",
+      "terms": "Termos e condições",
+      "copyright": "© {{year}} OJAS 360. Todos os direitos reservados."
+    }
+  },
+  "common": {
+    "comingSoon": "Em breve",
+    "backHome": "Voltar ao início",
+    "exploreHome": "Explorar a página inicial",
+    "sectionPreview": "O que esta seção vai cobrir",
+    "inPreparation": "Em preparação para a Simhastha Kumbh Mela 2027",
+    "separator": "·",
+    "getDirections": "Direções",
+    "retry": "Tentar novamente",
+    "loading": "A carregar...",
+    "clearFilters": "Limpar filtros",
+    "all": "Todos",
+    "backToList": "Voltar",
+    "informationComingSoon": "Informação em breve",
+    "openExternal": "Open link",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "share": "Partilhar",
+    "close": "Fechar"
+  },
+  "forms": {
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "reset": "Limpar",
+    "required": "Este campo é obrigatório.",
+    "invalidEmail": "Por favor, insira um e-mail válido.",
+    "success": "Obrigado. Sua solicitação foi recebida.",
+    "submitting": "A enviar...",
+    "next": "Seguinte",
+    "back": "Anterior",
+    "requiredIndicator": "Obrigatório",
+    "optionalLabel": "Opcional",
+    "referenceIdLabel": "O seu ID de referência",
+    "copyReference": "Copiar ID",
+    "copied": "Copiado",
+    "trackApplication": "Acompanhar candidatura",
+    "submitAnother": "Enviar outro pedido",
+    "errorTitle": "Não foi possível enviar o pedido",
+    "errorRetry": "Ocorreu um erro ao guardar os seus dados. Verifique a ligação e tente novamente.",
+    "spamTooFast": "Reserve um momento para rever os dados antes de submeter.",
+    "consentPrefix": "Confirmo que as informações fornecidas são exatas e aceito a",
+    "consentLink": "Política de Privacidade",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Selecione uma opção",
+    "searchCountry": "Pesquisar país",
+    "noCountryFound": "Nenhum país encontrado.",
+    "addParticipant": "Adicionar participante",
+    "removeParticipant": "Remover",
+    "participantCount": "{{count}} / {{max}} participantes",
+    "validation": {
+      "required": "Este campo é obrigatório.",
+      "tooLong": "Este texto excede o comprimento máximo permitido.",
+      "invalidEmail": "Introduza um endereço de email válido.",
+      "invalidPhone": "Introduza um número de telefone válido (7–20 dígitos).",
+      "invalidNumber": "Introduza um número inteiro válido.",
+      "minOne": "Introduza pelo menos 1.",
+      "maxVisitors": "Máximo de 50 visitantes por registo.",
+      "maxCount": "Máximo de 5.000 participantes por pedido de grupo.",
+      "maxParticipants": "Máximo de 100 participantes listados por envio.",
+      "atLeastOneParticipant": "Adicione pelo menos um participante.",
+      "selectAtLeastOne": "Selecione pelo menos uma opção.",
+      "invalidDate": "Selecione uma data válida.",
+      "dateOrder": "A data de partida deve ser igual ou posterior à data de chegada.",
+      "ageMinimum": "Voluntários individuais devem ter 18 anos ou mais.",
+      "invalidAge": "Introduza uma idade válida.",
+      "consentRequired": "Confirme a declaração para continuar.",
+      "spamBlocked": "Não foi possível aceitar a submissão."
+    }
+  },
+  "errors": {
+    "generic": "Algo deu errado. Tente novamente.",
+    "notFoundTitle": "Página não encontrada",
+    "notFoundDescription": "A página procurada pode ter sido movida ou ainda está em preparação. Volte ao início para continuar explorando o OJAS 360.",
+    "network": "Não foi possível conectar agora. Verifique sua conexão e tente novamente."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Descobrir",
+      "title": "Explore a terra sagrada de Nashik e Trimbakeshwar",
+      "description": "Guias detalhados, caminhadas históricas, contexto arquitetônico e pontos tranquilos nas duas cidades sagradas estão em preparação.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "História do santuário fluvial, etiqueta para os banhos sagrados e pontos calmos pela manhã."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Arquitetura do templo, caminhos de Brahmagiri e orientações para preparar a visita."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Santuários históricos, árvores antigas e vielas culturais autoguiadas."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Tradições do tanque sagrado, colunatas esculpidas e refúgios de silêncio."
+        },
+        "godavari": {
+          "title": "Ghats do Godavari",
+          "detail": "Ghats conectados à beira do rio, mirantes para o aarti noturno e patrimônio restaurado."
+        },
+        "events": {
+          "title": "Eventos",
+          "detail": "Encontros culturais, noites musicais e celebrações espirituais após anúncio oficial."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Experiências",
+      "title": "Jornadas espirituais e culturais selecionadas",
+      "description": "Guias cuidadosos para ajudar visitantes internacionais a compreender e respeitar as tradições da Simhastha Kumbh chegarão em breve.",
+      "highlights": {
+        "ghats": {
+          "title": "Os ghats sagrados",
+          "detail": "Compreender o ritmo espiritual dos rituais da aurora, oferendas florais e banhos no Godavari."
+        },
+        "akhadas": {
+          "title": "As Akhadas",
+          "detail": "Contexto cultural respeitoso sobre as antigas linhagens monásticas indianas e seus ensinamentos."
+        },
+        "culture": {
+          "title": "A cultura viva",
+          "detail": "Hospitalidade tradicional de Maharashtra, artes clássicas, culinária vegetariana local e artesanato sacro."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Planeje sua visita",
+      "title": "Planejamento de viagem e orientação",
+      "description": "Roteiros completos, orientações regionais, panoramas de hospedagem e recursos de assistência estão sendo preparados com cuidado.",
+      "highlights": {
+        "prepare": {
+          "title": "Guia de viagem",
+          "detail": "Rotas de chegada a Nashik e Trimbakeshwar, clima e etiqueta cultural."
+        },
+        "stay": {
+          "title": "Hospedagem",
+          "detail": "Visão geral verificada de bairros com hotéis, estadias históricas e zonas de acolhimento."
+        },
+        "transportation": {
+          "title": "Transporte",
+          "detail": "Orientações claras sobre conexões ferroviárias, rodoviárias, aéreas e rotas a pé."
+        },
+        "assistance": {
+          "title": "Assistência ao visitante",
+          "detail": "Orientação multilíngue, acessibilidade, visão geral do OJAS AI, perguntas frequentes e canais de emergência."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Participe",
+      "title": "Servir com gentileza e propósito",
+      "description": "Oportunidades para indivíduos, universidades e empresas apoiarem a hospitalidade internacional estarão disponíveis em breve.",
+      "highlights": {
+        "individual": {
+          "title": "Voluntariado",
+          "detail": "Apoio em idiomas, orientação cultural, sustentabilidade e atendimento em balcões de boas-vindas."
+        },
+        "college": {
+          "title": "Participação universitária",
+          "detail": "Programas estruturados de estudantes embaixadores em parceria com instituições acadêmicas."
+        },
+        "corporate": {
+          "title": "Participação corporativa",
+          "detail": "Iniciativas de voluntariado em equipe voltadas a uma experiência responsável."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Parceiros",
+      "title": "Colaborando para um encontro acolhedor",
+      "description": "Informações para instituições culturais, grupos hoteleiros, universidades e parceiros globais de viagem serão publicadas aqui em breve.",
+      "highlights": {
+        "hospitality": {
+          "title": "Hospitalidade e cultura",
+          "detail": "Parceria com guardiões, artesãos e anfitriões locais para experiências calmas e dignas."
+        },
+        "civic": {
+          "title": "Seja parceiro",
+          "detail": "Canais dedicados para propostas de parceria serão abertos antes de 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Sobre nós",
+      "title": "A visão por trás do OJAS 360",
+      "description": "O OJAS 360 foi concebido como um companheiro tranquilo e moderno para quem visita a Simhastha Kumbh Mela 2027 em Nashik e Trimbakeshwar. Nossa história completa, FAQ e contato chegarão em breve.",
+      "highlights": {
+        "mission": {
+          "title": "Sobre o Kumbh",
+          "detail": "Narrativa editorial clara e respeitosa apresentando o significado duradouro da Simhastha Kumbh."
+        },
+        "faqs": {
+          "title": "Perguntas frequentes",
+          "detail": "Respostas diretas para as dúvidas mais comuns de visitantes de primeira viagem."
+        },
+        "contact": {
+          "title": "Contato",
+          "detail": "Canais diretos para visitantes e imprensa serão divulgados antes do lançamento."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Legal",
+      "title": "Política de privacidade",
+      "description": "Nossa política completa de privacidade será publicada em breve. Esta prévia não coleta dados pessoais nem exige conta."
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "Termos e condições",
+      "description": "Os termos e condições completos para o uso dos recursos do OJAS 360 serão publicados aqui antes do lançamento público."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Voluntariado",
+    "title": "Seja a mudança. Faça parte do Kumbh.",
+    "subtitle": "Um evento desta escala torna-se possível graças a milhares de pessoas dedicadas. Junte-se a nós para acolher visitantes, apoiar comunidades e criar uma experiência marcante para milhões.",
+    "registerCta": "Registar como voluntário",
+    "trackCta": "Acompanhar candidatura",
+    "opportunitiesEyebrow": "Áreas de serviço",
+    "opportunitiesTitle": "Categorias de voluntariado",
+    "opportunitiesSubtitle": "Explore as dez áreas onde voluntários apoiam hospitalidade, orientação, limpeza e apoio ao visitante.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Assistência a visitantes internacionais",
+        "description": "Ajude visitantes globais com costumes locais, balcões de orientação e informações essenciais."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Guia turístico e hospitalidade",
+        "description": "Receba viajantes com cordialidade e partilhe contexto respeitoso sobre locais sagrados."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Apoio à circulação e orientação",
+        "description": "Facilite o fluxo pedonal e ajude a encontrar entradas e serviços sinalizados."
+      },
+      "informationDeskManagement": {
+        "title": "Gestão de balcões de informação",
+        "description": "Atenda postos de acolhimento com materiais precisos e comunicação serena."
+      },
+      "languageTranslation": {
+        "title": "Tradução de idiomas",
+        "description": "Aproxime idiomas para visitantes internacionais e nacionais."
+      },
+      "medicalSupportCoordination": {
+        "title": "Coordenação de apoio médico",
+        "description": "Oriente visitantes para postos médicos oficiais e apoie logística não clínica."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Apoio digital e técnico",
+        "description": "Ajude com mapas digitais, ferramentas multilingues e conectividade básica."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Sensibilização ambiental e limpeza",
+        "description": "Promova separação de resíduos, menos plástico e cuidado junto ao rio Godavari."
+      },
+      "culturalEventAssistance": {
+        "title": "Apoio a eventos culturais",
+        "description": "Apoie acessibilidade, lugares e logística em eventos culturais."
+      },
+      "communitySupport": {
+        "title": "Apoio comunitário",
+        "description": "Ofereça assistência atenta a idosos, famílias e visitantes que precisem de apoio extra."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Registo de voluntários",
+    "title": "Como gostaria de participar como voluntário?",
+    "subtitle": "Escolha o percurso mais adequado. Os seus dados mantêm-se se mudar de idioma.",
+    "noteNoBenefits": "O voluntariado é uma iniciativa voluntária de serviço comunitário. O registo não promete certificados, bolsas ou benefícios financeiros.",
+    "paths": {
+      "college": {
+        "title": "Através da minha faculdade",
+        "description": "Registe-se como estudante individual ou inscreva um grupo coordenado pela instituição."
+      },
+      "corporate": {
+        "title": "Através da minha empresa",
+        "description": "Coordene voluntariado empresarial e envolvimento comunitário."
+      },
+      "individual": {
+        "title": "Como indivíduo",
+        "description": "Participe de forma independente no apoio ao visitante (18 anos ou mais)."
+      }
+    },
+    "collegeMode": {
+      "label": "Escolha o modo de participação",
+      "individual": "Estudante individual",
+      "group": "Grupo coordenado pela instituição"
+    },
+    "fields": {
+      "fullName": "Nome completo",
+      "email": "Email",
+      "officialEmail": "Email institucional",
+      "phone": "Telefone",
+      "college": "Universidade ou faculdade",
+      "department": "Departamento",
+      "academicYear": "Ano académico",
+      "studentId": "Número de estudante",
+      "skills": "Competências",
+      "languages": "Idiomas conhecidos",
+      "interests": "Áreas de interesse",
+      "preferredDates": "Datas preferidas",
+      "availability": "Disponibilidade",
+      "organizationName": "Nome da instituição",
+      "companyName": "Nome da empresa",
+      "organizationType": "Tipo de organização",
+      "representativeName": "Nome do coordenador / representante",
+      "designation": "Cargo",
+      "participantCount": "Número de colaboradores participantes",
+      "csrInterest": "Interesse em RSC / envolvimento comunitário",
+      "message": "Mensagem adicional",
+      "participantsTitle": "Lista de participantes",
+      "participantsHelp": "Adicione os dados de cada membro participante (até 100 linhas).",
+      "employeesTitle": "Lista de colaboradores (opcional)",
+      "employeesHelp": "Opcionalmente liste agora os membros participantes (até 100 linhas).",
+      "age": "Idade",
+      "ageHelper": "Voluntários individuais devem ter pelo menos 18 anos.",
+      "city": "Cidade",
+      "emergencyContactName": "Contacto de emergência (nome)",
+      "emergencyContactPhone": "Contacto de emergência (telefone)",
+      "roleOrDept": "Departamento / função",
+      "yearOrNote": "Ano académico / nota"
+    },
+    "skills": {
+      "communication": "Comunicação",
+      "hospitality": "Hospitalidade",
+      "firstAid": "Noções de primeiros socorros",
+      "crowdManagement": "Orientação pública",
+      "translation": "Tradução",
+      "itSupport": "Apoio digital / TI",
+      "eventCoordination": "Coordenação de eventos",
+      "accessibility": "Apoio à acessibilidade",
+      "sustainability": "Sustentabilidade",
+      "documentation": "Documentação"
+    },
+    "orgTypes": {
+      "corporation": "Empresa / Corporação",
+      "startup": "Startup / PME",
+      "ngo": "ONG / Sem fins lucrativos",
+      "university": "Universidade / Faculdade",
+      "hospitalityGroup": "Grupo hoteleiro",
+      "culturalInstitution": "Instituição cultural",
+      "publicBody": "Entidade pública / cívica",
+      "other": "Outro"
+    },
+    "success": {
+      "title": "Candidatura recebida",
+      "description": "Obrigado por apoiar os visitantes do Simhastha Kumbh. Guarde o seu ID de referência para consultar o estado."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Estado da candidatura",
+    "title": "Acompanhar candidatura de voluntariado",
+    "subtitle": "Introduza o ID de referência e o email utilizados no registo. Por privacidade, apenas o estado atual é apresentado.",
+    "referenceLabel": "ID de referência",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "Email",
+    "submit": "Verificar estado",
+    "notFound": "Nenhuma candidatura correspondente encontrada. Verifique o ID de referência e o email.",
+    "submittedOn": "Submetida em",
+    "categoryLabel": "Categoria",
+    "timelineTitle": "Estado",
+    "statuses": {
+      "pending": "Pendente",
+      "under_review": "Em análise",
+      "approved": "Aprovada",
+      "rejected": "Rejeitada"
+    },
+    "categories": {
+      "college": "Faculdade",
+      "corporate": "Empresa",
+      "individual": "Individual"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Parceiros",
+    "title": "Juntos tornamos isto possível.",
+    "subtitle": "A OJAS 360 colabora com organizações responsáveis, grupos hoteleiros e instituições dedicados a acolher visitantes em Nashik e Trimbakeshwar.",
+    "cta": "Seja parceiro da OJAS 360",
+    "placeholderTile": "A sua organização aqui",
+    "categoriesNote": "Os parceiros confirmados aparecerão aqui após aprovação e publicação.",
+    "categories": {
+      "title-partners": "Parceiros principais",
+      "associate-partners": "Parceiros associados",
+      "technology-partners": "Parceiros tecnológicos",
+      "hospitality-partners": "Parceiros de hospitalidade",
+      "community-csr-partners": "Parceiros comunitários e RSC",
+      "knowledge-institutional-partners": "Parceiros institucionais e de conhecimento"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Pedido de parceria",
+    "title": "Seja parceiro da OJAS 360",
+    "subtitle": "Indique como a sua organização deseja contribuir para hospitalidade, apoio ao visitante, tecnologia ou cultura no Simhastha Kumbh.",
+    "fields": {
+      "organizationName": "Nome da organização",
+      "organizationType": "Tipo de organização",
+      "contactPerson": "Pessoa de contacto",
+      "designation": "Cargo",
+      "email": "Email oficial",
+      "phone": "Telefone",
+      "partnershipCategory": "Categoria de parceria",
+      "proposedContribution": "Contribuição proposta",
+      "message": "Mensagem"
+    },
+    "success": {
+      "title": "Pedido de parceria recebido",
+      "description": "Obrigado pelo contacto. Guarde o seu ID de referência para correspondência futura."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Acolhimento de visitantes",
+    "title": "Prepare a sua viagem ao Kumbh",
+    "subtitle": "Partilhe algumas preferências de viagem para ver um roteiro de exemplo. Alterar o idioma atualiza o site sem limpar os seus dados.",
+    "stepProgress": "Passo {{current}} de {{total}}",
+    "steps": {
+      "preferences": "Idioma e origem",
+      "travel": "Detalhes da viagem",
+      "interests": "Interesses e estadia",
+      "review": "Rever e confirmar"
+    },
+    "fields": {
+      "preferredLanguage": "Idioma preferido",
+      "preferredLanguageHelp": "Selecionar um idioma atualiza o site de imediato.",
+      "country": "País",
+      "fullName": "Nome completo",
+      "email": "Email",
+      "arrivalLocation": "Local de chegada",
+      "arrivalDate": "Data de chegada",
+      "departureDate": "Data de partida",
+      "numberOfVisitors": "Número de visitantes",
+      "interests": "Interesses",
+      "accommodationPreference": "Preferência de alojamento",
+      "notes": "Notas adicionais"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Estação Nashik Road",
+      "nashikAirport": "Aeroporto de Nashik (Ozar)",
+      "mumbaiAirport": "Aeroporto Internacional de Mumbai",
+      "puneAirport": "Aeroporto de Pune",
+      "roadHighway": "Por estrada",
+      "other": "Outro / indeciso"
+    },
+    "interests": {
+      "ghats": "Ghats sagrados",
+      "temples": "Templos e santuários",
+      "akhadas": "Akhadas e discursos",
+      "culture": "Artes e cultura viva",
+      "cuisine": "Cozinha regional",
+      "heritage": "Passeios históricos",
+      "nature": "Natureza Sahyadri",
+      "reflection": "Reflexão serena"
+    },
+    "accommodations": {
+      "hotel": "Hotel",
+      "heritageStay": "Estadia histórica",
+      "guestHouse": "Casa de hóspedes",
+      "ashram": "Ashram / estadia comunitária",
+      "undecided": "Ainda por decidir"
+    },
+    "submit": "Guardar plano e ver exemplo",
+    "success": {
+      "title": "O seu plano de viagem foi guardado",
+      "description": "Guarde o seu ID de referência de registo."
+    },
+    "itinerary": {
+      "title": "Itinerário de exemplo (demonstração)",
+      "disclaimer": "Este resumo é um exemplo ilustrativo com base nas suas preferências. Confirme sempre datas, rotas, horários e reservas junto de fontes oficiais.",
+      "dayLabel": "Dia {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Chegada e orientação junto ao Godavari",
+          "description": "Instale-se em Nashik, dê um passeio calmo pelos ghats e consulte a orientação local."
+        },
+        "temples": {
+          "title": "Templos sagrados e Trimbakeshwar",
+          "description": "Planeie uma visita tranquila aos santuários venerados, incluindo Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Linhagens espirituais e discursos públicos",
+          "description": "Explore palestras públicas anunciadas e tradições monásticas antigas dos Akhadas."
+        },
+        "culture": {
+          "title": "Património vivo, música e gastronomia",
+          "description": "Descubra a hospitalidade de Maharashtra, música clássica, artesanato e cozinha vegetariana local."
+        },
+        "heritage": {
+          "title": "Panchavati e bairros históricos",
+          "description": "Caminhe por pátios com figueiras-de-bengala, santuários antigos e ruas da velha Nashik."
+        },
+        "nature": {
+          "title": "Encostas de Brahmagiri e Kushavarta Kund",
+          "description": "Desfrute da serenidade matinal em Trimbakeshwar e das colunatas de Kushavarta Kund."
+        },
+        "departure": {
+          "title": "Reflexão serena e partida",
+          "description": "Reserve um momento tranquilo pela manhã antes de seguir para o ponto de partida."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Apoio ao visitante",
+    "title": "Assistência e perdidos e achados",
+    "subtitle": "Envie um pedido não urgente ou comunique um objeto perdido para análise da equipa.",
+    "emergencyBannerTitle": "Aviso importante",
+    "emergencyBannerText": "Este formulário não contacta serviços de emergência. Em caso de emergência, ligue para os números oficiais de emergência.",
+    "emergencyNumbersLabel": "Números oficiais de emergência",
+    "emergencyNumbersPlaceholder": "Os números oficiais verificados de emergência serão publicados aqui pelos administradores.",
+    "fields": {
+      "type": "Tipo de pedido",
+      "name": "Nome completo",
+      "phone": "Telefone",
+      "email": "Email",
+      "message": "Descreva como podemos ajudar"
+    },
+    "types": {
+      "support": "Apoio geral",
+      "lost_found": "Perdidos e achados",
+      "missing_person": "Pessoa desaparecida (acompanhamento não urgente)",
+      "other": "Outro"
+    },
+    "success": {
+      "title": "Pedido enviado",
+      "description": "Obrigado por contactar o apoio ao visitante. Guarde o seu ID de referência."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Iniciar acolhimento visitante",
+    "safetyRequest": "Assistência e perdidos e achados",
+    "stay": "Alojamento",
+    "transport": "Transportes",
+    "map": "Abrir mapa",
+    "safety": "Segurança e apoio"
+  },
+  "experienceActions": {
+    "guide": "Compreender o Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Verificado",
+    "source": "Fonte",
+    "sampleData": "Dados de exemplo",
+    "comingSoon": "Informação em breve"
+  },
+  "categories": {
+    "destination": "Destinos",
+    "hospital": "Hospital",
+    "police": "Polícia",
+    "parking": "Estacionamento",
+    "toilet": "Sanitários",
+    "food": "Alimentação",
+    "drinking_water": "Água potável",
+    "transport_hub": "Centro de transportes",
+    "accommodation": "Alojamento",
+    "information_centre": "Centro de informação",
+    "ghat": "Ghat",
+    "temple": "Templo",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Lugares sagrados de Nashik e Trimbakeshwar",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Abrir mapa",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Informação em breve",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Explorar Nashik e Trimbakeshwar",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Informações de multidão em tempo real não estão disponíveis. Aparecerão apenas com fonte verificada.",
+    "notConfiguredTitle": "Mapa não configurado",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Usar a minha localização",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Direções",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Informação em breve",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Alojamento",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Contactos em breve",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Transportes",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Momentos que definem o Kumbh.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "As datas oficiais serão anunciadas. Consulte as fontes oficiais.",
+    "exploreEvent": "Explorar evento",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Compreender o Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Segurança e apoio",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Este site não contacta os serviços de emergência. Use os números oficiais de emergência.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Os números oficiais aparecerão aqui",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Partilhar a minha localização",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "O Seu Guia Pessoal do Kumbh",
+    "subtitle": "Faça perguntas simples sobre tradições, locais, preparação de viagem, etiqueta e uso do OJAS 360 no seu idioma.",
+    "fabLabel": "Perguntar ao OJAS AI",
+    "panelTitle": "Assistente OJAS AI",
+    "openFullPage": "Abrir página inteira",
+    "closeWidget": "Fechar assistente",
+    "demoBadge": "Modo demo",
+    "demoBanner": "Modo demo: respostas de exemplo, sem IA ao vivo",
+    "disclaimer": "O OJAS AI pode cometer erros. Para informações oficiais e emergências, utilize fontes oficiais.",
+    "inputPlaceholder": "Pergunte sobre tradições, lugares ou preparação...",
+    "inputLabel": "Mensagem para OJAS AI",
+    "send": "Enviar",
+    "stop": "Parar",
+    "newConversation": "Nova conversa",
+    "deleteConversation": "Excluir conversa",
+    "deletedNotice": "Conversa removida desta sessão.",
+    "copyMessage": "Copiar resposta",
+    "copied": "Copiado",
+    "listen": "Entrada por voz",
+    "stopListening": "Parar de ouvir",
+    "readAloud": "Ler em voz alta",
+    "stopReading": "Parar leitura",
+    "typing": "OJAS AI está escrevendo...",
+    "welcomeTitle": "Namaste! Como posso ajudar?",
+    "welcomeBody": "Pergunte em qualquer um dos 22 idiomas suportados. Nunca invento datas oficiais, preços ou números de emergência.",
+    "followUpsTitle": "Sugestões seguintes",
+    "suggestionsTitle": "Experimente perguntar",
+    "errorGeneric": "Não foi possível obter resposta agora. Tente novamente.",
+    "errorNetwork": "Problema de ligação ao OJAS AI. Tente novamente.",
+    "errorOffline": "Parece estar offline. Verifique a sua ligação.",
+    "errorRateLimit": "Demasiadas mensagens num curto espaço de tempo. Aguarde um momento.",
+    "errorEmpty": "Escreva uma pergunta antes de enviar.",
+    "errorTooLong": "As mensagens estão limitadas a 1.000 caracteres.",
+    "retry": "Tentar novamente",
+    "voiceError": "Não foi possível iniciar a voz. Verifique as permissões do microfone.",
+    "safetyLinkLabel": "Segurança e contactos oficiais",
+    "youLabel": "Você",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "O que torna o Kumbh especial?",
+      "Como chego a Trimbakeshwar?",
+      "Onde posso encontrar alojamento?",
+      "O que devem saber os visitantes internacionais?",
+      "Onde fica o hospital mais próximo?",
+      "O que devo levar ao visitar os ghats?"
+    ]
+  }
+}

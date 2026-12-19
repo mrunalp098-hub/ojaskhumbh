@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Где свако путовање проналази водича. Откријте традиције, света места и безвремену духовност Simhastha Kumbh Mela 2027 у Nashik и Trimbakeshwar."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Ваш потпуни пратилац за Kumbh",
+    "tagline": "Где свако путовање проналази водича.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Махараштра, Индија"
+  },
+  "a11y": {
+    "skipToContent": "Прескочи на главни садржај",
+    "mainNav": "Главна навигација",
+    "mobileNav": "Мобилна навигација",
+    "openMenu": "Отвори мени",
+    "closeMenu": "Затвори мени",
+    "scrollToExplore": "Скролујте да истражите Kumbh",
+    "languageSelector": "Изаберите језик",
+    "languageList": "Доступни језици",
+    "selectedLanguage": "Тренутно изабран",
+    "socialLinks": "Друштвене мреже",
+    "footerNav": "Навигација у подножју",
+    "breadcrumb": "Путања странице"
+  },
+  "nav": {
+    "home": "Почетна",
+    "discover": "Откријте",
+    "experiences": "Искуства",
+    "planYourVisit": "Планирање",
+    "volunteer": "Волонтери",
+    "partners": "Партнери",
+    "about": "О нама",
+    "cta": "Планирајте путовање"
+  },
+  "language": {
+    "menuTitle": "Изаберите језик",
+    "searchLabel": "Претражи језике",
+    "searchPlaceholder": "Тражи по називу",
+    "clearSearch": "Обриши претрагу",
+    "closeLabel": "Затвори избор језика",
+    "noResults": "Није пронађен ниједан језик.",
+    "footerLabel": "Језик"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Махараштра, Индија",
+    "title": "Где вера сусреће вечност.",
+    "description": "Откријте изузетно духовно окупљање човечанства. Доживите традиције, културу и безвремену духовност Simhastha Kumbh.",
+    "primaryCta": "Истражите искуство",
+    "secondaryCta": "Планирајте путовање",
+    "imageAlt": "Златна зора изнад историјских гатова реке Godavari и храмова у Nashik у Индији са упаљеним уљаним лампама"
+  },
+  "experience": {
+    "eyebrow": "Доживите Kumbh",
+    "title": "Више од окупљања. Безвремено искуство.",
+    "subtitle": "Укорењена у вековима преданости уз свету Godavari, Simhastha Kumbh позива путнике из целог света у живо наслеђе.",
+    "exploreCta": "Истражи",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Свете воде",
+        "title": "Свети гатови",
+        "description": "Сиђите клесаним каменим степеницама у мирне воде Godavari, где јутарњи обреди и света купања спајају генерације.",
+        "imageAlt": "Симетричне камене степенице које воде ка мирној смарагдној води храмског базена окруженог древним павиљонима"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Древне лозе",
+        "title": "Akhadas",
+        "description": "Упознајте древне монашке редове и духовне заједнице Индије, дисциплиноване традиције и филозофске разговоре.",
+        "imageAlt": "Духовни аскети у шафрановим одорама мирно корачају сунчаним двориштем храма са месинганим посудама и венцима невена"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Наслеђе и гостопримство",
+        "title": "Жива култура",
+        "description": "Уроните у топлину Махараштре – од вечерњих аарти песама и класичне музике до цветних дарова, домаће кухиње и заната.",
+        "imageAlt": "Историјско двориште храма у хладу светог бањана са упаљеним месинганим лампама и венцима цвећа"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Откријте Nashik и Trimbakeshwar",
+    "title": "Истражите свету земљу.",
+    "subtitle": "Пет поштованих светиња и речних знаменитости које обликују духовну географију Simhastha Kumbh.",
+    "cardCta": "Истражи место",
+    "sectionCta": "Сва одредишта",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Обала Nashik",
+        "description": "Духовно срце реке Godavari у Nashik, поштовано због древних обреда купања и молитви у зору и сумрак.",
+        "imageAlt": "Панорамски златни излазак сунца изнад светих гатова Ramkund са храмовима у мирној води"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Подножје Brahmagiri",
+        "description": "Древни храм од црног базалта испред магловитих врхова Сахјадри, један од дванаест светих Џјотирлинга Индије.",
+        "imageAlt": "Клесани црни базалтни торњеви храма Trimbakeshwar испред зелених планина Сахјадри у јутарњој магли"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Стари Nashik",
+        "description": "Мирна историјска четврт у сенци светих бањана, пуна светиња и камених дворишта везаних за Рамајану.",
+        "imageAlt": "Крошња старог бањана изнад стубова храма украшених невеном и месинганим лампама у Panchavati"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Тихи степенасти свети базен окружен колонадама, поштован као симболички извор реке Godavari.",
+        "imageAlt": "Мирна зелена вода Kushavarta Kund уоквирена базалтним степеницама и традиционалним павиљонима"
+      },
+      "godavari": {
+        "name": "Гатови Godavari",
+        "location": "Nashik",
+        "description": "Километри историјских речних степеница које спајају древне храмове, цветне дарове и вечерњи аарти.",
+        "imageAlt": "Вечерњи поглед на гатове Godavari осветљене стотинама топлих глинених лампица на тамној води"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Планирајте посету",
+    "title": "Ваше путовање почиње овде.",
+    "subtitle": "Промишљен пут у четири корака који помаже гостима да се мирно припреме и путују сигурно.",
+    "cta": "Започните планирање",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Припремите путовање",
+        "description": "Упознајте локална правила понашања, савете за пут и оријентацију пре доласка."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Пронађите смештај",
+        "description": "Истражите четврти и гостољубиве могућности смештаја у Nashik и Trimbakeshwar."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Истражите Kumbh",
+        "description": "Обилазите свете гатове, храмове и културна места уз одабране пешачке руте."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Затражите помоћ",
+        "description": "Приступите упутствима за посетиоце, подацима о приступачности и контактима подршке."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Будите део нечег изванредног.",
+    "description": "Откријте дух Kumbh, повежите се са традицијама и крените на незаборавно путовање.",
+    "button": "Планирајте Kumbh путовање",
+    "imageAlt": "Мирна вечерња панорама реке Godavari у љубичастом сумраку са стотинама плутајућих лампица"
+  },
+  "footer": {
+    "description": "Међународни пратилац који води сваког путника кроз свето наслеђе, одредишта и гостопримство Simhastha Kumbh Mela 2027 у Nashik и Trimbakeshwar.",
+    "tagline": "Где свако путовање проналази водича.",
+    "languageLabel": "Језик",
+    "columns": {
+      "discover": {
+        "title": "Откријте",
+        "links": {
+          "aboutKumbh": "О Kumbh",
+          "destinations": "Одредишта",
+          "experiences": "Искуства",
+          "events": "Догађаји"
+        }
+      },
+      "plan": {
+        "title": "Планирање",
+        "links": {
+          "travelGuide": "Водич путовања",
+          "accommodation": "Смештај",
+          "transportation": "Превоз",
+          "visitorAssistance": "Помоћ посетиоцима"
+        }
+      },
+      "involved": {
+        "title": "Укључите се",
+        "links": {
+          "volunteer": "Волонтирање",
+          "college": "Студентско учешће",
+          "corporate": "Пословно учешће",
+          "partner": "Постаните партнер"
+        }
+      },
+      "support": {
+        "title": "Подршка",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Честа питања",
+          "emergency": "Хитна помоћ",
+          "contact": "Контакт"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 на Instagram-у",
+      "youtube": "OJAS 360 на YouTube-у",
+      "x": "OJAS 360 на X-у",
+      "linkedin": "OJAS 360 на LinkedIn-у"
+    },
+    "legal": {
+      "privacy": "Политика приватности",
+      "terms": "Услови коришћења",
+      "copyright": "© {{year}} OJAS 360. Сва права задржана."
+    }
+  },
+  "common": {
+    "comingSoon": "Ускоро",
+    "backHome": "Повратак на почетну",
+    "exploreHome": "Погледај почетну страницу",
+    "sectionPreview": "Шта ће овај одељак садржати",
+    "inPreparation": "У припреми за Simhastha Kumbh Mela 2027",
+    "separator": "·",
+    "getDirections": "Упутства",
+    "retry": "Покушај поново",
+    "loading": "Учитавање...",
+    "clearFilters": "Очисти филтере",
+    "all": "Све",
+    "backToList": "Назад",
+    "informationComingSoon": "Информације ускоро",
+    "openExternal": "Open link",
+    "copy": "Копирај",
+    "copied": "Копирано",
+    "share": "Подели",
+    "close": "Затвори"
+  },
+  "forms": {
+    "submit": "Пошаљи",
+    "cancel": "Откажи",
+    "reset": "Поништи",
+    "required": "Ово поље је обавезно.",
+    "invalidEmail": "Унесите важећу адресу е-поште.",
+    "success": "Хвала. Ваш захтев је примљен.",
+    "submitting": "Слање...",
+    "next": "Даље",
+    "back": "Назад",
+    "requiredIndicator": "Обавезно",
+    "optionalLabel": "Опционо",
+    "referenceIdLabel": "Ваш референтни број",
+    "copyReference": "Копирај ID",
+    "copied": "Копирано",
+    "trackApplication": "Прати пријаву",
+    "submitAnother": "Пошаљи нову",
+    "errorTitle": "Нисмо могли да пошаљемо захтев",
+    "errorRetry": "Дошло је до грешке при чувању података. Проверите везу и покушајте поново.",
+    "spamTooFast": "Одвојите тренутак да проверите податке пре слања.",
+    "consentPrefix": "Потврђујем да су наведени подаци тачни и прихватам",
+    "consentLink": "Политику приватности",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Изаберите опцију",
+    "searchCountry": "Претражи земљу",
+    "noCountryFound": "Није пронађена одговарајућа земља.",
+    "addParticipant": "Додај учесника",
+    "removeParticipant": "Уклони",
+    "participantCount": "{{count}} / {{max}} учесника",
+    "validation": {
+      "required": "Ово поље је обавезно.",
+      "tooLong": "Текст прелази максимално дозвољену дужину.",
+      "invalidEmail": "Унесите важећу адресу е-поште.",
+      "invalidPhone": "Унесите важећи број телефона (7–20 цифара).",
+      "invalidNumber": "Унесите важећи цео број.",
+      "minOne": "Унесите најмање 1.",
+      "maxVisitors": "Максимално 50 посетилаца по регистрацији.",
+      "maxCount": "Максимално 5.000 учесника по групном упиту.",
+      "maxParticipants": "Максимално 100 наведених учесника по пријави.",
+      "atLeastOneParticipant": "Додајте бар једног учесника.",
+      "selectAtLeastOne": "Изаберите бар једну опцију.",
+      "invalidDate": "Изаберите важећи датум.",
+      "dateOrder": "Датум одласка мора бити исти или каснији од датума доласка.",
+      "ageMinimum": "Индивидуални волонтери морају имати 18 или више година.",
+      "invalidAge": "Унесите важеће године.",
+      "consentRequired": "Потврдите изјаву да бисте наставили.",
+      "spamBlocked": "Пријава није могла бити прихваћена."
+    }
+  },
+  "errors": {
+    "generic": "Нешто је пошло наопако. Покушајте поново.",
+    "notFoundTitle": "Страница није пронађена",
+    "notFoundDescription": "Тражена страница је можда премештена или је још у припреми. Вратите се на почетну страницу OJAS 360.",
+    "network": "Тренутно није могуће повезивање. Проверите интернет везу."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Откријте",
+      "title": "Света земља Nashik и Trimbakeshwar",
+      "description": "Детаљни водичи, шетње наслеђем, архитектонски контекст и мирни видиковци тренутно се припремају.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Историја речног светишта, правила светог купања и мирни јутарњи погледи."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Архитектура храма, стазе уз Brahmagiri и савети за посету."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Историјска светишта, древни бањани и самосталне културне стазе."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Традиције светог базена, колонаде и тиха места."
+        },
+        "godavari": {
+          "title": "Гатови Godavari",
+          "detail": "Повезана обала, места за вечерњи аарти и обновљено наслеђе."
+        },
+        "events": {
+          "title": "Догађаји",
+          "detail": "Културна окупљања, музичке вечери и свечаности након званичне објаве."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Искуства",
+      "title": "Одабрана духовна и културна путовања",
+      "description": "Ускоро стижу пажљиво израђени водичи за разумевање и поштовање традиција Simhastha Kumbh.",
+      "highlights": {
+        "ghats": {
+          "title": "Свети гатови",
+          "detail": "Разумевање ритма јутарњих обреда, цветних дарова и купања уз Godavari."
+        },
+        "akhadas": {
+          "title": "Akhadas",
+          "detail": "Поштовање културног контекста древних индијских редова."
+        },
+        "culture": {
+          "title": "Жива култура",
+          "detail": "Традиционално гостопримство Махараштре, класичне уметности, вегетаријанска кухиња и занати."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Планирање",
+      "title": "Планирање путовања и подршка гостима",
+      "description": "Пажљиво се припремају потпуни планови пута, савети, прегледи смештаја и ресурси помоћи.",
+      "highlights": {
+        "prepare": {
+          "title": "Водич путовања",
+          "detail": "Правци доласка до Nashik и Trimbakeshwar, клима и културни бонтон."
+        },
+        "stay": {
+          "title": "Смештај",
+          "detail": "Проверен преглед четврти са хотелима, традиционалним смештајем и гостињским зонама."
+        },
+        "transportation": {
+          "title": "Превоз",
+          "detail": "Јасне информације о железничким, друмским, ваздушним и пешачким рутама."
+        },
+        "assistance": {
+          "title": "Помоћ посетиоцима",
+          "detail": "Вишејезично усмеравање, приступачност, OJAS AI, честа питања и хитне службе."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Укључите се",
+      "title": "Помажите са пажњом и сврхом",
+      "description": "Прилике за појединце, универзитете и компаније у подршци међународном гостопримству стижу ускоро.",
+      "highlights": {
+        "individual": {
+          "title": "Волонтирање",
+          "detail": "Језичка подршка, културна оријентација, одрживост и инфо пултови."
+        },
+        "college": {
+          "title": "Студентско учешће",
+          "detail": "Програми студентских амбасадора у сарадњи са образовним установама."
+        },
+        "corporate": {
+          "title": "Пословно учешће",
+          "detail": "Тимско волонтирање усмерено на одговорно искуство посетилаца."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Партнери",
+      "title": "Сарадња за гостољубиво окупљање",
+      "description": "Информације за културне установе, хотеле, универзитете и путничке партнере биће ускоро објављене.",
+      "highlights": {
+        "hospitality": {
+          "title": "Гостопримство и култура",
+          "detail": "Сарадња са локалним занатлијама и домаћинима."
+        },
+        "civic": {
+          "title": "Постаните партнер",
+          "detail": "Канали за пријаве партнерства отварају се уочи 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "О нама",
+      "title": "Визија иза OJAS 360",
+      "description": "OJAS 360 осмишљен је као миран, модеран пратилац за посетиоце Simhastha Kumbh Mela 2027 у Nashik и Trimbakeshwar.",
+      "highlights": {
+        "mission": {
+          "title": "О Kumbh",
+          "detail": "Јасно и достојанствено представљање трајног значаја Simhastha Kumbh."
+        },
+        "faqs": {
+          "title": "Честа питања",
+          "detail": "Једноставни одговори на најчешћа питања првих посетилаца."
+        },
+        "contact": {
+          "title": "Контакт",
+          "detail": "Директни канали за упите биће објављени пре покретања."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Правно",
+      "title": "Политика приватности",
+      "description": "Потпуна политика приватности биће ускоро објављена. Овај преглед не прикупља личне податке."
+    },
+    "terms": {
+      "eyebrow": "Правно",
+      "title": "Услови коришћења",
+      "description": "Потпуни услови коришћења за OJAS 360 биће објављени овде пре јавног покретања."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Волонтирање",
+    "title": "Будите промена. Будите део Kumbh-а.",
+    "subtitle": "Догађај ових размера могућ је захваљујући хиљадама посвећених људи. Придружите нам се у дочеку посетилаца и подршци заједницама.",
+    "registerCta": "Пријави се као волонтер",
+    "trackCta": "Прати пријаву",
+    "opportunitiesEyebrow": "Области служења",
+    "opportunitiesTitle": "Категорије волонтерских прилика",
+    "opportunitiesSubtitle": "Истражите десет области у којима волонтери подржавају гостопримство, усмеравање, чистоћу и бригу о посетиоцима.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Помоћ међународним посетиоцима",
+        "description": "Помозите гостима из целог света са локалним обичајима и основним сналажењем."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Туристичко вођење и гостопримство",
+        "description": "Срдачно дочекајте путнике уз поштовање светих места."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Усмеравање јавности",
+        "description": "Олакшајте кретање пешака и покажите јасно означене улазе."
+      },
+      "informationDeskManagement": {
+        "title": "Рад на инфо пултовима",
+        "description": "Пружајте тачне информације и мирну комуникацију на пунктовима дочека."
+      },
+      "languageTranslation": {
+        "title": "Језичко превођење",
+        "description": "Премостите језичке баријере за међународне и домаће госте."
+      },
+      "medicalSupportCoordination": {
+        "title": "Координација медицинске подршке",
+        "description": "Усмеравајте посетиоце ка званичним медицинским пунктовима."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Дигитална и техничка подршка",
+        "description": "Помозите са дигиталним мапама, вишејезичним алатима и повезивањем."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Еколошка свест и чистоћа",
+        "description": "Промовишите раздвајање отпада, мање пластике и бригу уз реку Godavari."
+      },
+      "culturalEventAssistance": {
+        "title": "Подршка културним догађајима",
+        "description": "Подржите приступачност, места и логистику културних окупљања."
+      },
+      "communitySupport": {
+        "title": "Подршка заједници",
+        "description": "Пружите пажљиву помоћ старијима, породицама и посетиоцима са додатним потребама."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Пријава волонтера",
+    "title": "Како бисте желели да волонтирате?",
+    "subtitle": "Изаберите начин учешћа. Промена језика неће обрисати ваше податке.",
+    "noteNoBenefits": "Волонтирање је добровољна друштвена активност. Пријава не обећава сертификате, накнаде нити финансијске користи.",
+    "paths": {
+      "college": {
+        "title": "Преко мог факултета",
+        "description": "Пријавите се као студент појединачно или пошаљите групу факултета."
+      },
+      "corporate": {
+        "title": "Преко моје компаније",
+        "description": "Координишите волонтирање запослених и друштвени ангажман."
+      },
+      "individual": {
+        "title": "Као појединац",
+        "description": "Придружите се самостално за подршку посетиоцима (18+ година)."
+      }
+    },
+    "collegeMode": {
+      "label": "Изаберите начин учешћа",
+      "individual": "Појединачни студент",
+      "group": "Факултетска група"
+    },
+    "fields": {
+      "fullName": "Пуно име",
+      "email": "Адреса е-поште",
+      "officialEmail": "Службена е-пошта",
+      "phone": "Број телефона",
+      "college": "Универзитет / факултет",
+      "department": "Одсек",
+      "academicYear": "Академска година",
+      "studentId": "Број индекса",
+      "skills": "Вештине",
+      "languages": "Језици",
+      "interests": "Области интересовања",
+      "preferredDates": "Жељени датуми",
+      "availability": "Доступност",
+      "organizationName": "Назив установе",
+      "companyName": "Назив компаније",
+      "organizationType": "Врста организације",
+      "representativeName": "Координатор / представник",
+      "designation": "Позиција",
+      "participantCount": "Број запослених",
+      "csrInterest": "Интересовање за ДОП / заједницу",
+      "message": "Додатна порука",
+      "participantsTitle": "Листа учесника",
+      "participantsHelp": "Додајте податке за сваког учесника (до 100 редова).",
+      "employeesTitle": "Листа запослених (опционо)",
+      "employeesHelp": "По жељи одмах наведите чланове тима (до 100 редова).",
+      "age": "Године",
+      "ageHelper": "Појединачни волонтери морају имати најмање 18 година.",
+      "city": "Град",
+      "emergencyContactName": "Контакт за хитне случајеве (име)",
+      "emergencyContactPhone": "Контакт за хитне случајеве (телефон)",
+      "roleOrDept": "Одељење / улога",
+      "yearOrNote": "Година / напомена"
+    },
+    "skills": {
+      "communication": "Комуникација",
+      "hospitality": "Гостопримство",
+      "firstAid": "Основе прве помоћи",
+      "crowdManagement": "Усмеравање јавности",
+      "translation": "Превођење",
+      "itSupport": "Дигитална / ИТ подршка",
+      "eventCoordination": "Координација догађаја",
+      "accessibility": "Приступачност",
+      "sustainability": "Одрживост",
+      "documentation": "Документација"
+    },
+    "orgTypes": {
+      "corporation": "Компанија / предузеће",
+      "startup": "Стартап / МСП",
+      "ngo": "НВО / непрофитна",
+      "university": "Универзитет / факултет",
+      "hospitalityGroup": "Хотелска група",
+      "culturalInstitution": "Културна установа",
+      "publicBody": "Јавно тело",
+      "other": "Остало"
+    },
+    "success": {
+      "title": "Пријава примљена",
+      "description": "Хвала што подржавате посетиоце Simhastha Kumbh-а. Сачувајте свој референтни број."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Статус пријаве",
+    "title": "Пратите своју волонтерску пријаву",
+    "subtitle": "Унесите референтни број и е-пошту коришћену при регистрацији. Ради приватности приказује се само тренутни статус.",
+    "referenceLabel": "Референтни број",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "Адреса е-поште",
+    "submit": "Провери статус",
+    "notFound": "Није пронађена одговарајућа пријава. Проверите референтни број и е-пошту.",
+    "submittedOn": "Послато",
+    "categoryLabel": "Категорија",
+    "timelineTitle": "Ток статуса",
+    "statuses": {
+      "pending": "На чекању",
+      "under_review": "У разматрању",
+      "approved": "Одобрено",
+      "rejected": "Одбијено"
+    },
+    "categories": {
+      "college": "Факултет",
+      "corporate": "Компанија",
+      "individual": "Појединац"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Партнери",
+    "title": "Заједно то чинимо могућим.",
+    "subtitle": "OJAS 360 сарађује са одговорним организацијама, хотелским групама и установама за срдачан дочек гостију у Nashik-у и Trimbakeshwar-у.",
+    "cta": "Постаните партнер OJAS 360",
+    "placeholderTile": "Ваша организација овде",
+    "categoriesNote": "Потврђени партнери ће се појавити овде након одобрења и објављивања.",
+    "categories": {
+      "title-partners": "Главни партнери",
+      "associate-partners": "Придружени партнери",
+      "technology-partners": "Технолошки партнери",
+      "hospitality-partners": "Партнери гостопримства",
+      "community-csr-partners": "Партнери заједнице и ДОП-а",
+      "knowledge-institutional-partners": "Научни и институционални партнери"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Упит за партнерство",
+    "title": "Постаните партнер OJAS 360",
+    "subtitle": "Поделите како ваша организација жели да допринесе гостопримству, подршци посетиоцима, технологији или култури.",
+    "fields": {
+      "organizationName": "Назив организације",
+      "organizationType": "Врста организације",
+      "contactPerson": "Контакт особа",
+      "designation": "Позиција",
+      "email": "Службена е-пошта",
+      "phone": "Телефон",
+      "partnershipCategory": "Категорија партнерства",
+      "proposedContribution": "Предложени допринос",
+      "message": "Порука"
+    },
+    "success": {
+      "title": "Упит за партнерство примљен",
+      "description": "Хвала на јављању. Сачувајте свој референтни број."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Припрема посете",
+    "title": "Припремите своје путовање на Kumbh",
+    "subtitle": "Поделите неколико преференција за пример плана. Промена језика одмах ажурира сајт без брисања одговора.",
+    "stepProgress": "Корак {{current}} од {{total}}",
+    "steps": {
+      "preferences": "Језик и порекло",
+      "travel": "Детаљи путовања",
+      "interests": "Интересовања и смештај",
+      "review": "Преглед"
+    },
+    "fields": {
+      "preferredLanguage": "Жељени језик",
+      "preferredLanguageHelp": "Избор језика одмах мења сајт.",
+      "country": "Држава",
+      "fullName": "Пуно име",
+      "email": "Адреса е-поште",
+      "arrivalLocation": "Место доласка",
+      "arrivalDate": "Датум доласка",
+      "departureDate": "Датум одласка",
+      "numberOfVisitors": "Број посетилаца",
+      "interests": "Интересовања",
+      "accommodationPreference": "Жељени смештај",
+      "notes": "Додатне напомене"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Железничка станица Nashik Road",
+      "nashikAirport": "Аеродром Nashik (Ozar)",
+      "mumbaiAirport": "Међународни аеродром Мумбај",
+      "puneAirport": "Аеродром Пуна",
+      "roadHighway": "Путем",
+      "other": "Остало / неодлучено"
+    },
+    "interests": {
+      "ghats": "Свети гатови",
+      "temples": "Храмови и светишта",
+      "akhadas": "Akhadas и предавања",
+      "culture": "Уметност и жива култура",
+      "cuisine": "Регионална кухиња",
+      "heritage": "Шетње баштином",
+      "nature": "Природа Сахјадри",
+      "reflection": "Тихо размишљање"
+    },
+    "accommodations": {
+      "hotel": "Хотел",
+      "heritageStay": "Смештај у баштини",
+      "guestHouse": "Пансион",
+      "ashram": "Ашрам / заједнички смештај",
+      "undecided": "Још није одлучено"
+    },
+    "submit": "Сачувај план и погледај пример",
+    "success": {
+      "title": "Ваш план путовања је сачуван",
+      "description": "Сачувајте референтни број регистрације."
+    },
+    "itinerary": {
+      "title": "Пример плана пута (демонстрација)",
+      "disclaimer": "Ово је илустративни пример заснован на вашим изборима. Увек проверите званичне датуме, руте, распореде и резервације из званичних извора.",
+      "dayLabel": "Дан {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Долазак и оријентација уз Godavari",
+          "description": "Сместите се у Nashik-у, прошетајте мирно уз гатове и погледајте локалне смернице."
+        },
+        "temples": {
+          "title": "Свети храмови и Trimbakeshwar",
+          "description": "Планирајте миран обилазак светишта укључујући Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Духовне лозе и јавна предавања",
+          "description": "Истражите најављена предавања и древне монашке традиције Akhadas."
+        },
+        "culture": {
+          "title": "Жива баштина, музика и кухиња",
+          "description": "Доживите гостопримство Махараштре, класичну музику, занате и вегетаријанску кухињу."
+        },
+        "heritage": {
+          "title": "Panchavati и историјске четврти",
+          "description": "Прошетајте двориштима бањана, древним храмовима и улицама старог Nashik-а."
+        },
+        "nature": {
+          "title": "Подножје Брахмагири и Kushavarta Kund",
+          "description": "Уживајте у јутарњем миру око Trimbakeshwar-а и колонада Kushavarta Kund."
+        },
+        "departure": {
+          "title": "Мирно размишљање и одлазак",
+          "description": "Оставите мирно време ујутру пре поласка."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Подршка посетиоцима",
+    "title": "Помоћ и изгубљено-нађено",
+    "subtitle": "Пошаљите нехитан захтев за подршку или пријавите изгубљени предмет.",
+    "emergencyBannerTitle": "Важно обавештење",
+    "emergencyBannerText": "Овај образац не контактира хитне службе. У хитном случају позовите званичне бројеве хитних служби.",
+    "emergencyNumbersLabel": "Званични бројеви хитних служби",
+    "emergencyNumbersPlaceholder": "Проверене званичне бројеве хитних служби овде ће објавити администратори.",
+    "fields": {
+      "type": "Врста захтева",
+      "name": "Пуно име",
+      "phone": "Телефон",
+      "email": "Адреса е-поште",
+      "message": "Опишите како можемо да помогнемо"
+    },
+    "types": {
+      "support": "Општа подршка",
+      "lost_found": "Изгубљено и нађено",
+      "missing_person": "Нестала особа (нехитно праћење)",
+      "other": "Остало"
+    },
+    "success": {
+      "title": "Захтев послат",
+      "description": "Хвала што сте контактирали подршку посетиоцима. Сачувајте референтни број."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Започни припрему посете",
+    "safetyRequest": "Помоћ и изгубљено-нађено",
+    "stay": "Смештај",
+    "transport": "Превоз",
+    "map": "Отвори мапу",
+    "safety": "Безбедност и подршка"
+  },
+  "experienceActions": {
+    "guide": "Водич кроз Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Проверено",
+    "source": "Извор",
+    "sampleData": "Пример података",
+    "comingSoon": "Информације ускоро"
+  },
+  "categories": {
+    "destination": "Одредишта",
+    "hospital": "Болница",
+    "police": "Полиција",
+    "parking": "Паркинг",
+    "toilet": "Тоалети",
+    "food": "Храна",
+    "drinking_water": "Пијаћа вода",
+    "transport_hub": "Саобраћајно чвориште",
+    "accommodation": "Смештај",
+    "information_centre": "Инфо центар",
+    "ghat": "Ghat",
+    "temple": "Храм",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Света места Nashik и Trimbakeshwar",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Отвори мапу",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Информације ускоро",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Истражите Nashik и Trimbakeshwar",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Подаци о гужви уживо нису доступни.",
+    "notConfiguredTitle": "Мапа није конфигурисана",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Користи моју локацију",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Упутства",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Информације ускоро",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Смештај",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Контакти ускоро",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Превоз",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Тренуци који дефинишу Kumbh.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Званични датуми биће објављени. Проверите званичне изворе.",
+    "exploreEvent": "Истражи догађај",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Водич кроз Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Безбедност и подршка",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Овај сајт не контактира хитне службе. Користите званичне бројеве.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Званични бројеви ће се појавити овде",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Подели моју локацију",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Ваш Лични Водич за Kumbh",
+    "subtitle": "Постављајте једноставна питања о традицији, местима, припреми путовања, бонтону и коришћењу OJAS 360 на свом језику.",
+    "fabLabel": "Питајте OJAS AI",
+    "panelTitle": "OJAS AI Асистент",
+    "openFullPage": "Отвори целу страницу",
+    "closeWidget": "Затвори асистента",
+    "demoBadge": "Демо режим",
+    "demoBanner": "Демо режим: примери одговора, није АИ уживо",
+    "disclaimer": "OJAS AI може да погреши. За званичне информације и хитне случајеве користите званичне изворе.",
+    "inputPlaceholder": "Питајте о традицији, местима или припреми...",
+    "inputLabel": "Порука за OJAS AI",
+    "send": "Пошаљи",
+    "stop": "Заустави",
+    "newConversation": "Нови разговор",
+    "deleteConversation": "Обриши разговор",
+    "deletedNotice": "Разговор је обрисан из ове сесије.",
+    "copyMessage": "Копирај одговор",
+    "copied": "Копирано",
+    "listen": "Гласовни унос",
+    "stopListening": "Заустави слушање",
+    "readAloud": "Прочитај наглас",
+    "stopReading": "Заустави читање",
+    "typing": "OJAS AI пише...",
+    "welcomeTitle": "Намасте! Како могу да вам помогнем?",
+    "welcomeBody": "Питајте на било ком од 22 подржана језика. Никада не измишљам званичне датуме, цене ни бројеве хитних служби.",
+    "followUpsTitle": "Додатна питања",
+    "suggestionsTitle": "Покушајте да питате",
+    "errorGeneric": "Тренутно није могуће добити одговор. Покушајте поново.",
+    "errorNetwork": "Проблем са везом до OJAS AI. Покушајте поново.",
+    "errorOffline": "Изгледа да сте ван мреже. Проверите везу.",
+    "errorRateLimit": "Превише порука у кратком року. Сачекајте тренутак.",
+    "errorEmpty": "Унесите питање пре слања.",
+    "errorTooLong": "Поруке су ограничене на 1.000 знакова.",
+    "retry": "Покушај поново",
+    "voiceError": "Гласовни унос није могао да се покрене. Проверите дозволе микрофона.",
+    "safetyLinkLabel": "Безбедност и званични контакти",
+    "youLabel": "Ви",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Шта Kumbh чини посебним?",
+      "Како да стигнем до Trimbakeshwar?",
+      "Где могу да нађем смештај?",
+      "Шта би међународни посетиоци требало да знају?",
+      "Где је најближа болница?",
+      "Шта да понесем при посети гхатовима?"
+    ]
+  }
+}

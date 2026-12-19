@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Εκεί όπου κάθε ταξίδι βρίσκει καθοδήγηση. Ανακαλύψτε τις παραδόσεις, τους ιερούς προορισμούς και τη διαχρονική πνευματικότητα του Simhastha Kumbh Mela 2027 στο Nashik και το Trimbakeshwar."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Ο πλήρης οδηγός σας για το Kumbh",
+    "tagline": "Εκεί όπου κάθε ταξίδι βρίσκει καθοδήγηση.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Μαχαράστρα, Ινδία"
+  },
+  "a11y": {
+    "skipToContent": "Μετάβαση στο κύριο περιεχόμενο",
+    "mainNav": "Κύρια πλοήγηση",
+    "mobileNav": "Πλοήγηση κινητού",
+    "openMenu": "Άνοιγμα μενού πλοήγησης",
+    "closeMenu": "Κλείσιμο μενού πλοήγησης",
+    "scrollToExplore": "Κύλιση για να εξερευνήσετε το Kumbh",
+    "languageSelector": "Επιλογή γλώσσας",
+    "languageList": "Διαθέσιμες γλώσσες",
+    "selectedLanguage": "Επιλεγμένη γλώσσα",
+    "socialLinks": "Κοινωνικά δίκτυα",
+    "footerNav": "Πλοήγηση υποσέλιδου",
+    "breadcrumb": "Διαδρομή πλοήγησης"
+  },
+  "nav": {
+    "home": "Αρχική",
+    "discover": "Ανακάλυψη",
+    "experiences": "Εμπειρίες",
+    "planYourVisit": "Σχεδιασμός",
+    "volunteer": "Εθελοντισμός",
+    "partners": "Συνεργάτες",
+    "about": "Σχετικά",
+    "cta": "Σχεδιάστε το ταξίδι"
+  },
+  "language": {
+    "menuTitle": "Επιλογή γλώσσας",
+    "searchLabel": "Αναζήτηση γλωσσών",
+    "searchPlaceholder": "Αναζήτηση με όνομα",
+    "clearSearch": "Εκκαθάριση αναζήτησης",
+    "closeLabel": "Κλείσιμο επιλογής γλώσσας",
+    "noResults": "Δεν βρέθηκε αντίστοιχη γλώσσα.",
+    "footerLabel": "Γλώσσα"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Μαχαράστρα, Ινδία",
+    "title": "Εκεί όπου η πίστη συναντά την αιωνιότητα.",
+    "description": "Ανακαλύψτε την ξεχωριστή πνευματική συνάντηση της ανθρωπότητας. Ζήστε τις παραδόσεις, τον πολιτισμό και τη διαχρονική πνευματικότητα του Simhastha Kumbh.",
+    "primaryCta": "Εξερευνήστε την εμπειρία",
+    "secondaryCta": "Σχεδιάστε το ταξίδι",
+    "imageAlt": "Χρυσή αυγή πάνω από τα ιστορικά σκαλοπάτια του ποταμού Godavari και τους ναούς στο Nashik της Ινδίας με αναμμένα καντήλια"
+  },
+  "experience": {
+    "eyebrow": "Ζήστε το Kumbh",
+    "title": "Κάτι παραπάνω από μια συνάντηση. Μια διαχρονική εμπειρία.",
+    "subtitle": "Ριζωμένο σε αιώνες αφοσίωσης κατά μήκος του ιερού Godavari, το Simhastha Kumbh καλεί ταξιδιώτες από όλο τον κόσμο σε μια ζωντανή κληρονομιά.",
+    "exploreCta": "Εξερεύνηση",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Ιερά νερά",
+        "title": "Τα ιερά σκαλοπάτια",
+        "description": "Κατεβείτε τα σκαλιστά πέτρινα σκαλοπάτια στα ήρεμα νερά του Godavari, όπου οι τελετές της αυγής, η περισυλλογή και τα ιερά λουτρά ενώνουν γενιές.",
+        "imageAlt": "Συμμετρικά πέτρινα σκαλοπάτια που οδηγούν σε γαλήνια σμαραγδένια νερά ναού περιτριγυρισμένα από παλιά περίπτερα"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Αρχαίες παραδόσεις",
+        "title": "Οι Akhadas",
+        "description": "Γνωρίστε τα αρχαία μοναστικά τάγματα και τις πνευματικές κοινότητες της Ινδίας μέσα από πειθαρχημένες παραδόσεις και φιλοσοφικούς διαλόγους.",
+        "imageAlt": "Πνευματικοί ασκητές με κροκόχρωμα ενδύματα περπατούν ήρεμα στην ηλιόλουστη αυλή ενός πέτρινου ναού κρατώντας ορειχάλκινα δοχεία"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Κληρονομιά και φιλοξενία",
+        "title": "Η ζωντανή κουλτούρα",
+        "description": "Απολαύστε τη ζεστασιά της Μαχαράστρα, από τις βραδινές ψαλμωδίες aarti και την κλασική μουσική έως τις ανθοδέσμες και την τοπική κουζίνα.",
+        "imageAlt": "Ιστορική αυλή ναού υπό τη σκιά ενός ιερού δέντρου μπάνιαν με αναμμένες ορειχάλκινες λάμπες και γιρλάντες κατιφέ"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Ανακαλύψτε το Nashik και το Trimbakeshwar",
+    "title": "Εξερευνήστε τον ιερό τόπο.",
+    "subtitle": "Πέντε σεβαστά ιερά και παραποτάμια τοπόσημα που διαμορφώνουν την πνευματική γεωγραφία του Simhastha Kumbh.",
+    "cardCta": "Εξερεύνηση τόπου",
+    "sectionCta": "Όλοι οι προορισμοί",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Όχθη του Nashik",
+        "description": "Η πνευματική καρδιά του Godavari στο Nashik, τιμώμενη για τις πανάρχαιες τελετές λουτρών και τις προσευχές στην αυγή και το σούρουπο.",
+        "imageAlt": "Πανοραμική χρυσή ανατολή πάνω από τα ιερά σκαλοπάτια του Ramkund με ναούς να καθρεφτίζονται στο ήρεμο νερό"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Πρόποδες Brahmagiri",
+        "description": "Αρχαίος ναός από σκαλιστό μαύρο βασάλτη μπροστά στις ομιχλώδεις κορυφές Sahyadri, ένας από τους δώδεκα ιερούς Jyotirlingas της Ινδίας.",
+        "imageAlt": "Σκαλιστοί πύργοι από μαύρο βασάλτη του ναού Trimbakeshwar μπροστά στα καταπράσινα βουνά Sahyadri με πρωινή ομίχλη"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Παλιό Nashik",
+        "description": "Μια γαλήνια ιστορική συνοικία σκιασμένη από ιερά δέντρα μπάνιαν, με ξακουστά ιερά και πέτρινες αυλές δεμένες με τη Ραμαγιάνα.",
+        "imageAlt": "Πυκνό φύλλωμα παλιού δέντρου μπάνιαν πάνω από σκαλιστές κολώνες ναού στο Panchavati"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Μια ήρεμη ιερή δεξαμενή με πέτρινα σκαλοπάτια και στοές, τιμώμενη ως η συμβολική πηγή του ποταμού Godavari.",
+        "imageAlt": "Γαλήνια πράσινα νερά του Kushavarta Kund πλαισιωμένα από σκαλιστά σκαλοπάτια βασάλτη"
+      },
+      "godavari": {
+        "name": "Όχθες Godavari",
+        "location": "Nashik",
+        "description": "Χιλιόμετρα ιστορικών σκαλοπατιών που συνδέουν αρχαίους ναούς, λουλουδένιες προσφορές και φωτεινές βραδινές τελετές aarti.",
+        "imageAlt": "Βραδινή άποψη του Godavari με εκατοντάδες αναμμένα πήλινα καντήλια να επιπλέουν στα σκούρα νερά"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Σχεδιάστε την επίσκεψή σας",
+    "title": "Το ταξίδι σας ξεκινά εδώ.",
+    "subtitle": "Μια προσεγμένη διαδρομή τεσσάρων βημάτων για να προετοιμαστούν ήρεμα και με σιγουριά επισκέπτες από όλο τον κόσμο.",
+    "cta": "Έναρξη σχεδιασμού",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Προετοιμάστε το ταξίδι",
+        "description": "Γνωρίστε τους τοπικούς κανόνες, τα απαραίτητα είδη και τον προσανατολισμό πριν φτάσετε."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Βρείτε διαμονή",
+        "description": "Εξερευνήστε περιοχές και επιλογές φιλοξενίας στο Nashik και το Trimbakeshwar."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Εξερευνήστε το Kumbh",
+        "description": "Περιηγηθείτε σε ιερά σκαλοπάτια, ναούς και πολιτιστικούς χώρους με επιλεγμένες διαδρομές."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Λάβετε βοήθεια",
+        "description": "Βρείτε οδηγίες επισκεπτών, πληροφορίες προσβασιμότητας και επαφές υποστήριξης."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Γίνετε μέρος σε κάτι ξεχωριστό.",
+    "description": "Ανακαλύψτε το πνεύμα του Kumbh, συνδεθείτε με τις παραδόσεις του και ζήστε ένα αξέχαστο ταξίδι.",
+    "button": "Σχεδιάστε το ταξίδι σας στο Kumbh",
+    "imageAlt": "Γαλήνιο βραδινό πανόραμα του ποταμού Godavari με μωβ λυκόφως και εκατοντάδες πλωτά καντήλια"
+  },
+  "footer": {
+    "description": "Ένας διεθνής ταξιδιωτικός συνοδός που καθοδηγεί κάθε επισκέπτη στην ιερή κληρονομιά, τους προορισμούς και τη φιλοξενία του Simhastha Kumbh Mela 2027 στο Nashik και το Trimbakeshwar.",
+    "tagline": "Εκεί όπου κάθε ταξίδι βρίσκει καθοδήγηση.",
+    "languageLabel": "Γλώσσα",
+    "columns": {
+      "discover": {
+        "title": "Ανακάλυψη",
+        "links": {
+          "aboutKumbh": "Για το Kumbh",
+          "destinations": "Προορισμοί",
+          "experiences": "Εμπειρίες",
+          "events": "Εκδηλώσεις"
+        }
+      },
+      "plan": {
+        "title": "Σχεδιασμός",
+        "links": {
+          "travelGuide": "Ταξιδιωτικός οδηγός",
+          "accommodation": "Διαμονή",
+          "transportation": "Μετακινήσεις",
+          "visitorAssistance": "Υποστήριξη επισκεπτών"
+        }
+      },
+      "involved": {
+        "title": "Συμμετοχή",
+        "links": {
+          "volunteer": "Εθελοντισμός",
+          "college": "Πανεπιστημιακή συμμετοχή",
+          "corporate": "Εταιρική συμμετοχή",
+          "partner": "Γίνετε συνεργάτης"
+        }
+      },
+      "support": {
+        "title": "Υποστήριξη",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Συχνές ερωτήσεις",
+          "emergency": "Έκτακτη βοήθεια",
+          "contact": "Επικοινωνία"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 στο Instagram",
+      "youtube": "OJAS 360 στο YouTube",
+      "x": "OJAS 360 στο X",
+      "linkedin": "OJAS 360 στο LinkedIn"
+    },
+    "legal": {
+      "privacy": "Πολιτική απορρήτου",
+      "terms": "Όροι και προϋποθέσεις",
+      "copyright": "© {{year}} OJAS 360. Με επιφύλαξη παντός δικαιώματος."
+    }
+  },
+  "common": {
+    "comingSoon": "Σύντομα κοντά σας",
+    "backHome": "Επιστροφή στην αρχική",
+    "exploreHome": "Δείτε την αρχική σελίδα",
+    "sectionPreview": "Τι θα περιλαμβάνει αυτή η ενότητα",
+    "inPreparation": "Σε προετοιμασία για το Simhastha Kumbh Mela 2027",
+    "separator": "·",
+    "getDirections": "Οδηγίες",
+    "retry": "Δοκιμάστε ξανά",
+    "loading": "Φόρτωση...",
+    "clearFilters": "Καθαρισμός φίλτρων",
+    "all": "Όλα",
+    "backToList": "Πίσω",
+    "informationComingSoon": "Πληροφορίες σύντομα",
+    "openExternal": "Open link",
+    "copy": "Αντιγραφή",
+    "copied": "Αντιγράφηκε",
+    "share": "Κοινοποίηση",
+    "close": "Κλείσιμο"
+  },
+  "forms": {
+    "submit": "Υποβολή",
+    "cancel": "Ακύρωση",
+    "reset": "Επαναφορά",
+    "required": "Αυτό το πεδίο είναι υποχρεωτικό.",
+    "invalidEmail": "Παρακαλούμε εισαγάγετε έγκυρη διεύθυνση email.",
+    "success": "Ευχαριστούμε. Το αίτημά σας παραλήφθηκε.",
+    "submitting": "Υποβολή...",
+    "next": "Επόμενο",
+    "back": "Πίσω",
+    "requiredIndicator": "Υποχρεωτικό",
+    "optionalLabel": "Προαιρετικό",
+    "referenceIdLabel": "Ο κωδικός αναφοράς σας",
+    "copyReference": "Αντιγραφή ID",
+    "copied": "Αντιγράφηκε",
+    "trackApplication": "Παρακολούθηση αίτησης",
+    "submitAnother": "Υποβολή νέας",
+    "errorTitle": "Δεν ήταν δυνατή η υποβολή",
+    "errorRetry": "Παρουσιάστηκε σφάλμα κατά την αποθήκευση. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.",
+    "spamTooFast": "Αφιερώστε μια στιγμή για να ελέγξετε τα στοιχεία σας πριν την υποβολή.",
+    "consentPrefix": "Επιβεβαιώνω ότι οι πληροφορίες είναι ακριβείς και αποδέχομαι την",
+    "consentLink": "Πολιτική Απορρήτου",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Επιλέξτε μια επιλογή",
+    "searchCountry": "Αναζήτηση χώρας",
+    "noCountryFound": "Δεν βρέθηκε αντίστοιχη χώρα.",
+    "addParticipant": "Προσθήκη συμμετέχοντα",
+    "removeParticipant": "Αφαίρεση",
+    "participantCount": "{{count}} / {{max}} συμμετέχοντες",
+    "validation": {
+      "required": "Αυτό το πεδίο είναι υποχρεωτικό.",
+      "tooLong": "Το κείμενο υπερβαίνει το μέγιστο επιτρεπτό μήκος.",
+      "invalidEmail": "Εισαγάγετε μια έγκυρη διεύθυνση email.",
+      "invalidPhone": "Εισαγάγετε έγκυρο αριθμό τηλεφώνου (7–20 ψηφία).",
+      "invalidNumber": "Εισαγάγετε έγκυρο ακέραιο αριθμό.",
+      "minOne": "Εισαγάγετε τουλάχιστον 1.",
+      "maxVisitors": "Μέγιστο 50 επισκέπτες ανά εγγραφή.",
+      "maxCount": "Μέγιστο 5.000 συμμετέχοντες ανά ομαδικό αίτημα.",
+      "maxParticipants": "Μέγιστο 100 συμμετέχοντες στη λίστα ανά υποβολή.",
+      "atLeastOneParticipant": "Προσθέστε τουλάχιστον έναν συμμετέχοντα.",
+      "selectAtLeastOne": "Επιλέξτε τουλάχιστον μία επιλογή.",
+      "invalidDate": "Επιλέξτε έγκυρη ημερομηνία.",
+      "dateOrder": "Η ημερομηνία αναχώρησης πρέπει να είναι ίδια ή μεταγενέστερη της άφιξης.",
+      "ageMinimum": "Οι μεμονωμένοι εθελοντές πρέπει να είναι 18 ετών και άνω.",
+      "invalidAge": "Εισαγάγετε έγκυρη ηλικία.",
+      "consentRequired": "Επιβεβαιώστε τη δήλωση για να συνεχίσετε.",
+      "spamBlocked": "Η υποβολή δεν έγινε αποδεκτή."
+    }
+  },
+  "errors": {
+    "generic": "Κάτι πήγε στραβά. Παρακαλούμε δοκιμάστε ξανά.",
+    "notFoundTitle": "Η σελίδα δεν βρέθηκε",
+    "notFoundDescription": "Η σελίδα που αναζητάτε ενδέχεται να μετακινήθηκε ή να ετοιμάζεται ακόμη. Επιστρέψτε στην αρχική του OJAS 360.",
+    "network": "Αδυναμία σύνδεσης αυτή τη στιγμή. Ελέγξτε τη σύνδεσή σας."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Ανακάλυψη",
+      "title": "Εξερευνήστε τον ιερό τόπο Nashik & Trimbakeshwar",
+      "description": "Αναλυτικοί οδηγοί προορισμών, περίπατοι κληρονομιάς, αρχιτεκτονικό πλαίσιο και ήσυχα σημεία θέας βρίσκονται υπό προετοιμασία.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Ιστορία του παραποτάμιου ιερού, κανόνες ιερών λουτρών και γαλήνια πρωινά σημεία."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Αρχιτεκτονική του ναού, μονοπάτια Brahmagiri και συμβουλές προετοιμασίας."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Ιστορικά ιερά, παλιά δέντρα μπάνιαν και πολιτιστικά σοκάκια."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Παραδόσεις της ιερής δεξαμενής, σκαλιστές στοές και χώροι περισυλλογής."
+        },
+        "godavari": {
+          "title": "Όχθες Godavari",
+          "detail": "Συνδεδεμένες όχθες, σημεία για το βραδινό aarti και έργα ανάδειξης."
+        },
+        "events": {
+          "title": "Εκδηλώσεις",
+          "detail": "Πολιτιστικές συναντήσεις, μουσικές βραδιές και τελετές μετά την επίσημη ανακοίνωση."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Εμπειρίες",
+      "title": "Επιλεγμένες πνευματικές και πολιτιστικές διαδρομές",
+      "description": "Προσεγμένοι οδηγοί που βοηθούν τους διεθνείς επισκέπτες να γνωρίσουν με σεβασμό τις παραδόσεις του Simhastha Kumbh έρχονται σύντομα.",
+      "highlights": {
+        "ghats": {
+          "title": "Τα ιερά σκαλοπάτια",
+          "detail": "Κατανόηση του ρυθμού των πρωινών τελετών, των προσφορών και των λουτρών στον Godavari."
+        },
+        "akhadas": {
+          "title": "Οι Akhadas",
+          "detail": "Σεβαστό πολιτιστικό πλαίσιο για τα αρχαία μοναστικά τάγματα της Ινδίας."
+        },
+        "culture": {
+          "title": "Η ζωντανή κουλτούρα",
+          "detail": "Παραδοσιακή φιλοξενία της Μαχαράστρα, κλασικές τέχνες, χορτοφαγική κουζίνα και χειροτεχνία."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Σχεδιασμός",
+      "title": "Οργάνωση ταξιδιού και καθοδήγηση",
+      "description": "Πλήρεις διαδρομές, τοπικές οδηγίες μετακίνησης, επισκόπηση διαμονής και υποστήριξη επισκεπτών προετοιμάζονται με φροντίδα.",
+      "highlights": {
+        "prepare": {
+          "title": "Ταξιδιωτικός οδηγός",
+          "detail": "Διαδρομές πρόσβασης προς Nashik και Trimbakeshwar, κλίμα και εθιμοτυπία."
+        },
+        "stay": {
+          "title": "Διαμονή",
+          "detail": "Επισκόπηση γειτονιών με ξενοδοχεία, παραδοσιακούς ξενώνες και ζώνες φιλοξενίας."
+        },
+        "transportation": {
+          "title": "Μετακινήσεις",
+          "detail": "Σαφείς πληροφορίες για τρένα, οδικές, αεροπορικές συνδέσεις και πεζόδρομους."
+        },
+        "assistance": {
+          "title": "Υποστήριξη επισκεπτών",
+          "detail": "Πολύγλωσση καθοδήγηση, προσβασιμότητα, OJAS AI, συχνές ερωτήσεις και επαφές ανάγκης."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Συμμετοχή",
+      "title": "Προσφορά με φροντίδα και σκοπό",
+      "description": "Ευκαιρίες για πολίτες, πανεπιστήμια και εταιρείες να στηρίξουν τη διεθνή φιλοξενία έρχονται σύντομα.",
+      "highlights": {
+        "individual": {
+          "title": "Εθελοντισμός",
+          "detail": "Υποστήριξη γλωσσών, πολιτιστική καθοδήγηση, βιωσιμότητα και γραφεία υποδοχής."
+        },
+        "college": {
+          "title": "Πανεπιστημιακή συμμετοχή",
+          "detail": "Προγράμματα φοιτητών πρεσβευτών σε συνεργασία με ακαδημαϊκά ιδρύματα."
+        },
+        "corporate": {
+          "title": "Εταιρική συμμετοχή",
+          "detail": "Ομαδικός εθελοντισμός με στόχο μια υπεύθυνη εμπειρία επισκεπτών."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Συνεργάτες",
+      "title": "Συνεργασία για μια φιλόξενη συνάντηση",
+      "description": "Πληροφορίες για πολιτιστικούς φορείς, ξενοδοχειακούς ομίλους, πανεπιστήμια και ταξιδιωτικούς συνεργάτες θα αναρτηθούν σύντομα.",
+      "highlights": {
+        "hospitality": {
+          "title": "Φιλοξενία και πολιτισμός",
+          "detail": "Συνεργασία με τοπικούς τεχνίτες, οικοδεσπότες και φορείς."
+        },
+        "civic": {
+          "title": "Γίνετε συνεργάτης",
+          "detail": "Ειδικά κανάλια συνεργασίας θα ανοίξουν ενόψει του 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Σχετικά",
+      "title": "Το όραμα πίσω από το OJAS 360",
+      "description": "Το OJAS 360 σχεδιάζεται ως ένας ήρεμος, σύγχρονος συνοδός για τους επισκέπτες του Simhastha Kumbh Mela 2027 στο Nashik και το Trimbakeshwar.",
+      "highlights": {
+        "mission": {
+          "title": "Για το Kumbh",
+          "detail": "Σαφής και σεβαστή αφήγηση για τη διαχρονική σημασία του Simhastha Kumbh."
+        },
+        "faqs": {
+          "title": "Συχνές ερωτήσεις",
+          "detail": "Απλές απαντήσεις στα συχνότερα ερωτήματα νέων επισκεπτών."
+        },
+        "contact": {
+          "title": "Επικοινωνία",
+          "detail": "Άμεσα κανάλια επικοινωνίας θα δημοσιευτούν πριν την έναρξη."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Νομικά",
+      "title": "Πολιτική απορρήτου",
+      "description": "Η πλήρης πολιτική απορρήτου θα δημοσιευτεί σύντομα. Αυτή η έκδοση προεπισκόπησης δεν συλλέγει προσωπικά δεδομένα."
+    },
+    "terms": {
+      "eyebrow": "Νομικά",
+      "title": "Όροι και προϋποθέσεις",
+      "description": "Οι πλήρεις όροι χρήσης για το OJAS 360 θα δημοσιευτούν εδώ πριν από τη δημόσια διάθεση των υπηρεσιών."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Εθελοντισμός",
+    "title": "Γίνετε η αλλαγή. Γίνετε μέρος του Kumbh.",
+    "subtitle": "Μια διοργάνωση τέτοιας κλίμακας γίνεται δυνατή χάρη σε χιλιάδες αφοσιωμένους ανθρώπους. Ελάτε μαζί μας για να καλωσορίσουμε επισκέπτες, να στηρίξουμε κοινότητες και να δημιουργήσουμε μια ουσιαστική εμπειρία για εκατομμύρια.",
+    "registerCta": "Εγγραφή ως εθελοντής",
+    "trackCta": "Παρακολούθηση αίτησης",
+    "opportunitiesEyebrow": "Τομείς προσφοράς",
+    "opportunitiesTitle": "Κατηγορίες εθελοντικών ευκαιριών",
+    "opportunitiesSubtitle": "Ανακαλύψτε τους δέκα τομείς όπου οι εθελοντές στηρίζουν τη φιλοξενία, την καθοδήγηση, την καθαριότητα και τη φροντίδα επισκεπτών.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Υποστήριξη διεθνών επισκεπτών",
+        "description": "Βοηθήστε επισκέπτες από όλο τον κόσμο στα τοπικά έθιμα και τη βασική καθοδήγηση."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Τουριστική καθοδήγηση και φιλοξενία",
+        "description": "Υποδεχτείτε θερμά τους ταξιδιώτες με σεβασμό προς τους ιερούς χώρους."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Καθοδήγηση κοινού",
+        "description": "Διευκολύνετε τη ροή πεζών και υποδείξτε σαφώς σημειωμένες εισόδους."
+      },
+      "informationDeskManagement": {
+        "title": "Διαχείριση γραφείων πληροφοριών",
+        "description": "Στελεχώστε σημεία υποδοχής με ακριβείς πληροφορίες και ήρεμη επικοινωνία."
+      },
+      "languageTranslation": {
+        "title": "Γλωσσική μετάφραση",
+        "description": "Γεφυρώστε την επικοινωνία μεταξύ γλωσσών για διεθνείς και εγχώριους επισκέπτες."
+      },
+      "medicalSupportCoordination": {
+        "title": "Συντονισμός ιατρικής υποστήριξης",
+        "description": "Κατευθύνετε επισκέπτες σε επίσημους ιατρικούς σταθμούς με μη κλινική υποστήριξη."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Ψηφιακή και τεχνική υποστήριξη",
+        "description": "Βοηθήστε με ψηφιακούς χάρτες, πολύγλωσσα εργαλεία και βασική συνδεσιμότητα."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Περιβαλλοντική ευαισθητοποίηση και καθαριότητα",
+        "description": "Προωθήστε την ανακύκλωση, λιγότερο πλαστικό και φροντίδα στον ποταμό Godavari."
+      },
+      "culturalEventAssistance": {
+        "title": "Υποστήριξη πολιτιστικών εκδηλώσεων",
+        "description": "Υποστηρίξτε προσβασιμότητα, θέσεις και οργάνωση σε πολιτιστικές συναντήσεις."
+      },
+      "communitySupport": {
+        "title": "Κοινοτική υποστήριξη",
+        "description": "Προσφέρετε φροντίδα σε ηλικιωμένους, οικογένειες και επισκέπτες με αυξημένες ανάγκες."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Εγγραφή εθελοντών",
+    "title": "Πώς θα θέλατε να συμμετάσχετε;",
+    "subtitle": "Επιλέξτε την κατάλληλη διαδρομή. Τα στοιχεία σας διατηρούνται αν αλλάξετε γλώσσα.",
+    "noteNoBenefits": "Ο εθελοντισμός είναι μια εθελοντική κοινωνική πρωτοβουλία. Η εγγραφή δεν υπόσχεται πιστοποιητικά, αμοιβές ή οικονομικά οφέλη.",
+    "paths": {
+      "college": {
+        "title": "Μέσω του πανεπιστημίου μου",
+        "description": "Εγγραφείτε μεμονωμένα ως φοιτητής ή υποβάλετε ομάδα του ιδρύματός σας."
+      },
+      "corporate": {
+        "title": "Μέσω της εταιρείας μου",
+        "description": "Συντονίστε τον εθελοντισμό εργαζομένων και την κοινωνική δράση."
+      },
+      "individual": {
+        "title": "Ως άτομο",
+        "description": "Συμμετάσχετε ανεξάρτητα στη φροντίδα επισκεπτών (18 ετών και άνω)."
+      }
+    },
+    "collegeMode": {
+      "label": "Επιλέξτε τρόπο συμμετοχής",
+      "individual": "Μεμονωμένος φοιτητής",
+      "group": "Ομάδα ιδρύματος"
+    },
+    "fields": {
+      "fullName": "Ονοματεπώνυμο",
+      "email": "Email",
+      "officialEmail": "Επίσημο email",
+      "phone": "Τηλέφωνο",
+      "college": "Πανεπιστήμιο / κολέγιο",
+      "department": "Τμήμα",
+      "academicYear": "Ακαδημαϊκό έτος",
+      "studentId": "Αριθμός μητρώου",
+      "skills": "Δεξιότητες",
+      "languages": "Γλώσσες",
+      "interests": "Τομείς ενδιαφέροντος",
+      "preferredDates": "Προτιμώμενες ημερομηνίες",
+      "availability": "Διαθεσιμότητα",
+      "organizationName": "Όνομα ιδρύματος",
+      "companyName": "Όνομα εταιρείας",
+      "organizationType": "Τύπος οργανισμού",
+      "representativeName": "Όνομα συντονιστή / εκπροσώπου",
+      "designation": "Θέση",
+      "participantCount": "Αριθμός συμμετεχόντων εργαζομένων",
+      "csrInterest": "Ενδιαφέρον ΕΚΕ / κοινότητας",
+      "message": "Επιπλέον μήνυμα",
+      "participantsTitle": "Λίστα συμμετεχόντων",
+      "participantsHelp": "Προσθέστε στοιχεία για κάθε συμμετέχοντα (έως 100 γραμμές).",
+      "employeesTitle": "Λίστα εργαζομένων (προαιρετικό)",
+      "employeesHelp": "Προαιρετικά καταχωρήστε τα μέλη της ομάδας (έως 100 γραμμές).",
+      "age": "Ηλικία",
+      "ageHelper": "Οι μεμονωμένοι εθελοντές πρέπει να είναι τουλάχιστον 18 ετών.",
+      "city": "Πόλη",
+      "emergencyContactName": "Επαφή έκτακτης ανάγκης (όνομα)",
+      "emergencyContactPhone": "Επαφή έκτακτης ανάγκης (τηλέφωνο)",
+      "roleOrDept": "Τμήμα / ρόλος",
+      "yearOrNote": "Έτος / σημείωση"
+    },
+    "skills": {
+      "communication": "Επικοινωνία",
+      "hospitality": "Φιλοξενία",
+      "firstAid": "Βασικές πρώτες βοήθειες",
+      "crowdManagement": "Καθοδήγηση κοινού",
+      "translation": "Μετάφραση",
+      "itSupport": "Ψηφιακή / IT υποστήριξη",
+      "eventCoordination": "Συντονισμός εκδηλώσεων",
+      "accessibility": "Προσβασιμότητα",
+      "sustainability": "Βιωσιμότητα",
+      "documentation": "Τεκμηρίωση"
+    },
+    "orgTypes": {
+      "corporation": "Εταιρεία / Επιχείρηση",
+      "startup": "Startup / ΜΜΕ",
+      "ngo": "ΜΚΟ / Μη κερδοσκοπικός",
+      "university": "Πανεπιστήμιο",
+      "hospitalityGroup": "Όμιλος φιλοξενίας",
+      "culturalInstitution": "Πολιτιστικός φορέας",
+      "publicBody": "Δημόσιος φορέας",
+      "other": "Άλλο"
+    },
+    "success": {
+      "title": "Η αίτηση ελήφθη",
+      "description": "Ευχαριστούμε που στηρίζετε τους επισκέπτες του Simhastha Kumbh. Φυλάξτε τον κωδικό αναφοράς σας."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Κατάσταση αίτησης",
+    "title": "Παρακολουθήστε την αίτησή σας",
+    "subtitle": "Εισαγάγετε τον κωδικό αναφοράς και το email της εγγραφής σας. Για προστασία απορρήτου εμφανίζεται μόνο η τρέχουσα κατάσταση.",
+    "referenceLabel": "Κωδικός αναφοράς",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "Email",
+    "submit": "Έλεγχος κατάστασης",
+    "notFound": "Δεν βρέθηκε αντίστοιχη αίτηση. Ελέγξτε τον κωδικό αναφοράς και το email σας.",
+    "submittedOn": "Υποβλήθηκε στις",
+    "categoryLabel": "Κατηγορία",
+    "timelineTitle": "Χρονολόγιο κατάστασης",
+    "statuses": {
+      "pending": "Σε εκκρεμότητα",
+      "under_review": "Υπό εξέταση",
+      "approved": "Εγκρίθηκε",
+      "rejected": "Απορρίφθηκε"
+    },
+    "categories": {
+      "college": "Ίδρυμα",
+      "corporate": "Εταιρεία",
+      "individual": "Ατομικό"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Συνεργάτες",
+    "title": "Μαζί το κάνουμε πραγματικότητα.",
+    "subtitle": "Το OJAS 360 συνεργάζεται με υπεύθυνους οργανισμούς, ομίλους φιλοξενίας και ιδρύματα για την υποδοχή επισκεπτών στο Nashik και το Trimbakeshwar.",
+    "cta": "Γίνετε συνεργάτης του OJAS 360",
+    "placeholderTile": "Ο οργανισμός σας εδώ",
+    "categoriesNote": "Οι επιβεβαιωμένοι συνεργάτες θα εμφανίζονται εδώ μόλις εγκριθούν και δημοσιευτούν.",
+    "categories": {
+      "title-partners": "Κύριοι συνεργάτες",
+      "associate-partners": "Συνδεδεμένοι συνεργάτες",
+      "technology-partners": "Τεχνολογικοί συνεργάτες",
+      "hospitality-partners": "Συνεργάτες φιλοξενίας",
+      "community-csr-partners": "Συνεργάτες κοινότητας και ΕΚΕ",
+      "knowledge-institutional-partners": "Εκπαιδευτικοί και θεσμικοί συνεργάτες"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Αίτημα συνεργασίας",
+    "title": "Γίνετε συνεργάτης του OJAS 360",
+    "subtitle": "Πείτε μας πώς ο οργανισμός σας θα ήθελε να συμβάλει στη φιλοξενία, την υποστήριξη επισκεπτών, την τεχνολογία ή τον πολιτισμό.",
+    "fields": {
+      "organizationName": "Όνομα οργανισμού",
+      "organizationType": "Τύπος οργανισμού",
+      "contactPerson": "Άτομο επικοινωνίας",
+      "designation": "Θέση",
+      "email": "Επίσημο email",
+      "phone": "Τηλέφωνο",
+      "partnershipCategory": "Κατηγορία συνεργασίας",
+      "proposedContribution": "Προτεινόμενη συμβολή",
+      "message": "Μήνυμα"
+    },
+    "success": {
+      "title": "Το αίτημα συνεργασίας ελήφθη",
+      "description": "Ευχαριστούμε που επικοινωνήσατε. Φυλάξτε τον κωδικό αναφοράς σας."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Προετοιμασία επισκέπτη",
+    "title": "Ετοιμάστε το ταξίδι σας στο Kumbh",
+    "subtitle": "Μοιραστείτε μερικές προτιμήσεις για ένα ενδεικτικό πρόγραμμα. Η αλλαγή γλώσσας ενημερώνει άμεσα την ιστοσελίδα χωρίς απώλεια δεδομένων.",
+    "stepProgress": "Βήμα {{current}} από {{total}}",
+    "steps": {
+      "preferences": "Γλώσσα και χώρα",
+      "travel": "Λεπτομέρειες ταξιδιού",
+      "interests": "Ενδιαφέροντα και διαμονή",
+      "review": "Έλεγχος"
+    },
+    "fields": {
+      "preferredLanguage": "Προτιμώμενη γλώσσα",
+      "preferredLanguageHelp": "Η επιλογή γλώσσας αλλάζει άμεσα την ιστοσελίδα.",
+      "country": "Χώρα",
+      "fullName": "Ονοματεπώνυμο",
+      "email": "Email",
+      "arrivalLocation": "Τόπος άφιξης",
+      "arrivalDate": "Ημερομηνία άφιξης",
+      "departureDate": "Ημερομηνία αναχώρησης",
+      "numberOfVisitors": "Αριθμός επισκεπτών",
+      "interests": "Ενδιαφέροντα",
+      "accommodationPreference": "Προτίμηση διαμονής",
+      "notes": "Επιπλέον σημειώσεις"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Σιδηροδρομικός σταθμός Nashik Road",
+      "nashikAirport": "Αεροδρόμιο Nashik (Ozar)",
+      "mumbaiAirport": "Διεθνές Αεροδρόμιο Βομβάης",
+      "puneAirport": "Αεροδρόμιο Πούνε",
+      "roadHighway": "Οδικώς",
+      "other": "Άλλο / αβέβαιο"
+    },
+    "interests": {
+      "ghats": "Ιερά ghats",
+      "temples": "Ναοί και ιερά",
+      "akhadas": "Akhadas και ομιλίες",
+      "culture": "Τέχνες και ζωντανός πολιτισμός",
+      "cuisine": "Τοπική κουζίνα",
+      "heritage": "Περίπατοι κληρονομιάς",
+      "nature": "Φύση Sahyadri",
+      "reflection": "Ήρεμος στοχασμός"
+    },
+    "accommodations": {
+      "hotel": "Ξενοδοχείο",
+      "heritageStay": "Παραδοσιακό κατάλυμα",
+      "guestHouse": "Ξενώνας",
+      "ashram": "Άσραμ / κοινοτική διαμονή",
+      "undecided": "Δεν αποφασίστηκε ακόμα"
+    },
+    "submit": "Αποθήκευση και προβολή δείγματος",
+    "success": {
+      "title": "Το σχέδιο ταξιδιού αποθηκεύτηκε",
+      "description": "Φυλάξτε τον κωδικό αναφοράς εγγραφής."
+    },
+    "itinerary": {
+      "title": "Δείγμα προγράμματος (επίδειξη)",
+      "disclaimer": "Αυτό το περίγραμμα είναι ενδεικτικό δείγμα βάσει των προτιμήσεών σας. Επαληθεύετε πάντα τις επίσημες ημερομηνίες, διαδρομές, ώρες και κρατήσεις από επίσημες πηγές.",
+      "dayLabel": "Ημέρα {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Άφιξη και προσανατολισμός στον Godavari",
+          "description": "Τακτοποιηθείτε στο Nashik, περπατήστε ήρεμα στα ghats και δείτε τις τοπικές οδηγίες."
+        },
+        "temples": {
+          "title": "Ιεροί ναοί και Trimbakeshwar",
+          "description": "Προγραμματίστε μια ήρεμη επίσκεψη σε ναούς όπως το Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Πνευματικές παραδόσεις και ομιλίες",
+          "description": "Εξερευνήστε ανακοινωμένες ομιλίες και τις αρχαίες μοναστικές παραδόσεις των Akhadas."
+        },
+        "culture": {
+          "title": "Ζωντανή κληρονομιά, μουσική και κουζίνα",
+          "description": "Γνωρίστε τη φιλοξενία της Μαχαράστρα, κλασική μουσική, χειροτεχνία και χορτοφαγική κουζίνα."
+        },
+        "heritage": {
+          "title": "Panchavati και ιστορικές γειτονιές",
+          "description": "Περπατήστε σε σκιερές αυλές, παλαιά ιερά και δρομάκια του παλαιού Nashik."
+        },
+        "nature": {
+          "title": "Λόφοι Brahmagiri και Kushavarta Kund",
+          "description": "Απολαύστε πρωινή ηρεμία στο Trimbakeshwar και τις σκαλιστές στοές του Kushavarta Kund."
+        },
+        "departure": {
+          "title": "Ήρεμος στοχασμός και αναχώρηση",
+          "description": "Αφιερώστε ήρεμο χρόνο το πρωί πριν την αναχώρηση."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Υποστήριξη επισκεπτών",
+    "title": "Βοήθεια και απωλεσθέντα",
+    "subtitle": "Υποβάλετε ένα μη επείγον αίτημα υποστήριξης ή αναφέρετε ένα χαμένο αντικείμενο.",
+    "emergencyBannerTitle": "Σημαντική ειδοποίηση",
+    "emergencyBannerText": "Αυτή η φόρμα δεν επικοινωνεί με υπηρεσίες έκτακτης ανάγκης. Σε επείγουσα περίπτωση, καλέστε τους επίσημους αριθμούς έκτακτης ανάγκης.",
+    "emergencyNumbersLabel": "Επίσημοι αριθμοί έκτακτης ανάγκης",
+    "emergencyNumbersPlaceholder": "Οι επαληθευμένοι επίσημοι αριθμοί έκτακτης ανάγκης θα δημοσιευτούν εδώ από τους διαχειριστές.",
+    "fields": {
+      "type": "Τύπος αιτήματος",
+      "name": "Ονοματεπώνυμο",
+      "phone": "Τηλέφωνο",
+      "email": "Email",
+      "message": "Περιγράψτε πώς μπορούμε να βοηθήσουμε"
+    },
+    "types": {
+      "support": "Γενική υποστήριξη",
+      "lost_found": "Απωλεσθέντα",
+      "missing_person": "Αγνοούμενο πρόσωπο (μη επείγουσα παρακολούθηση)",
+      "other": "Άλλο"
+    },
+    "success": {
+      "title": "Το αίτημα υποβλήθηκε",
+      "description": "Ευχαριστούμε που επικοινωνήσατε με την υποστήριξη επισκεπτών. Φυλάξτε τον κωδικό αναφοράς σας."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Έναρξη προετοιμασίας επισκέπτη",
+    "safetyRequest": "Βοήθεια και απωλεσθέντα",
+    "stay": "Διαμονή",
+    "transport": "Μεταφορές",
+    "map": "Άνοιγμα χάρτη",
+    "safety": "Ασφάλεια & Υποστήριξη"
+  },
+  "experienceActions": {
+    "guide": "Κατανόηση του Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Επαληθευμένο",
+    "source": "Πηγή",
+    "sampleData": "Δείγμα δεδομένων",
+    "comingSoon": "Πληροφορίες σύντομα"
+  },
+  "categories": {
+    "destination": "Προορισμοί",
+    "hospital": "Νοσοκομείο",
+    "police": "Αστυνομία",
+    "parking": "Στάθμευση",
+    "toilet": "Τουαλέτες",
+    "food": "Φαγητό",
+    "drinking_water": "Πόσιμο νερό",
+    "transport_hub": "Κόμβος μεταφορών",
+    "accommodation": "Διαμονή",
+    "information_centre": "Κέντρο πληροφοριών",
+    "ghat": "Ghat",
+    "temple": "Ναός",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Ιεροί τόποι σε Nashik και Trimbakeshwar",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Άνοιγμα χάρτη",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Πληροφορίες σύντομα",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Εξερευνήστε Nashik και Trimbakeshwar",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Δεν υπάρχουν ζωντανά δεδομένα συνωστισμού. Θα εμφανίζονται μόνο με επαληθευμένη πηγή.",
+    "notConfiguredTitle": "Ο χάρτης δεν έχει ρυθμιστεί",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Χρήση τοποθεσίας",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Οδηγίες",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Πληροφορίες σύντομα",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Διαμονή",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Στοιχεία επικοινωνίας σύντομα",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Μεταφορές",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Στιγμές που ορίζουν το Kumbh.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Οι επίσημες ημερομηνίες θα ανακοινωθούν. Ελέγξτε τις επίσημες πηγές.",
+    "exploreEvent": "Δείτε την εκδήλωση",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Κατανόηση του Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Ασφάλεια & Υποστήριξη",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Αυτός ο ιστότοπος δεν επικοινωνεί με υπηρεσίες έκτακτης ανάγκης.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Οι επίσημοι αριθμοί θα εμφανίζονται εδώ",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Κοινοποίηση τοποθεσίας",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Ο Προσωπικός σας Οδηγός Kumbh",
+    "subtitle": "Κάντε απλές ερωτήσεις για παραδόσεις, προορισμούς, προετοιμασία ταξιδιού, εθιμοτυπία και χρήση του OJAS 360 στη γλώσσα σας.",
+    "fabLabel": "Ρωτήστε το OJAS AI",
+    "panelTitle": "Βοηθός OJAS AI",
+    "openFullPage": "Άνοιγμα πλήρους σελίδας",
+    "closeWidget": "Κλείσιμο βοηθού",
+    "demoBadge": "Λειτουργία επίδειξης",
+    "demoBanner": "Λειτουργία επίδειξης: δείγματα απαντήσεων, όχι ζωντανή ΤΝ",
+    "disclaimer": "Το OJAS AI μπορεί να κάνει λάθη. Για επίσημες πληροφορίες και έκτακτες ανάγκες χρησιμοποιείτε επίσημες πηγές.",
+    "inputPlaceholder": "Ρωτήστε για παραδόσεις, μέρη ή προετοιμασία...",
+    "inputLabel": "Μήνυμα προς OJAS AI",
+    "send": "Αποστολή",
+    "stop": "Διακοπή",
+    "newConversation": "Νέα συνομιλία",
+    "deleteConversation": "Διαγραφή συνομιλίας",
+    "deletedNotice": "Η συνομιλία διαγράφηκε από αυτή τη συνεδρία.",
+    "copyMessage": "Αντιγραφή απάντησης",
+    "copied": "Αντιγράφηκε",
+    "listen": "Φωνητική εισαγωγή",
+    "stopListening": "Διακοπή ακρόασης",
+    "readAloud": "Ανάγνωση φωναχτά",
+    "stopReading": "Διακοπή ανάγνωσης",
+    "typing": "Το OJAS AI γράφει...",
+    "welcomeTitle": "Namaste! Πώς μπορώ να σας καθοδηγήσω;",
+    "welcomeBody": "Ρωτήστε σε οποιαδήποτε από τις 22 υποστηριζόμενες γλώσσες. Δεν επινοώ ποτέ επίσημες ημερομηνίες, τιμές ή τηλέφωνα έκτακτης ανάγκης.",
+    "followUpsTitle": "Σχετικές ερωτήσεις",
+    "suggestionsTitle": "Δοκιμάστε να ρωτήσετε",
+    "errorGeneric": "Δεν ήταν δυνατή η απάντηση αυτή τη στιγμή. Δοκιμάστε ξανά.",
+    "errorNetwork": "Πρόβλημα σύνδεσης με το OJAS AI. Δοκιμάστε ξανά.",
+    "errorOffline": "Φαίνεται να είστε εκτός σύνδεσης. Ελέγξτε τη σύνδεσή σας.",
+    "errorRateLimit": "Πάρα πολλά μηνύματα σε σύντομο χρόνο. Περιμένετε λίγο.",
+    "errorEmpty": "Εισαγάγετε μια ερώτηση πριν την αποστολή.",
+    "errorTooLong": "Τα μηνύματα περιορίζονται σε 1.000 χαρακτήρες.",
+    "retry": "Επανάληψη",
+    "voiceError": "Δεν ξεκίνησε η φωνητική εισαγωγή. Ελέγξτε τα δικαιώματα μικροφώνου.",
+    "safetyLinkLabel": "Ασφάλεια και επίσημες επαφές",
+    "youLabel": "Εσείς",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Τι κάνει το Kumbh ξεχωριστό;",
+      "Πώς φτάνω στο Trimbakeshwar;",
+      "Πού μπορώ να βρω διαμονή;",
+      "Τι πρέπει να γνωρίζουν οι διεθνείς επισκέπτες;",
+      "Πού είναι το κοντινότερο νοσοκομείο;",
+      "Τι να έχω μαζί μου στα ghats;"
+    ]
+  }
+}

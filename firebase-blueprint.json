@@ -1,0 +1,487 @@
+{
+  "entities": {
+    "Profile": {
+      "title": "Profile",
+      "description": "Authenticated user profile. Roles are intentionally stored separately in user_roles.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$", "description": "Matches Firebase Auth UID." },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en", "fr", "de", "es", "it", "pt", "nl", "ru", "uk", "pl", "el", "sv", "no", "da", "fi", "cs", "ro", "hu", "tr", "hr", "sr", "bg"]
+        },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "fullName", "preferredLanguage", "createdAt"]
+    },
+    "UserRole": {
+      "title": "UserRole",
+      "description": "Separate RBAC role assignment document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "role": { "type": "string", "enum": ["admin", "moderator", "user"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "role", "updatedAt"]
+    },
+    "VisitorProfile": {
+      "title": "VisitorProfile",
+      "description": "Visitor contact and preference details. Read/update restricted to owner or admin.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "maxLength": 128, "description": "Nullable for anonymous visitor registrations." },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "country": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "preferredLanguage": {
+          "type": "string",
+          "enum": ["en", "fr", "de", "es", "it", "pt", "nl", "ru", "uk", "pl", "el", "sv", "no", "da", "fi", "cs", "ro", "hu", "tr", "hr", "sr", "bg"]
+        },
+        "interests": { "type": "array", "description": "Up to 20 visitor interest tags." },
+        "accommodationPreference": { "type": "string", "maxLength": 200 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fullName", "email", "country", "preferredLanguage", "createdAt"]
+    },
+    "VisitorRegistration": {
+      "title": "VisitorRegistration",
+      "description": "Insert-only visitor trip registration referencing visitor_profiles.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^REG-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "visitorProfileId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "arrivalLocation": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "arrivalDate": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "departureDate": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "numberOfVisitors": { "type": "integer", "description": "Must be between 1 and 50 inclusive." },
+        "notes": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "visitorProfileId", "arrivalLocation", "arrivalDate", "departureDate", "numberOfVisitors", "createdAt"]
+    },
+    "VolunteerGroup": {
+      "title": "VolunteerGroup",
+      "description": "Insert-only college or corporate volunteer group registration.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^GRP-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "groupType": { "type": "string", "enum": ["college", "company"] },
+        "organizationName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "representativeName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "designation": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "participantCount": { "type": "integer", "description": "Must be between 1 and 5000 inclusive." },
+        "status": { "type": "string", "enum": ["pending", "under_review", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "groupType", "organizationName", "representativeName", "designation", "email", "phone", "participantCount", "status", "createdAt"]
+    },
+    "VolunteerApplication": {
+      "title": "VolunteerApplication",
+      "description": "Insert-only volunteer application. Admins have full access; moderators can view and update status only.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^VOL-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "category": { "type": "string", "enum": ["college", "corporate", "individual"] },
+        "groupId": { "type": "string", "maxLength": 128 },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "details": { "type": "object", "description": "Category-specific fields." },
+        "skills": { "type": "array", "description": "Up to 20 skill labels." },
+        "languages": { "type": "array", "description": "Up to 22 language codes or labels." },
+        "interests": { "type": "array", "description": "Up to 20 interest labels." },
+        "preferredDates": { "type": "string", "maxLength": 200 },
+        "availability": { "type": "string", "maxLength": 200 },
+        "consent": { "type": "boolean", "description": "Must be true." },
+        "status": { "type": "string", "enum": ["pending", "under_review", "approved", "rejected"] },
+        "adminNotes": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "category", "fullName", "email", "phone", "consent", "status", "createdAt", "updatedAt"]
+    },
+    "VolunteerParticipant": {
+      "title": "VolunteerParticipant",
+      "description": "Insert-only individual participant belonging to a volunteer_groups record.",
+      "type": "object",
+      "properties": {
+        "groupId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "details": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["groupId", "fullName", "email", "phone", "createdAt"]
+    },
+    "PartnershipInquiry": {
+      "title": "PartnershipInquiry",
+      "description": "Insert-only partnership and sponsorship inquiry.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^PRT-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "organizationName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "organizationType": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "contactPerson": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "designation": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "partnershipCategory": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "proposedContribution": { "type": "string", "maxLength": 2000 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["new", "under_review", "contacted", "in_discussion", "confirmed", "declined", "closed"] },
+        "adminNotes": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "organizationName", "organizationType", "contactPerson", "designation", "email", "phone", "partnershipCategory", "message", "status", "createdAt"]
+    },
+    "SponsorCategory": {
+      "title": "SponsorCategory",
+      "description": "Public read-only sponsor category taxonomy managed by admins.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[a-z0-9\\-]+$" },
+        "name": { "type": "object", "description": "Localized names keyed by language code." },
+        "sortOrder": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "name", "sortOrder", "createdAt"]
+    },
+    "Sponsor": {
+      "title": "Sponsor",
+      "description": "Sponsors readable publicly only when both isVisible and isConfirmed are true.",
+      "type": "object",
+      "properties": {
+        "categoryId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "logoUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "websiteUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "isVisible": { "type": "boolean" },
+        "isConfirmed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["categoryId", "name", "isVisible", "isConfirmed", "createdAt"]
+    },
+    "Destination": {
+      "title": "Destination",
+      "description": "Editorial sacred destinations readable publicly when isPublished is true.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[a-z0-9\\-]+$" },
+        "name": { "type": "object", "description": "Localized names keyed by language code." },
+        "description": { "type": "object", "description": "Localized descriptions keyed by language code." },
+        "latitude": { "type": "number", "description": "Nullable until verified." },
+        "longitude": { "type": "number", "description": "Nullable until verified." },
+        "category": { "type": "string", "maxLength": 100 },
+        "imageUrl": { "type": "string", "maxLength": 1000 },
+        "address": { "type": "string", "maxLength": 300 },
+        "etiquette": { "type": "object", "description": "Localized visitor etiquette keyed by language code." },
+        "whatToCarry": { "type": "object", "description": "Localized packing suggestions keyed by language code." },
+        "bestTime": { "type": "object", "description": "Localized best visiting time guidance keyed by language code." },
+        "isVerified": { "type": "boolean" },
+        "sourceUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "name", "description", "isPublished", "createdAt"]
+    },
+    "Facility": {
+      "title": "Facility",
+      "description": "Public visitor facilities and services readable when isPublished is true; admin-only writes.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "category": {
+          "type": "string",
+          "enum": [
+            "hospital", "police", "parking", "toilet", "food", "drinking_water",
+            "transport_hub", "accommodation", "information_centre", "ghat", "temple", "akhada"
+          ]
+        },
+        "name": { "type": "object", "description": "Localized facility name keyed by language code." },
+        "description": { "type": "object", "description": "Localized description keyed by language code." },
+        "latitude": { "type": "number", "description": "Nullable until verified." },
+        "longitude": { "type": "number", "description": "Nullable until verified." },
+        "address": { "type": "string", "maxLength": 300 },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "accommodationType": { "type": "string", "enum": ["hotel", "dharamshala", "guest_house"] },
+        "area": { "type": "string", "maxLength": 150 },
+        "priceRange": { "type": "string", "maxLength": 100 },
+        "bookingUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "isVerified": { "type": "boolean" },
+        "sourceUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "category", "name", "description", "isVerified", "isPublished", "createdAt"]
+    },
+    "EmergencyContact": {
+      "title": "EmergencyContact",
+      "description": "Official emergency contact numbers readable publicly when isPublished is true; admin-only writes.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "label": { "type": "object", "description": "Localized contact label keyed by language code." },
+        "phone": { "type": "string", "minLength": 3, "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{3,20}$" },
+        "isVerified": { "type": "boolean" },
+        "sourceUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "sortOrder": { "type": "integer" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "label", "phone", "isVerified", "sortOrder", "isPublished", "createdAt"]
+    },
+    "Event": {
+      "title": "Event",
+      "description": "Official and curated events readable publicly when isPublished is true.",
+      "type": "object",
+      "properties": {
+        "slug": { "type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[a-z0-9\\-]+$" },
+        "title": { "type": "object", "description": "Localized titles keyed by language code." },
+        "description": { "type": "object", "description": "Localized descriptions keyed by language code." },
+        "explanation": { "type": "object", "description": "Localized detailed explanation keyed by language code." },
+        "visitorInstructions": { "type": "object", "description": "Localized visitor guidance keyed by language code." },
+        "location": { "type": "string", "maxLength": 200 },
+        "startDate": { "type": "string", "format": "date-time" },
+        "endDate": { "type": "string", "format": "date-time" },
+        "isOfficial": { "type": "boolean" },
+        "isVerified": { "type": "boolean" },
+        "sourceUrl": { "type": "string", "maxLength": 1000, "pattern": "^https://[^\\s]+$" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["slug", "title", "description", "isOfficial", "isPublished", "createdAt"]
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Public announcements readable only when isPublished is true.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "object" },
+        "body": { "type": "object" },
+        "isPublished": { "type": "boolean" },
+        "publishedAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["title", "body", "isPublished", "createdAt"]
+    },
+    "AssistanceRequest": {
+      "title": "AssistanceRequest",
+      "description": "Insert-only visitor assistance and lost/found request.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^ASK-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "type": { "type": "string", "enum": ["support", "lost_found", "missing_person", "other"] },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "email": { "type": "string", "format": "email", "maxLength": 254, "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$" },
+        "phone": { "type": "string", "maxLength": 20, "pattern": "^\\+?[0-9\\s\\-\\(\\)]{7,20}$" },
+        "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "status": { "type": "string", "enum": ["open", "in_progress", "resolved", "closed"] },
+        "adminNotes": { "type": "string", "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "type", "name", "email", "phone", "message", "status", "createdAt"]
+    },
+    "Feedback": {
+      "title": "Feedback",
+      "description": "Insert-only visitor feedback.",
+      "type": "object",
+      "properties": {
+        "message": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "rating": { "type": "integer", "description": "Optional integer from 1 to 5." },
+        "language": {
+          "type": "string",
+          "enum": ["en", "fr", "de", "es", "it", "pt", "nl", "ru", "uk", "pl", "el", "sv", "no", "da", "fi", "cs", "ro", "hu", "tr", "hr", "sr", "bg"]
+        },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["message", "language", "createdAt"]
+    },
+    "TranslationEntry": {
+      "title": "TranslationEntry",
+      "description": "Admin-managed localized text overrides keyed by language__namespace__key.",
+      "type": "object",
+      "properties": {
+        "language": {
+          "type": "string",
+          "enum": ["en", "fr", "de", "es", "it", "pt", "nl", "ru", "uk", "pl", "el", "sv", "no", "da", "fi", "cs", "ro", "hu", "tr", "hr", "sr", "bg"]
+        },
+        "namespace": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "key": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_.\\-]+$" },
+        "value": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["language", "namespace", "key", "value", "createdAt"]
+    },
+    "ApplicationTracking": {
+      "title": "ApplicationTracking",
+      "description": "PII-free lookup projection keyed by SHA-256(referenceId:email) returning only referenceId, category, status, and createdAt.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "pattern": "^VOL-2027-[A-Z0-9]{6}$", "maxLength": 15 },
+        "category": { "type": "string", "enum": ["college", "corporate", "individual"] },
+        "status": { "type": "string", "enum": ["pending", "under_review", "approved", "rejected"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "category", "status", "createdAt"]
+    },
+    "AuditLog": {
+      "title": "AuditLog",
+      "description": "Immutable append-only audit trail readable only by admins.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "userId": { "type": "string", "maxLength": 128 },
+        "userEmail": { "type": "string", "maxLength": 254 },
+        "action": { "type": "string", "maxLength": 80 },
+        "tableName": { "type": "string", "maxLength": 80 },
+        "recordId": { "type": "string", "maxLength": 200 },
+        "details": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "action", "tableName", "recordId", "createdAt"]
+    },
+    "FaqEntry": {
+      "title": "FaqEntry",
+      "description": "Localized FAQ entry readable publicly when isPublished is true.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "question": { "type": "object" },
+        "answer": { "type": "object" },
+        "category": { "type": "string", "maxLength": 100 },
+        "sortOrder": { "type": "integer" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "question", "answer", "sortOrder", "isPublished", "createdAt"]
+    },
+    "CulturalGuideEntry": {
+      "title": "CulturalGuideEntry",
+      "description": "Localized cultural guide section readable publicly when isPublished is true.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "title": { "type": "object" },
+        "body": { "type": "object" },
+        "section": { "type": "string", "maxLength": 100 },
+        "sortOrder": { "type": "integer" },
+        "isPublished": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "title", "body", "sortOrder", "isPublished", "createdAt"]
+    },
+    "StaffInvite": {
+      "title": "StaffInvite",
+      "description": "Admin-managed pending staff role invitations.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "role": { "type": "string", "enum": ["admin", "moderator"] },
+        "invitedBy": { "type": "string", "maxLength": 128 },
+        "status": { "type": "string", "enum": ["pending", "accepted", "revoked"] },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "email", "role", "invitedBy", "status", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/profiles/{userId}": {
+      "schema": { "$ref": "#/entities/Profile" },
+      "description": "User profiles (owner read/update, admin read/update, no roles stored here)."
+    },
+    "/user_roles/{userId}": {
+      "schema": { "$ref": "#/entities/UserRole" },
+      "description": "Separate RBAC role records (users read own, admins read/write all)."
+    },
+    "/visitor_profiles/{visitorProfileId}": {
+      "schema": { "$ref": "#/entities/VisitorProfile" },
+      "description": "Visitor profile details (owner read/update, anonymous insert allowed with userId=null, admin full access)."
+    },
+    "/visitor_registrations/{registrationId}": {
+      "schema": { "$ref": "#/entities/VisitorRegistration" },
+      "description": "Insert-only visitor trip registrations; admin read/update."
+    },
+    "/volunteer_groups/{groupId}": {
+      "schema": { "$ref": "#/entities/VolunteerGroup" },
+      "description": "Insert-only volunteer group registrations; admin read/update."
+    },
+    "/volunteer_applications/{applicationId}": {
+      "schema": { "$ref": "#/entities/VolunteerApplication" },
+      "description": "Insert-only volunteer applications; admin full access; moderator read and status-only update."
+    },
+    "/volunteer_participants/{participantId}": {
+      "schema": { "$ref": "#/entities/VolunteerParticipant" },
+      "description": "Insert-only participants linked to a volunteer_groups document; admin read/update."
+    },
+    "/partnership_inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/PartnershipInquiry" },
+      "description": "Insert-only partnership inquiries; admin read/update."
+    },
+    "/sponsor_categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/SponsorCategory" },
+      "description": "Public read-only sponsor categories; admin-only writes."
+    },
+    "/sponsors/{sponsorId}": {
+      "schema": { "$ref": "#/entities/Sponsor" },
+      "description": "Public read-only only when isVisible and isConfirmed are true; admin-only writes."
+    },
+    "/destinations/{destinationId}": {
+      "schema": { "$ref": "#/entities/Destination" },
+      "description": "Public read-only when isPublished is true; admin-only writes."
+    },
+    "/facilities/{facilityId}": {
+      "schema": { "$ref": "#/entities/Facility" },
+      "description": "Public read-only when isPublished is true; admin-only writes."
+    },
+    "/emergency_contacts/{contactId}": {
+      "schema": { "$ref": "#/entities/EmergencyContact" },
+      "description": "Public read-only when isPublished is true; admin-only writes."
+    },
+    "/events/{eventId}": {
+      "schema": { "$ref": "#/entities/Event" },
+      "description": "Public read-only when isPublished is true; admin-only writes."
+    },
+    "/announcements/{announcementId}": {
+      "schema": { "$ref": "#/entities/Announcement" },
+      "description": "Public read-only when isPublished is true; admin-only writes."
+    },
+    "/assistance_requests/{requestId}": {
+      "schema": { "$ref": "#/entities/AssistanceRequest" },
+      "description": "Insert-only assistance requests; admin read/update."
+    },
+    "/feedback/{feedbackId}": {
+      "schema": { "$ref": "#/entities/Feedback" },
+      "description": "Insert-only feedback; admin read/update."
+    },
+    "/translations/{translationId}": {
+      "schema": { "$ref": "#/entities/TranslationEntry" },
+      "description": "Public read-only localized string overrides; admin-only writes."
+    },
+    "/application_tracking/{trackingHash}": {
+      "schema": { "$ref": "#/entities/ApplicationTracking" },
+      "description": "PII-free lookup projection keyed by SHA-256(REF:email) for anonymous single-doc status tracking; list restricted to admins."
+    },
+    "/audit_log/{logId}": {
+      "schema": { "$ref": "#/entities/AuditLog" },
+      "description": "Immutable append-only audit log readable only by admins."
+    },
+    "/faqs/{faqId}": {
+      "schema": { "$ref": "#/entities/FaqEntry" },
+      "description": "Public read-only FAQs when isPublished is true; admin-only writes."
+    },
+    "/cultural_guides/{guideId}": {
+      "schema": { "$ref": "#/entities/CulturalGuideEntry" },
+      "description": "Public read-only cultural guide entries when isPublished is true; admin-only writes."
+    },
+    "/staff_invites/{inviteId}": {
+      "schema": { "$ref": "#/entities/StaffInvite" },
+      "description": "Admin-only staff role invitation records."
+    }
+  }
+}

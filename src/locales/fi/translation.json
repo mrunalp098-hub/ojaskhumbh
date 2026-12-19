@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Missä jokainen matka löytää opastuksen. Tutustu Nashikin ja Trimbakeshwarin Simhastha Kumbh Mela 2027 -tapahtuman perinteisiin, pyhiin paikkoihin ja ajattomaan henkisyyteen."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Kattava Kumbh-oppaasi",
+    "tagline": "Missä jokainen matka löytää opastuksen.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Maharashtra, Intia"
+  },
+  "a11y": {
+    "skipToContent": "Siirry pääsisältöön",
+    "mainNav": "Päänavigaatio",
+    "mobileNav": "Mobiilinavigaatio",
+    "openMenu": "Avaa valikko",
+    "closeMenu": "Sulje valikko",
+    "scrollToExplore": "Vieritä tutustuaksesi Kumbh-kokemukseen",
+    "languageSelector": "Valitse kieli",
+    "languageList": "Saatavilla olevat kielet",
+    "selectedLanguage": "Valittu kieli",
+    "socialLinks": "Sosiaalinen media",
+    "footerNav": "Alatunnisteen navigaatio",
+    "breadcrumb": "Murupolku"
+  },
+  "nav": {
+    "home": "Etusivu",
+    "discover": "Tutustu",
+    "experiences": "Elämykset",
+    "planYourVisit": "Suunnittele",
+    "volunteer": "Vapaaehtoiset",
+    "partners": "Kumppanit",
+    "about": "Meistä",
+    "cta": "Suunnittele matkasi"
+  },
+  "language": {
+    "menuTitle": "Valitse kieli",
+    "searchLabel": "Hae kieliä",
+    "searchPlaceholder": "Hae nimellä",
+    "clearSearch": "Tyhjennä haku",
+    "closeLabel": "Sulje kielivalitsin",
+    "noResults": "Vastaavaa kieltä ei löytynyt.",
+    "footerLabel": "Kieli"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Maharashtra, Intia",
+    "title": "Missä usko kohtaa ikuisuuden.",
+    "description": "Tutustu ihmiskunnan ainutlaatuiseen henkiseen kokoontumiseen. Koe Simhastha Kumbhin perinteet, kulttuuri ja ajaton henkisyys.",
+    "primaryCta": "Tutustu kokemukseen",
+    "secondaryCta": "Suunnittele matkasi",
+    "imageAlt": "Kultainen aamunkoitto historiallisten Godavari-joen ghat-portaiden ja temppelitornien yllä Nashikissa Intiassa öljylamppujen loisteessa"
+  },
+  "experience": {
+    "eyebrow": "Koe Kumbh",
+    "title": "Enemmän kuin kokoontuminen. Ajaton elämys.",
+    "subtitle": "Vuosisatojen omistautumiseen pyhän Godavarin varrella juurtunut Simhastha Kumbh kutsuu matkailijat ympäri maailmaa elävään perintöön.",
+    "exploreCta": "Tutustu",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Pyhät vedet",
+        "title": "Pyhät ghatit",
+        "description": "Laskeudu veistettyjä kiviportaita Godavarin tyyniin vesiin, joissa aamurituaalit, hiljaisuus ja pyhät kylvyt yhdistävät sukupolvia.",
+        "imageAlt": "Symmetriset kiviportaat laskeutuvat tyyneen smaragdinvihreään temppeliveteen vanhojen paviljonkien ympäröimänä"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Muinaiset perimyslinjat",
+        "title": "Akhadas",
+        "description": "Kohtaa Intian muinaiset luostariveljeskunnat ja henkiset yhteisöt kurinalaisten perinteiden ja filosofisten keskustelujen äärellä.",
+        "imageAlt": "Safraninvärisiin kaapuihin pukeutuneet askeetikot kulkevat rauhallisesti aurinkoisella temppelipihalla messinkiastioiden ja kukkaseppeleiden kanssa"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Perintö ja vieraanvaraisuus",
+        "title": "Elävä kulttuuri",
+        "description": "Uppoudu Maharashtran lämpöön – iltaisista aarti-lauluista ja klassisesta musiikista kukkauhreihin, paikalliseen ruokaan ja temppelikäsitöihin.",
+        "imageAlt": "Historiallinen temppelipiha pyhän banianpuun varjossa hehkuvien messinkilamppujen ja kehäkukkaseppeleiden koristamana"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Tutustu Nashikiin ja Trimbakeshwariin",
+    "title": "Tutki pyhää maata.",
+    "subtitle": "Viisi kunnioitettua pyhäkköä ja jokirantakohdetta, jotka muovaavat Simhastha Kumbhin henkistä maisemaa.",
+    "cardCta": "Tutustu kohteeseen",
+    "sectionCta": "Näytä kaikki kohteet",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Nashikin jokiranta",
+        "description": "Godavarin henkinen sydän Nashikissa, tunnettu ajattomista kylpyrituaaleistaan sekä aamu- ja iltarukouksistaan.",
+        "imageAlt": "Kultainen auringonnousu Ramkundin pyhien ghat-portaiden yllä temppelien heijastuessa tyyneen veteen"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Brahmagirin juurella",
+        "description": "Muinainen mustasta basaltista veistetty temppeli sumuisten Sahyadri-huippujen äärellä, yksi Intian kahdestatoista pyhästä Jyotirlingasta.",
+        "imageAlt": "Trimbakeshwar-temppelin mustat basalttitornit vehreiden Sahyadri-vuorten ja aamusumun keskellä"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Vanha Nashik",
+        "description": "Rauhallinen historiallinen kaupunginosa pyhien banianpuiden varjossa, täynnä Ramayanaan liittyviä pyhäkköjä ja kivipihoja.",
+        "imageAlt": "Vanhan banianpuun latvusto kehäkukilla ja messinkilampuilla koristeltujen temppelipylväiden yllä Panchavatissa"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Tyyni kiviporrasallas veistettyjen pylväskäytävien ympäröimänä, kunnioitettu Godavari-joen symbolisena alkulähteenä.",
+        "imageAlt": "Kushavarta Kundin tyyni vihreä vesi basalttiportaiden ja perinteisten paviljonkien kehystämänä"
+      },
+      "godavari": {
+        "name": "Godavari Ghats",
+        "location": "Nashik",
+        "description": "Kilometrejä historiallisia ranta-askelmia, jotka yhdistävät vanhat temppelit, kukkauhrit ja loistavan ilta-aartin.",
+        "imageAlt": "Hämäränäkymä Godavari Ghatsista satojen lämpimien öljylamppujen kelluessa tummalla vedellä"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Suunnittele vierailusi",
+    "title": "Matkasi alkaa tästä.",
+    "subtitle": "Harkittu neljän vaiheen polku, joka auttaa kansainvälisiä ja kotimaisia vieraita valmistautumaan rauhassa.",
+    "cta": "Aloita suunnittelu",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Valmistele matkasi",
+        "description": "Tutustu paikallisiin tapoihin, pakkausvinkkeihin ja alueen opastukseen ennen saapumista."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Löydä majoitus",
+        "description": "Tutustu alueisiin ja vieraanvaraisiin majoitusvaihtoehtoihin Nashikissa ja Trimbakeshwarissa."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Tutustu Kumbhiin",
+        "description": "Koe pyhät ghatit, temppelit ja kulttuurikohteet valikoitujen kävelyreittien avulla."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Saa apua",
+        "description": "Löydä kävijäohjeet, esteettömyystiedot ja tärkeät tukikanavat tarvittaessa."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Ole osa jotain ainutlaatuista.",
+    "description": "Löydä Kumbhin henki, koe perinteet ja lähde unohtumattomalle matkalle.",
+    "button": "Suunnittele Kumbh-matkasi",
+    "imageAlt": "Rauhallinen iltanäkymä Godavari-joelle purppuran hämärän ja satojen kelluvien lamppujen valossa"
+  },
+  "footer": {
+    "description": "Kansainvälinen matkakumppani, joka opastaa jokaisen kävijän Nashikin ja Trimbakeshwarin Simhastha Kumbh Mela 2027 -tapahtuman pyhään perintöön ja vieraanvaraisuuteen.",
+    "tagline": "Missä jokainen matka löytää opastuksen.",
+    "languageLabel": "Kieli",
+    "columns": {
+      "discover": {
+        "title": "Tutustu",
+        "links": {
+          "aboutKumbh": "Tietoa Kumbhista",
+          "destinations": "Kohteet",
+          "experiences": "Elämykset",
+          "events": "Tapahtumat"
+        }
+      },
+      "plan": {
+        "title": "Suunnittele",
+        "links": {
+          "travelGuide": "Matkaopas",
+          "accommodation": "Majoitus",
+          "transportation": "Liikkuminen",
+          "visitorAssistance": "Kävijätuki"
+        }
+      },
+      "involved": {
+        "title": "Osallistu",
+        "links": {
+          "volunteer": "Vapaaehtoistyö",
+          "college": "Opiskelijatoiminta",
+          "corporate": "Yritystoiminta",
+          "partner": "Ryhdy kumppaniksi"
+        }
+      },
+      "support": {
+        "title": "Tuki",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Usein kysytyt",
+          "emergency": "Hätäapu",
+          "contact": "Ota yhteyttä"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 Instagramissa",
+      "youtube": "OJAS 360 YouTubessa",
+      "x": "OJAS 360 X:ssä",
+      "linkedin": "OJAS 360 LinkedInissä"
+    },
+    "legal": {
+      "privacy": "Tietosuoja",
+      "terms": "Käyttöehdot",
+      "copyright": "© {{year}} OJAS 360. Kaikki oikeudet pidätetään."
+    }
+  },
+  "common": {
+    "comingSoon": "Tulossa pian",
+    "backHome": "Takaisin etusivulle",
+    "exploreHome": "Katso etusivu",
+    "sectionPreview": "Mitä tämä osio sisältää",
+    "inPreparation": "Valmistelussa Simhastha Kumbh Mela 2027 -tapahtumaan",
+    "separator": "·",
+    "getDirections": "Reittiohjeet",
+    "retry": "Yritä uudelleen",
+    "loading": "Ladataan...",
+    "clearFilters": "Tyhjennä suodattimet",
+    "all": "Kaikki",
+    "backToList": "Takaisin",
+    "informationComingSoon": "Tietoja tulossa pian",
+    "openExternal": "Open link",
+    "copy": "Kopioi",
+    "copied": "Kopioitu",
+    "share": "Jaa",
+    "close": "Sulje"
+  },
+  "forms": {
+    "submit": "Lähetä",
+    "cancel": "Peruuta",
+    "reset": "Tyhjennä",
+    "required": "Tämä kenttä on pakollinen.",
+    "invalidEmail": "Anna kelvollinen sähköpostiosoite.",
+    "success": "Kiitos. Pyyntösi on vastaanotettu.",
+    "submitting": "Lähetetään...",
+    "next": "Seuraava",
+    "back": "Takaisin",
+    "requiredIndicator": "Pakollinen",
+    "optionalLabel": "Valinnainen",
+    "referenceIdLabel": "Viitetunnuksesi",
+    "copyReference": "Kopioi ID",
+    "copied": "Kopioitu",
+    "trackApplication": "Seuraa hakemusta",
+    "submitAnother": "Lähetä toinen",
+    "errorTitle": "Pyyntöä ei voitu lähettää",
+    "errorRetry": "Tallennuksessa tapahtui virhe. Tarkista yhteys ja yritä uudelleen.",
+    "spamTooFast": "Tarkista tiedot hetken ajan ennen lähettämistä.",
+    "consentPrefix": "Vahvistan annettujen tietojen olevan oikein ja hyväksyn",
+    "consentLink": "Tietosuojakäytännön",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Valitse vaihtoehto",
+    "searchCountry": "Hae maata",
+    "noCountryFound": "Vastaavaa maata ei löytynyt.",
+    "addParticipant": "Lisää osallistuja",
+    "removeParticipant": "Poista",
+    "participantCount": "{{count}} / {{max}} osallistujaa",
+    "validation": {
+      "required": "Tämä kenttä on pakollinen.",
+      "tooLong": "Teksti ylittää enimmäispituuden.",
+      "invalidEmail": "Anna kelvollinen sähköpostiosoite.",
+      "invalidPhone": "Anna kelvollinen puhelinnumero (7–20 numeroa).",
+      "invalidNumber": "Anna kelvollinen kokonaisluku.",
+      "minOne": "Anna vähintään 1.",
+      "maxVisitors": "Enintään 50 kävijää per rekisteröinti.",
+      "maxCount": "Enintään 5 000 osallistujaa per ryhmähakemus.",
+      "maxParticipants": "Enintään 100 listattua osallistujaa per lähetys.",
+      "atLeastOneParticipant": "Lisää vähintään yksi osallistuja.",
+      "selectAtLeastOne": "Valitse vähintään yksi vaihtoehto.",
+      "invalidDate": "Valitse kelvollinen päivämäärä.",
+      "dateOrder": "Lähtöpäivän on oltava saapumispäivänä tai sen jälkeen.",
+      "ageMinimum": "Yksittäisten vapaaehtoisten tulee olla vähintään 18-vuotiaita.",
+      "invalidAge": "Anna kelvollinen ikä.",
+      "consentRequired": "Vahvista vakuutus jatkaaksesi.",
+      "spamBlocked": "Lähetystä ei voitu hyväksyä."
+    }
+  },
+  "errors": {
+    "generic": "Jotain meni pieleen. Yritä uudelleen.",
+    "notFoundTitle": "Sivua ei löytynyt",
+    "notFoundDescription": "Etsimäsi sivu on ehkä siirtynyt tai sitä valmistellaan vielä. Palaa OJAS 360 -etusivulle.",
+    "network": "Yhteyttä ei saada juuri nyt. Tarkista verkkoyhteys."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Tutustu",
+      "title": "Nashikin ja Trimbakeshwarin pyhä maa",
+      "description": "Syvällisiä kohdeoppaita, perintökävelyitä, arkkitehtuuritietoa ja rauhallisia näköalapaikkoja valmistellaan parhaillaan.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Jokipyhäkön historia, pyhän kylvyn etiketti ja rauhalliset aamunäkymät."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Temppeliarkkitehtuuri, Brahmagirin polut ja valmistautumisvinkit."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Historialliset pyhäköt, vanhat banianpuut ja omatoimiset kulttuurikujat."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Pyhän altaan perinteet, pylväskäytävät ja hiljaiset hetket."
+        },
+        "godavari": {
+          "title": "Godavari Ghats",
+          "detail": "Yhteen liittyvät ghat-portaat, ilta-aartin katselupaikat ja restauroitu perintö."
+        },
+        "events": {
+          "title": "Tapahtumat",
+          "detail": "Kulttuuritapaamiset, musiikki-illat ja juhlat virallisen julkistuksen jälkeen."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Elämykset",
+      "title": "Valikoituja henkisiä ja kulttuurisia matkoja",
+      "description": "Kansainvälisiä vieraita varten laaditut oppaat Simhastha Kumbhin perinteiden kunnioittavaan kokemiseen julkaistaan pian.",
+      "highlights": {
+        "ghats": {
+          "title": "Pyhät ghatit",
+          "detail": "Ymmärrä aamurituaalien, kukkauhrien ja Godavarin kylpyjen rytmi."
+        },
+        "akhadas": {
+          "title": "Akhadas",
+          "detail": "Kunnioittava taustatieto Intian muinaisista luostariperinteistä."
+        },
+        "culture": {
+          "title": "Elävä kulttuuri",
+          "detail": "Maharashtran vieraanvaraisuus, klassinen taide, kasvisruoka ja käsityöt."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Suunnittele",
+      "title": "Matkasuunnittelu ja kävijäopastus",
+      "description": "Kattavia reittejä, alueellisia matkavinkkejä, majoituskatsauksia ja tukipalveluita valmistellaan huolella.",
+      "highlights": {
+        "prepare": {
+          "title": "Matkaopas",
+          "detail": "Saapumisreitit Nashikiin ja Trimbakeshwariin, ilmasto ja kulttuurietiketti."
+        },
+        "stay": {
+          "title": "Majoitus",
+          "detail": "Tarkistettu katsaus hotelleihin, perinnemajoitukseen ja vierasalueisiin."
+        },
+        "transportation": {
+          "title": "Liikkuminen",
+          "detail": "Selkeät tiedot juna-, tie- ja lentoyhteyksistä sekä kävelyreiteistä."
+        },
+        "assistance": {
+          "title": "Kävijätuki",
+          "detail": "Monikielinen opastus, esteettömyys, OJAS AI, UKK ja hätäapukanavat."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Osallistu",
+      "title": "Auta sydämellä ja merkityksellä",
+      "description": "Mahdollisuudet yksilöille, yliopistoille ja yrityksille tukea kansainvälistä vieraanvaraisuutta julkaistaan pian.",
+      "highlights": {
+        "individual": {
+          "title": "Vapaaehtoistyö",
+          "detail": "Kieliapu, kulttuuriopastus, kestävyys ja tervetulopisteet."
+        },
+        "college": {
+          "title": "Opiskelijatoiminta",
+          "detail": "Opiskelijalähettiläsohjelmat yhdessä oppilaitosten kanssa."
+        },
+        "corporate": {
+          "title": "Yritystoiminta",
+          "detail": "Tiimivapaaehtoisuus vastuullisen kävijäkokemuksen tueksi."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Kumppanit",
+      "title": "Yhteistyössä vieraanvaraisen kohtaamisen puolesta",
+      "description": "Tietoa kulttuurilaitoksille, hotelliryhmille, yliopistoille ja matkakumppaneille julkaistaan täällä pian.",
+      "highlights": {
+        "hospitality": {
+          "title": "Vieraanvaraisuus & kulttuuri",
+          "detail": "Yhteistyötä paikallisten käsityöläisten ja isäntien kanssa."
+        },
+        "civic": {
+          "title": "Ryhdy kumppaniksi",
+          "detail": "Kumppanuuskyselyt avautuvat ennen vuotta 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Meistä",
+      "title": "Visio OJAS 360:n takana",
+      "description": "OJAS 360 rakentuu rauhalliseksi ja moderniksi oppaaksi Simhastha Kumbh Mela 2027 -kävijöille Nashikissa ja Trimbakeshwarissa.",
+      "highlights": {
+        "mission": {
+          "title": "Tietoa Kumbhista",
+          "detail": "Selkeä ja kunnioittava esitys Simhastha Kumbhin merkityksestä."
+        },
+        "faqs": {
+          "title": "Usein kysytyt",
+          "detail": "Yksinkertaisia vastauksia ensikertalaisten yleisimpiin kysymyksiin."
+        },
+        "contact": {
+          "title": "Ota yhteyttä",
+          "detail": "Suorat yhteydenottokanavat julkaistaan ennen avaamista."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Lakiasiat",
+      "title": "Tietosuojaseloste",
+      "description": "Täydellinen tietosuojaseloste julkaistaan pian. Tämä esikatselu ei kerää henkilötietoja."
+    },
+    "terms": {
+      "eyebrow": "Lakiasiat",
+      "title": "Käyttöehdot",
+      "description": "OJAS 360:n täydelliset käyttöehdot julkaistaan täällä ennen julkisen palvelun avaamista."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Vapaaehtoistyö",
+    "title": "Ole muutos. Ole osa Kumbhia.",
+    "subtitle": "Tämän mittakaavan tapahtuma on mahdollinen tuhansien omistautuneiden ihmisten ansiosta. Tule mukaan toivottamaan vierailijat tervetulleiksi, tukemaan yhteisöjä ja luomaan merkityksellisen kokemuksen miljoonille.",
+    "registerCta": "Ilmoittaudu vapaaehtoiseksi",
+    "trackCta": "Seuraa hakemusta",
+    "opportunitiesEyebrow": "Tehtäväalueet",
+    "opportunitiesTitle": "Vapaaehtoistehtävien luokat",
+    "opportunitiesSubtitle": "Tutustu kymmeneen osa-alueeseen, joilla vapaaehtoiset tukevat vieraanvaraisuutta, opastusta, siisteyttä ja huolenpitoa.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Kansainvälisten vierailijoiden tuki",
+        "description": "Auta kansainvälisiä vieraita paikallisissa tavoissa ja perusopastuksessa."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Matkailuopastus ja vieraanvaraisuus",
+        "description": "Toivota matkailijat lämpimästi tervetulleiksi kunnioittavalla tiedolla pyhistä paikoista."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Yleisöopastus",
+        "description": "Helpota jalankulkuvirtoja ja osoita selkeästi merkityt sisäänkäynnit."
+      },
+      "informationDeskManagement": {
+        "title": "Neuvontapisteiden hoito",
+        "description": "Palvele neuvontapisteissä tarkalla tiedolla ja rauhallisella viestinnällä."
+      },
+      "languageTranslation": {
+        "title": "Kielikäännös",
+        "description": "Auta ylittämään kielimuurit kansainvälisten ja kotimaisten vieraiden välillä."
+      },
+      "medicalSupportCoordination": {
+        "title": "Lääkinnällisen tuen koordinointi",
+        "description": "Ohjaa vierailijat virallisille ensiapupisteille ja tue ei-kliinistä logistiikkaa."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Digitaalinen ja tekninen tuki",
+        "description": "Auta digikarttojen, monikielisten työkalujen ja yhteyksien kanssa."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Ympäristötietoisuus ja siisteys",
+        "description": "Edistä jätteiden lajittelua, muovin vähentämistä ja Godavarin puhtautta."
+      },
+      "culturalEventAssistance": {
+        "title": "Kulttuuritapahtumien tuki",
+        "description": "Tue esteettömyyttä, istumapaikkoja ja logistiikkaa kulttuuritilaisuuksissa."
+      },
+      "communitySupport": {
+        "title": "Yhteisötuki",
+        "description": "Tarjoa huomaavaista apua ikääntyneille, perheille ja lisätukea tarvitseville."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Vapaaehtoisrekisteröinti",
+    "title": "Miten haluaisit osallistua?",
+    "subtitle": "Valitse sinulle sopivin tapa. Tietosi säilyvät vaikka vaihdat kieltä.",
+    "noteNoBenefits": "Vapaaehtoistyö on vapaaehtoista yhteisöpalvelua. Rekisteröityminen ei lupaa todistuksia, korvauksia tai taloudellisia etuja.",
+    "paths": {
+      "college": {
+        "title": "Oppilaitokseni kautta",
+        "description": "Ilmoittaudu yksittäisenä opiskelijana tai lähetä oppilaitoksen ryhmä."
+      },
+      "corporate": {
+        "title": "Yritykseni kautta",
+        "description": "Koordinoi työntekijöiden vapaaehtoistyötä ja yhteisöosallistumista."
+      },
+      "individual": {
+        "title": "Yksityishenkilönä",
+        "description": "Liity itsenäisesti vierailijatukeen (vähintään 18 vuotta)."
+      }
+    },
+    "collegeMode": {
+      "label": "Valitse osallistumistapa",
+      "individual": "Yksittäinen opiskelija",
+      "group": "Oppilaitoksen ryhmä"
+    },
+    "fields": {
+      "fullName": "Koko nimi",
+      "email": "Sähköpostiosoite",
+      "officialEmail": "Virallinen sähköposti",
+      "phone": "Puhelinnumero",
+      "college": "Yliopisto / korkeakoulu",
+      "department": "Osasto",
+      "academicYear": "Opiskeluvuosi",
+      "studentId": "Opiskelijatunnus",
+      "skills": "Taidot",
+      "languages": "Kielitaito",
+      "interests": "Kiinnostuksen kohteet",
+      "preferredDates": "Toivotut päivät",
+      "availability": "Saatavuus",
+      "organizationName": "Oppilaitoksen nimi",
+      "companyName": "Yrityksen nimi",
+      "organizationType": "Organisaation tyyppi",
+      "representativeName": "Koordinaattorin / edustajan nimi",
+      "designation": "Titteli",
+      "participantCount": "Osallistuvien työntekijöiden määrä",
+      "csrInterest": "Vastuullisuus- / yhteisökiinnostus",
+      "message": "Lisäviesti",
+      "participantsTitle": "Osallistujalista",
+      "participantsHelp": "Lisää kunkin osallistujan tiedot (enintään 100 riviä).",
+      "employeesTitle": "Työntekijälista (valinnainen)",
+      "employeesHelp": "Halutessasi listaa tiimin jäsenet nyt (enintään 100 riviä).",
+      "age": "Ikä",
+      "ageHelper": "Yksittäisten vapaaehtoisten tulee olla vähintään 18-vuotiaita.",
+      "city": "Kaupunki",
+      "emergencyContactName": "Hätäyhteyshenkilö (nimi)",
+      "emergencyContactPhone": "Hätäyhteyshenkilö (puhelin)",
+      "roleOrDept": "Osasto / rooli",
+      "yearOrNote": "Vuosikurssi / huomautus"
+    },
+    "skills": {
+      "communication": "Viestintä",
+      "hospitality": "Vieraanvaraisuus",
+      "firstAid": "Ensiavun perusteet",
+      "crowdManagement": "Yleisöopastus",
+      "translation": "Käännös",
+      "itSupport": "Digi- / IT-tuki",
+      "eventCoordination": "Tapahtumakoordinointi",
+      "accessibility": "Esteettömyys",
+      "sustainability": "Kestävyys",
+      "documentation": "Dokumentointi"
+    },
+    "orgTypes": {
+      "corporation": "Yritys / konserni",
+      "startup": "Startup / pk-yritys",
+      "ngo": "Järjestö / NGO",
+      "university": "Yliopisto / korkeakoulu",
+      "hospitalityGroup": "Majoitusryhmä",
+      "culturalInstitution": "Kulttuurilaitos",
+      "publicBody": "Julkinen toimija",
+      "other": "Muu"
+    },
+    "success": {
+      "title": "Hakemus vastaanotettu",
+      "description": "Kiitos halustasi tukea Simhastha Kumbhin vierailijoita. Säilytä viitetunnuksesi."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Hakemuksen tila",
+    "title": "Seuraa vapaaehtoishakemustasi",
+    "subtitle": "Syötä rekisteröinnin viitetunnus ja sähköpostiosoite. Tietosuojan vuoksi näytetään vain nykyinen tila.",
+    "referenceLabel": "Viitetunnus",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "Sähköpostiosoite",
+    "submit": "Tarkista tila",
+    "notFound": "Vastaavaa hakemusta ei löytynyt. Tarkista viitetunnus ja sähköpostiosoite.",
+    "submittedOn": "Lähetetty",
+    "categoryLabel": "Luokka",
+    "timelineTitle": "Tilan eteneminen",
+    "statuses": {
+      "pending": "Odottaa",
+      "under_review": "Käsittelyssä",
+      "approved": "Hyväksytty",
+      "rejected": "Hylätty"
+    },
+    "categories": {
+      "college": "Oppilaitos",
+      "corporate": "Yritys",
+      "individual": "Yksityinen"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Kumppanit",
+    "title": "Yhdessä teemme sen mahdolliseksi.",
+    "subtitle": "OJAS 360 tekee yhteistyötä vastuullisten organisaatioiden, majoitusryhmien ja laitosten kanssa toivottaakseen vieraat tervetulleiksi Nashikiin ja Trimbakeshwariin.",
+    "cta": "Ryhdy OJAS 360 -kumppaniksi",
+    "placeholderTile": "Organisaatiosi tässä",
+    "categoriesNote": "Vahvistetut kumppanit näkyvät täällä hyväksymisen ja julkaisun jälkeen.",
+    "categories": {
+      "title-partners": "Pääkumppanit",
+      "associate-partners": "Yhteistyökumppanit",
+      "technology-partners": "Teknologiakumppanit",
+      "hospitality-partners": "Vieraanvaraisuuskumppanit",
+      "community-csr-partners": "Yhteisö- & CSR-kumppanit",
+      "knowledge-institutional-partners": "Tieto- & instituutiokumppanit"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Kumppanuustiedustelu",
+    "title": "Ryhdy OJAS 360 -kumppaniksi",
+    "subtitle": "Kerro, miten organisaatiosi haluaisi tukea vieraanvaraisuutta, kävijätukea, teknologiaa tai kulttuuria.",
+    "fields": {
+      "organizationName": "Organisaation nimi",
+      "organizationType": "Organisaation tyyppi",
+      "contactPerson": "Yhteyshenkilö",
+      "designation": "Titteli",
+      "email": "Virallinen sähköposti",
+      "phone": "Puhelinnumero",
+      "partnershipCategory": "Kumppanuusluokka",
+      "proposedContribution": "Ehdotettu panos",
+      "message": "Viesti"
+    },
+    "success": {
+      "title": "Kumppanuustiedustelu vastaanotettu",
+      "description": "Kiitos yhteydenotosta. Säilytä viitetunnuksesi."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Vierailun valmistelu",
+    "title": "Valmistele Kumbh-matkasi",
+    "subtitle": "Kerro muutamia matkatoiveita nähdäksesi esimerkkisuunnitelman. Kielen vaihto päivittää sivuston heti tyhjentämättä vastauksia.",
+    "stepProgress": "Vaihe {{current}} / {{total}}",
+    "steps": {
+      "preferences": "Kieli & lähtömaa",
+      "travel": "Matkatiedot",
+      "interests": "Kiinnostukset & majoitus",
+      "review": "Tarkistus"
+    },
+    "fields": {
+      "preferredLanguage": "Ensisijainen kieli",
+      "preferredLanguageHelp": "Kielen valinta päivittää sivuston välittömästi.",
+      "country": "Maa",
+      "fullName": "Koko nimi",
+      "email": "Sähköpostiosoite",
+      "arrivalLocation": "Saapumispaikka",
+      "arrivalDate": "Saapumispäivä",
+      "departureDate": "Lähtöpäivä",
+      "numberOfVisitors": "Vierailijoiden määrä",
+      "interests": "Kiinnostuksen kohteet",
+      "accommodationPreference": "Majoitustoive",
+      "notes": "Lisähuomiot"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Nashik Road -rautatieasema",
+      "nashikAirport": "Nashikin lentoasema (Ozar)",
+      "mumbaiAirport": "Mumbain kansainvälinen lentoasema",
+      "puneAirport": "Punen lentoasema",
+      "roadHighway": "Maanteitse",
+      "other": "Muu / avoin"
+    },
+    "interests": {
+      "ghats": "Pyhät ghatit",
+      "temples": "Temppelit & pyhäköt",
+      "akhadas": "Akhadas & keskustelut",
+      "culture": "Taide & elävä kulttuuri",
+      "cuisine": "Alueellinen keittiö",
+      "heritage": "Perinnekävelyt",
+      "nature": "Sahyadrin luonto",
+      "reflection": "Rauhallinen hiljentyminen"
+    },
+    "accommodations": {
+      "hotel": "Hotelli",
+      "heritageStay": "Perinnemajoitus",
+      "guestHouse": "Majatalo",
+      "ashram": "Ashram / yhteisömajoitus",
+      "undecided": "Ei vielä päätetty"
+    },
+    "submit": "Tallenna suunnitelma & katso esimerkki",
+    "success": {
+      "title": "Matkasuunnitelmasi on tallennettu",
+      "description": "Säilytä rekisteröintiviitetunnuksesi."
+    },
+    "itinerary": {
+      "title": "Esimerkkimatkaohjelma (esittely)",
+      "disclaimer": "Tämä on havainnollinen esimerkki valintojesi pohjalta. Tarkista aina viralliset päivämäärät, reitit, aikataulut ja varaukset virallisista lähteistä.",
+      "dayLabel": "Päivä {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Saapuminen ja perehtyminen Godavarilla",
+          "description": "Asetu Nashikiin, kävele rauhassa ghatien äärellä ja tutustu paikallisiin ohjeisiin."
+        },
+        "temples": {
+          "title": "Pyhät temppelit ja Trimbakeshwar",
+          "description": "Suunnittele kiireetön vierailu pyhäkköihin, mukaan lukien Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Henkiset perinteet ja avoimet puheet",
+          "description": "Tutustu ilmoitettuihin puhetilaisuuksiin ja Akhadas-järjestöjen perinteisiin."
+        },
+        "culture": {
+          "title": "Elävä perintö, musiikki ja ruoka",
+          "description": "Koe Maharashtran vieraanvaraisuus, klassinen musiikki, käsityöt ja kasvisruoka."
+        },
+        "heritage": {
+          "title": "Panchavati ja historialliset korttelit",
+          "description": "Kävele varjoisilla pihoilla, vanhoissa pyhäköissä ja vanhan Nashikin kujilla."
+        },
+        "nature": {
+          "title": "Brahmagirin rinteet ja Kushavarta Kund",
+          "description": "Nauti aamun rauhasta Trimbakeshwarissa ja Kushavarta Kundin pylväiköissä."
+        },
+        "departure": {
+          "title": "Rauhallinen hetki ja lähtö",
+          "description": "Jätä aamulle kiireetön hetki ennen lähtöä."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Vierailijatuki",
+    "title": "Avustus ja löytötavarat",
+    "subtitle": "Lähetä ei-kiireellinen tukipyyntö tai ilmoita kadonneesta tavarasta.",
+    "emergencyBannerTitle": "Tärkeä ilmoitus",
+    "emergencyBannerText": "Tämä lomake ei ota yhteyttä hätäpalveluihin. Hätätilanteessa soita virallisiin hätänumeroihin.",
+    "emergencyNumbersLabel": "Viralliset hätänumerot",
+    "emergencyNumbersPlaceholder": "Ylläpitäjät julkaisevat vahvistetut viralliset hätänumerot täällä.",
+    "fields": {
+      "type": "Pyynnön tyyppi",
+      "name": "Koko nimi",
+      "phone": "Puhelinnumero",
+      "email": "Sähköpostiosoite",
+      "message": "Kuvaile miten voimme auttaa"
+    },
+    "types": {
+      "support": "Yleinen tuki",
+      "lost_found": "Löytötavarat",
+      "missing_person": "Kadonnut henkilö (ei-kiireellinen)",
+      "other": "Muu"
+    },
+    "success": {
+      "title": "Pyyntö lähetetty",
+      "description": "Kiitos yhteydenotosta vierailijatukeen. Säilytä viitetunnuksesi."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Aloita vierailun valmistelu",
+    "safetyRequest": "Avustus ja löytötavarat",
+    "stay": "Majoitus",
+    "transport": "Liikenne",
+    "map": "Avaa kartta",
+    "safety": "Turvallisuus ja tuki"
+  },
+  "experienceActions": {
+    "guide": "Kulttuuriopas: Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Vahvistettu",
+    "source": "Lähde",
+    "sampleData": "Esimerkkitieto",
+    "comingSoon": "Tietoja tulossa pian"
+  },
+  "categories": {
+    "destination": "Kohteet",
+    "hospital": "Sairaala",
+    "police": "Poliisi",
+    "parking": "Pysäköinti",
+    "toilet": "WC",
+    "food": "Ruoka",
+    "drinking_water": "Juomavesi",
+    "transport_hub": "Liikennesolmu",
+    "accommodation": "Majoitus",
+    "information_centre": "Infopiste",
+    "ghat": "Ghat",
+    "temple": "Temppeli",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Nashikin ja Trimbakeshwarin pyhät paikat",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Avaa kartta",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Tietoja tulossa pian",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Tutustu Nashikiin ja Trimbakeshwariin",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Reaaliaikaista väkijoukkotietoa ei ole saatavilla.",
+    "notConfiguredTitle": "Karttaa ei ole määritetty",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Käytä sijaintiani",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Reittiohjeet",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Tietoja tulossa pian",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Majoitus",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Yhteystiedot tulossa pian",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Liikenne",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Hetket, jotka määrittävät Kumbhin.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Viralliset päivämäärät ilmoitetaan myöhemmin. Tarkista viralliset lähteet.",
+    "exploreEvent": "Tutustu tapahtumaan",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Kulttuuriopas: Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Turvallisuus ja tuki",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Tämä sivusto ei ota yhteyttä hätäkeskukseen. Käytä virallisia hätänumeroita.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Viralliset numerot näkyvät täällä",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Jaa sijaintini",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Henkilökohtainen Kumbh-oppaasi",
+    "subtitle": "Kysy helposti ymmärrettäviä kysymyksiä perinteistä, paikoista, matkavalmisteluista, etiketistä ja OJAS 360:n käytöstä omalla kielelläsi.",
+    "fabLabel": "Kysy OJAS AI:lta",
+    "panelTitle": "OJAS AI -avustaja",
+    "openFullPage": "Avaa koko sivu",
+    "closeWidget": "Sulje avustaja",
+    "demoBadge": "Esittelytila",
+    "demoBanner": "Esittelytila: esimerkkivastaukset, ei live-tekoälyä",
+    "disclaimer": "OJAS AI voi tehdä virheitä. Käytä virallisia lähteitä virallisiin tietoihin ja hätätilanteisiin.",
+    "inputPlaceholder": "Kysy perinteistä, paikoista tai matkavalmisteluista...",
+    "inputLabel": "Viesti OJAS AI:lle",
+    "send": "Lähetä",
+    "stop": "Pysäytä",
+    "newConversation": "Uusi keskustelu",
+    "deleteConversation": "Poista keskustelu",
+    "deletedNotice": "Keskustelu poistettiin tästä istunnosta.",
+    "copyMessage": "Kopioi vastaus",
+    "copied": "Kopioitu",
+    "listen": "Puhesyöttö",
+    "stopListening": "Lopeta kuuntelu",
+    "readAloud": "Lue ääneen",
+    "stopReading": "Lopeta lukeminen",
+    "typing": "OJAS AI kirjoittaa...",
+    "welcomeTitle": "Namaste! Miten voin opastaa sinua?",
+    "welcomeBody": "Kysy millä tahansa 22 tuetusta kielestä. En koskaan keksi virallisia päivämääriä, hintoja tai hätänumeroita.",
+    "followUpsTitle": "Jatkokysymykset",
+    "suggestionsTitle": "Kokeile kysyä",
+    "errorGeneric": "Vastausta ei juuri nyt saatu. Yritä uudelleen.",
+    "errorNetwork": "Yhteysvirhe OJAS AI:hin. Yritä uudelleen.",
+    "errorOffline": "Vaikutat olevan offline-tilassa. Tarkista yhteys.",
+    "errorRateLimit": "Liian monta viestiä lyhyessä ajassa. Odota hetki.",
+    "errorEmpty": "Kirjoita kysymys ennen lähettämistä.",
+    "errorTooLong": "Viestien enimmäispituus on 1 000 merkkiä.",
+    "retry": "Yritä uudelleen",
+    "voiceError": "Puhesyöttöä ei voitu käynnistää. Tarkista mikrofonin oikeudet.",
+    "safetyLinkLabel": "Turvallisuus ja viralliset yhteystiedot",
+    "youLabel": "Sinä",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Mikä tekee Kumbhista erityisen?",
+      "Miten pääsen Trimbakeshwarin alueelle?",
+      "Mistä löydän majoitusta?",
+      "Mitä kansainvälisten vierailijoiden tulisi tietää?",
+      "Missä on lähin sairaala?",
+      "Mitä kannattaa ottaa mukaan ghateille?"
+    ]
+  }
+}

@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Ahol minden utazás útmutatásra talál. Fedezze fel a Nashik és Trimbakeshwar városokban zajló Simhastha Kumbh Mela 2027 hagyományait, szent helyeit és időtlen lelkiségét."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Az Ön teljes Kumbh-kísérője",
+    "tagline": "Ahol minden utazás útmutatásra talál.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Mahárástra, India"
+  },
+  "a11y": {
+    "skipToContent": "Ugrás a fő tartalomra",
+    "mainNav": "Fő navigáció",
+    "mobileNav": "Mobil navigáció",
+    "openMenu": "Menü megnyitása",
+    "closeMenu": "Menü bezárása",
+    "scrollToExplore": "Görgetés a Kumbh-élmények felfedezéséhez",
+    "languageSelector": "Nyelv kiválasztása",
+    "languageList": "Elérhető nyelvek",
+    "selectedLanguage": "Jelenleg kiválasztva",
+    "socialLinks": "Közösségi média",
+    "footerNav": "Lábléc navigáció",
+    "breadcrumb": "Útvonal"
+  },
+  "nav": {
+    "home": "Kezdőlap",
+    "discover": "Felfedezés",
+    "experiences": "Élmények",
+    "planYourVisit": "Tervezés",
+    "volunteer": "Önkéntesség",
+    "partners": "Partnerek",
+    "about": "Rólunk",
+    "cta": "Utazás tervezése"
+  },
+  "language": {
+    "menuTitle": "Nyelv kiválasztása",
+    "searchLabel": "Nyelvek keresése",
+    "searchPlaceholder": "Keresés név alapján",
+    "clearSearch": "Keresés törlése",
+    "closeLabel": "Nyelvválasztó bezárása",
+    "noResults": "Nem található megfelelő nyelv.",
+    "footerLabel": "Nyelv"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Mahárástra, India",
+    "title": "Ahol a hit találkozik az örökkévalósággal.",
+    "description": "Fedezze fel az emberiség rendkívüli spirituális találkozását. Ismerje meg a Simhastha Kumbh hagyományait, kultúráját és időtlen lelkiségét.",
+    "primaryCta": "Élmény felfedezése",
+    "secondaryCta": "Utazás tervezése",
+    "imageAlt": "Aranyló hajnal a történelmi Godavari folyópart lépcsősorai és templomtornyai felett Nashikban, Indiában, égő olajmécsesekkel"
+  },
+  "experience": {
+    "eyebrow": "Élje át a Kumbh-ot",
+    "title": "Több mint találkozás. Időtlen élmény.",
+    "subtitle": "A szent Godavari menti évszázados odaadásban gyökerezve a Simhastha Kumbh a világ minden tájáról hívja az utazókat az élő örökséghez.",
+    "exploreCta": "Felfedezés",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Szent vizek",
+        "title": "A szent ghátok",
+        "description": "Lépjen le a faragott kőlépcsőkön a Godavari csendes vizéhez, ahol a hajnali szertartások és a szent fürdők generációkat kötnek össze.",
+        "imageAlt": "Szimmetrikus kőlépcsők vezetnek le a smaragdzöld templomi vízhez ősi pavilonok ölelésében a reggeli fényben"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Ősi vonalak",
+        "title": "Az Akhadas",
+        "description": "Találkozzon India ősi szerzetesrendjeivel és spirituális közösségeivel, fegyelmezett hagyományokkal és filozófiai beszélgetésekkel.",
+        "imageAlt": "Sáfrányszínű ruhás aszkéták békésen haladnak a napfényes templomudvaron rézedényekkel és körömvirágfüzérekkel"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Örökség és vendégszeretet",
+        "title": "Az élő kultúra",
+        "description": "Merüljön el Mahárástra melegségében – az esti árti-énekektől és klasszikus zenétől a virágfelajánlásokig, helyi ételekig és templomkézművességig.",
+        "imageAlt": "Történelmi templomudvar egy szent banjánfa árnyékában égő rézlámpákkal és virágfüzérekkel"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Fedezze fel Nashikot és Trimbakeshwárt",
+    "title": "Fedezze fel a szent földet.",
+    "subtitle": "Öt tisztelt szentély és folyóparti helyszín, amely a Simhastha Kumbh szellemi táját alkotja.",
+    "cardCta": "Helyszín felfedezése",
+    "sectionCta": "Összes úti cél",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Nashik folyópart",
+        "description": "A Godavari lelki szíve Nashikban, amely ősi fürdési rituáléiról és hajnali, alkonyi imáiról híres.",
+        "imageAlt": "Aranyló napkelte a Ramkund szent lépcsői felett a csendes vízben tükröződő templomokkal"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Brahmagiri lankái",
+        "description": "Ősi, fekete bazaltból faragott templom a párás Sahyadri-hegyek előtt, India tizenkét szent Jyotirlingájának egyike.",
+        "imageAlt": "A Trimbakeshwar templom faragott fekete bazalttornyai a zöldellő Sahyadri-hegyek előtt reggeli párában"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Óváros, Nashik",
+        "description": "Nyugodt történelmi negyed szent banjánfák árnyékában, a Rámájanához kötődő szentélyekkel és kőudvarokkal.",
+        "imageAlt": "Ősi banjánfa lombkoronája körömvirágfüzérekkel és rézlámpákkal díszített templomoszlopok felett Panchavatiban"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Csendes, lépcsős szent vízmedence faragott oszlopcsarnokokkal, amelyet a Godavari jelképes forrásaként tisztelnek.",
+        "imageAlt": "A Kushavarta Kund csendes zöld vize bazaltlépcsők és hagyományos pavilonok keretében"
+      },
+      "godavari": {
+        "name": "Godavari ghátok",
+        "location": "Nashik",
+        "description": "Kilométer hosszú történelmi lépcsősor, amely ősi templomokat, virágfelajánlásokat és az esti ártit köti össze.",
+        "imageAlt": "Alkonyi látkép a Godavari ghátokról több száz sötét vízen lebegő meleg agyagmécsessel"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Tervezze meg látogatását",
+    "title": "Az Ön utazása itt kezdődik.",
+    "subtitle": "Átgondolt négylépéses útmutató, amely segít nyugodtan felkészülni és magabiztosan utazni.",
+    "cta": "Tervezés indítása",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Készüljön fel",
+        "description": "Ismerje meg a helyi szokásokat, a hasznos kellékeket és a térségi tájékozódást érkezés előtt."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Találjon szállást",
+        "description": "Fedezze fel Nashik és Trimbakeshwar vendégszerető városrészeit és szállásait."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Fedezze fel a Kumbh-ot",
+        "description": "Járja be a szent ghátokat, templomokat és kulturális tereket gondosan összeállított útvonalakon."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Kérjen segítséget",
+        "description": "Érje el a látogatói tanácsokat, az akadálymentességi adatokat és a támogatási elérhetőségeket."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Legyen része valami rendkívülinek.",
+    "description": "Fedezze fel a Kumbh szellemiségét, kapcsolódjon a hagyományokhoz, és éljen át felejthetetlen utazást.",
+    "button": "Kumbh-utazás tervezése",
+    "imageAlt": "Békés esti panoráma a Godavari folyóról lila alkonyatban több száz lebegő mécsessel"
+  },
+  "footer": {
+    "description": "Nemzetközi útitárs, amely minden látogatót elkísér a Nashik és Trimbakeshwar városokban rendezett Simhastha Kumbh Mela 2027 szent örökségében és vendégszeretetében.",
+    "tagline": "Ahol minden utazás útmutatásra talál.",
+    "languageLabel": "Nyelv",
+    "columns": {
+      "discover": {
+        "title": "Felfedezés",
+        "links": {
+          "aboutKumbh": "A Kumbh-ról",
+          "destinations": "Úti célok",
+          "experiences": "Élmények",
+          "events": "Események"
+        }
+      },
+      "plan": {
+        "title": "Tervezés",
+        "links": {
+          "travelGuide": "Útikalauz",
+          "accommodation": "Szállás",
+          "transportation": "Közlekedés",
+          "visitorAssistance": "Látogatói segítség"
+        }
+      },
+      "involved": {
+        "title": "Részvétel",
+        "links": {
+          "volunteer": "Önkéntesség",
+          "college": "Egyetemi részvétel",
+          "corporate": "Vállalati részvétel",
+          "partner": "Legyen partner"
+        }
+      },
+      "support": {
+        "title": "Támogatás",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Gyakori kérdések",
+          "emergency": "Sürgősségi segítség",
+          "contact": "Kapcsolat"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 az Instagramon",
+      "youtube": "OJAS 360 a YouTube-on",
+      "x": "OJAS 360 az X-en",
+      "linkedin": "OJAS 360 a LinkedInen"
+    },
+    "legal": {
+      "privacy": "Adatvédelem",
+      "terms": "Felhasználási feltételek",
+      "copyright": "© {{year}} OJAS 360. Minden jog fenntartva."
+    }
+  },
+  "common": {
+    "comingSoon": "Hamarosan",
+    "backHome": "Vissza a kezdőlapra",
+    "exploreHome": "Kezdőlap megtekintése",
+    "sectionPreview": "Mit fog tartalmazni ez a rész",
+    "inPreparation": "Előkészítés alatt a Simhastha Kumbh Mela 2027 eseményre",
+    "separator": "·",
+    "getDirections": "Útvonal",
+    "retry": "Újra",
+    "loading": "Betöltés...",
+    "clearFilters": "Szűrők törlése",
+    "all": "Mind",
+    "backToList": "Vissza",
+    "informationComingSoon": "Hamarosan elérhető",
+    "openExternal": "Open link",
+    "copy": "Másolás",
+    "copied": "Másolva",
+    "share": "Megosztás",
+    "close": "Bezárás"
+  },
+  "forms": {
+    "submit": "Küldés",
+    "cancel": "Mégse",
+    "reset": "Visszaállítás",
+    "required": "Ez a mező kötelező.",
+    "invalidEmail": "Kérjük, adjon meg érvényes e-mail-címet.",
+    "success": "Köszönjük. Kérését megkaptuk.",
+    "submitting": "Küldés...",
+    "next": "Tovább",
+    "back": "Vissza",
+    "requiredIndicator": "Kötelező",
+    "optionalLabel": "Opcionális",
+    "referenceIdLabel": "Az Ön hivatkozási száma",
+    "copyReference": "ID másolása",
+    "copied": "Másolva",
+    "trackApplication": "Jelentkezés követése",
+    "submitAnother": "Újabb beküldése",
+    "errorTitle": "A kérés beküldése sikertelen",
+    "errorRetry": "Hiba történt az adatok mentésekor. Ellenőrizze a kapcsolatot, és próbálja újra.",
+    "spamTooFast": "Kérjük, ellenőrizze adatait beküldés előtt.",
+    "consentPrefix": "Megerősítem, hogy a megadott adatok pontosak, és elfogadom az",
+    "consentLink": "Adatvédelmi tájékoztatót",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Válasszon egy lehetőséget",
+    "searchCountry": "Ország keresése",
+    "noCountryFound": "Nem található megfelelő ország.",
+    "addParticipant": "Résztvevő hozzáadása",
+    "removeParticipant": "Eltávolítás",
+    "participantCount": "{{count}} / {{max}} résztvevő",
+    "validation": {
+      "required": "Ez a mező kötelező.",
+      "tooLong": "A szöveg meghaladja a megengedett maximális hosszt.",
+      "invalidEmail": "Adjon meg érvényes e-mail-címet.",
+      "invalidPhone": "Adjon meg érvényes telefonszámot (7–20 számjegy).",
+      "invalidNumber": "Adjon meg érvényes egész számot.",
+      "minOne": "Adjon meg legalább 1-et.",
+      "maxVisitors": "Regisztrációnként legfeljebb 50 látogató.",
+      "maxCount": "Csoportos jelentkezésenként legfeljebb 5 000 résztvevő.",
+      "maxParticipants": "Beküldésenként legfeljebb 100 felsorolt résztvevő.",
+      "atLeastOneParticipant": "Adjon hozzá legalább egy résztvevőt.",
+      "selectAtLeastOne": "Válasszon legalább egy lehetőséget.",
+      "invalidDate": "Válasszon érvényes dátumot.",
+      "dateOrder": "A távozás dátuma nem lehet korábbi az érkezés dátumánál.",
+      "ageMinimum": "Egyéni önkénteseknek legalább 18 évesnek kell lenniük.",
+      "invalidAge": "Adjon meg érvényes életkort.",
+      "consentRequired": "A folytatáshoz fogadja el a nyilatkozatot.",
+      "spamBlocked": "A beküldést nem sikerült elfogadni."
+    }
+  },
+  "errors": {
+    "generic": "Hiba történt. Kérjük, próbálja újra.",
+    "notFoundTitle": "Az oldal nem található",
+    "notFoundDescription": "A keresett oldal áthelyezésre kerülhetett, vagy még készül. Térjen vissza az OJAS 360 kezdőlapjára.",
+    "network": "Jelenleg nem sikerült csatlakozni. Ellenőrizze internetkapcsolatát."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Felfedezés",
+      "title": "Nashik és Trimbakeshwar szent földje",
+      "description": "Részletes útikalauzok, örökségséták, építészeti hátterek és nyugodt kilátópontok készülnek jelenleg.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "A folyóparti szentély története, a szent fürdés etikettje és békés reggeli nézőpontok."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Templomépítészet, Brahmagiri ösvények és látogatási tanácsok."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Történelmi szentélyek, ősi banjánligetek és önálló kulturális utcák."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "A szent medence hagyományai, oszlopcsarnokok és csendes helyek."
+        },
+        "godavari": {
+          "title": "Godavari ghátok",
+          "detail": "Összefüggő folyópart, esti árti nézőpontok és felújított örökség."
+        },
+        "events": {
+          "title": "Események",
+          "detail": "Kulturális találkozók, zenei estek és ünnepek a hivatalos bejelentést követően."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Élmények",
+      "title": "Válogatott spirituális és kulturális utak",
+      "description": "Hamarosan megjelennek útmutatóink, amelyek segítenek tisztelettel megismerni a Simhastha Kumbh hagyományait.",
+      "highlights": {
+        "ghats": {
+          "title": "A szent ghátok",
+          "detail": "A hajnali szertartások, virágfelajánlások és fürdők ritmusának megértése."
+        },
+        "akhadas": {
+          "title": "Az Akhadas",
+          "detail": "Tiszteletteljes kulturális háttér India ősi szerzetesrendjeiről."
+        },
+        "culture": {
+          "title": "Az élő kultúra",
+          "detail": "Mahárástra vendégszeretete, klasszikus művészetek, vegetáriánus konyha és kézművesség."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Tervezés",
+      "title": "Utazástervezés és látogatói útmutató",
+      "description": "Átfogó útitervek, térségi tanácsok, szállás-áttekintések és segítő források készülnek gondosan.",
+      "highlights": {
+        "prepare": {
+          "title": "Útikalauz",
+          "detail": "Eljutási módok Nashikba és Trimbakeshwarba, éghajlat és kulturális etikett."
+        },
+        "stay": {
+          "title": "Szállás",
+          "detail": "Ellenőrzött negyed-áttekintés hotelekkel, hagyományos szállásokkal és vendégzónákkal."
+        },
+        "transportation": {
+          "title": "Közlekedés",
+          "detail": "Tiszta tájékoztatás a vasúti, közúti, légi és gyalogos összeköttetésekről."
+        },
+        "assistance": {
+          "title": "Látogatói segítség",
+          "detail": "Többnyelvű tájékozódás, akadálymentesség, OJAS AI, GYIK és sürgősségi csatornák."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Részvétel",
+      "title": "Segítség figyelemmel és céllal",
+      "description": "Hamarosan elérhetők lesznek a nemzetközi vendégszeretetet támogató önkéntes lehetőségek.",
+      "highlights": {
+        "individual": {
+          "title": "Önkéntesség",
+          "detail": "Nyelvi segítség, kulturális eligazítás, fenntarthatóság és fogadópultok."
+        },
+        "college": {
+          "title": "Egyetemi részvétel",
+          "detail": "Hallgatói nagykövetprogramok felsőoktatási intézményekkel együttműködve."
+        },
+        "corporate": {
+          "title": "Vállalati részvétel",
+          "detail": "Csapatos önkéntesség a felelős látogatói élményért."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Partnerek",
+      "title": "Együttműködés egy befogadó találkozóért",
+      "description": "Kulturális intézmények, szállodacsoportok, egyetemek és utazási partnerek számára hamarosan megjelennek a részletek.",
+      "highlights": {
+        "hospitality": {
+          "title": "Vendégszeretet és kultúra",
+          "detail": "Partnerség helyi kézművesekkel és házigazdákkal."
+        },
+        "civic": {
+          "title": "Legyen partner",
+          "detail": "A partnerségi megkeresések csatornái 2027 előtt nyílnak meg."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Rólunk",
+      "title": "Az OJAS 360 mögötti jövőkép",
+      "description": "Az OJAS 360 nyugodt, modern kísérőként készül a Simhastha Kumbh Mela 2027 látogatói számára Nashikban és Trimbakeshwarban.",
+      "highlights": {
+        "mission": {
+          "title": "A Kumbh-ról",
+          "detail": "Világos, tiszteletteljes bemutatása a Simhastha Kumbh maradandó jelentőségének."
+        },
+        "faqs": {
+          "title": "Gyakori kérdések",
+          "detail": "Egyszerű válaszok az első alkalommal érkezők kérdéseire."
+        },
+        "contact": {
+          "title": "Kapcsolat",
+          "detail": "A közvetlen elérhetőségeket az indulás előtt tesszük közzé."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Jogi tudnivalók",
+      "title": "Adatvédelmi tájékoztató",
+      "description": "Teljes adatvédelmi tájékoztatónk hamarosan megjelenik. Ez az előnézet nem gyűjt személyes adatokat."
+    },
+    "terms": {
+      "eyebrow": "Jogi tudnivalók",
+      "title": "Felhasználási feltételek",
+      "description": "Az OJAS 360 használatára vonatkozó teljes feltételeket a nyilvános indulás előtt tesszük közzé."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Önkéntesség",
+    "title": "Legyen Ön a változás. Legyen része a Kumbhnak.",
+    "subtitle": "Egy ekkora eseményt elkötelezett emberek ezrei tesznek lehetővé. Csatlakozzon hozzánk a látogatók fogadásában és a közösségek támogatásában.",
+    "registerCta": "Regisztráció önkéntesként",
+    "trackCta": "Jelentkezés követése",
+    "opportunitiesEyebrow": "Szolgálati területek",
+    "opportunitiesTitle": "Önkéntes lehetőségek kategóriái",
+    "opportunitiesSubtitle": "Ismerje meg azt a tíz területet, ahol önkéntesek segítik a vendéglátást, az útbaigazítást, a tisztaságot és a gondoskodást.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Nemzetközi látogatók segítése",
+        "description": "Segítse a külföldi vendégeket a helyi szokások és alapvető tájékozódás terén."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Turisztikai útbaigazítás és vendéglátás",
+        "description": "Fogadja melegen az utazókat tiszteletteljes információkkal a szent helyekről."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Látogatói irányítás",
+        "description": "Segítse a gyalogosforgalmat és mutassa a jól jelölt bejáratokat."
+      },
+      "informationDeskManagement": {
+        "title": "Információs pultok kezelése",
+        "description": "Lássa el a pultokat pontos tájékoztatással és nyugodt kommunikációval."
+      },
+      "languageTranslation": {
+        "title": "Nyelvi fordítás",
+        "description": "Segítsen áthidalni a nyelvi akadályokat hazai és külföldi vendégek számára."
+      },
+      "medicalSupportCoordination": {
+        "title": "Egészségügyi támogatás koordinálása",
+        "description": "Irányítsa a vendégeket hivatalos egészségügyi pontokra nem klinikai támogatással."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Digitális és technikai segítség",
+        "description": "Segítsen digitális térképekkel, többnyelvű eszközökkel és kapcsolattal."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Környezettudatosság és tisztaság",
+        "description": "Támogassa a szelektív gyűjtést, kevesebb műanyagot és a Godavari védelmét."
+      },
+      "culturalEventAssistance": {
+        "title": "Kulturális események segítése",
+        "description": "Támogassa az akadálymentességet, ülőhelyeket és logisztikát kulturális programokon."
+      },
+      "communitySupport": {
+        "title": "Közösségi támogatás",
+        "description": "Nyújtson figyelmes segítséget időseknek, családoknak és rászoruló vendégeknek."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Önkéntes regisztráció",
+    "title": "Hogyan szeretne önkénteskedni?",
+    "subtitle": "Válassza ki a megfelelő utat. A nyelvváltás nem törli a kitöltött adatokat.",
+    "noteNoBenefits": "Az önkéntesség önkéntes közösségi szolgálat. A regisztráció nem ígér oklevelet, ösztöndíjat vagy pénzügyi juttatást.",
+    "paths": {
+      "college": {
+        "title": "Az intézményemen keresztül",
+        "description": "Regisztráljon egyéni hallgatóként, vagy küldjön be intézményi csoportot."
+      },
+      "corporate": {
+        "title": "A cégemen keresztül",
+        "description": "Koordinálja a munkavállalói önkéntességet és közösségi részvételt."
+      },
+      "individual": {
+        "title": "Egyénileg",
+        "description": "Csatlakozzon önállóan a látogatók segítéséhez (18 éves kortól)."
+      }
+    },
+    "collegeMode": {
+      "label": "Válassza ki a részvétel módját",
+      "individual": "Egyéni hallgató",
+      "group": "Intézményi csoport"
+    },
+    "fields": {
+      "fullName": "Teljes név",
+      "email": "E-mail-cím",
+      "officialEmail": "Hivatalos e-mail",
+      "phone": "Telefonszám",
+      "college": "Egyetem / főiskola",
+      "department": "Tanszék / kar",
+      "academicYear": "Évfolyam",
+      "studentId": "Diákazonosító",
+      "skills": "Készségek",
+      "languages": "Ismert nyelvek",
+      "interests": "Érdeklődési területek",
+      "preferredDates": "Preferált dátumok",
+      "availability": "Elérhetőség",
+      "organizationName": "Intézmény neve",
+      "companyName": "Cégnév",
+      "organizationType": "Szervezet típusa",
+      "representativeName": "Koordinátor / képviselő",
+      "designation": "Beosztás",
+      "participantCount": "Résztvevő munkatársak száma",
+      "csrInterest": "CSR- / közösségi érdeklődés",
+      "message": "További üzenet",
+      "participantsTitle": "Résztvevők listája",
+      "participantsHelp": "Adja meg az egyes résztvevők adatait (legfeljebb 100 sor).",
+      "employeesTitle": "Munkatársak listája (opcionális)",
+      "employeesHelp": "Opcionálisan sorolja fel most a csapattagokat (legfeljebb 100 sor).",
+      "age": "Életkor",
+      "ageHelper": "Az egyéni önkénteseknek legalább 18 évesnek kell lenniük.",
+      "city": "Város",
+      "emergencyContactName": "Vészhelyzeti kapcsolat (név)",
+      "emergencyContactPhone": "Vészhelyzeti kapcsolat (telefon)",
+      "roleOrDept": "Osztály / szerep",
+      "yearOrNote": "Évfolyam / megjegyzés"
+    },
+    "skills": {
+      "communication": "Kommunikáció",
+      "hospitality": "Vendéglátás",
+      "firstAid": "Elsősegély alapok",
+      "crowdManagement": "Közönségirányítás",
+      "translation": "Fordítás",
+      "itSupport": "Digitális / IT támogatás",
+      "eventCoordination": "Rendezvénykoordináció",
+      "accessibility": "Akadálymentesség",
+      "sustainability": "Fenntarthatóság",
+      "documentation": "Dokumentáció"
+    },
+    "orgTypes": {
+      "corporation": "Vállalat / cég",
+      "startup": "Startup / KKV",
+      "ngo": "Nonprofit / NGO",
+      "university": "Egyetem / főiskola",
+      "hospitalityGroup": "Szállodalánc",
+      "culturalInstitution": "Kulturális intézmény",
+      "publicBody": "Közintézmény",
+      "other": "Egyéb"
+    },
+    "success": {
+      "title": "Jelentkezés fogadva",
+      "description": "Köszönjük, hogy támogatja a Simhastha Kumbh látogatóit. Őrizze meg hivatkozási számát."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Jelentkezés állapota",
+    "title": "Önkéntes jelentkezés követése",
+    "subtitle": "Adja meg a regisztrációkor kapott hivatkozási számot és e-mail-címet. Adatvédelmi okból csak az aktuális állapot jelenik meg.",
+    "referenceLabel": "Hivatkozási szám",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "E-mail-cím",
+    "submit": "Állapot ellenőrzése",
+    "notFound": "Nem található megfelelő jelentkezés. Ellenőrizze a hivatkozási számot és az e-mail-címet.",
+    "submittedOn": "Beküldve",
+    "categoryLabel": "Kategória",
+    "timelineTitle": "Állapot idővonal",
+    "statuses": {
+      "pending": "Függőben",
+      "under_review": "Elbírálás alatt",
+      "approved": "Jóváhagyva",
+      "rejected": "Elutasítva"
+    },
+    "categories": {
+      "college": "Intézmény",
+      "corporate": "Vállalat",
+      "individual": "Egyéni"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Partnerek",
+    "title": "Együtt valóra váltjuk.",
+    "subtitle": "Az OJAS 360 felelős szervezetekkel, vendéglátó csoportokkal és intézményekkel működik együtt Nashik és Trimbakeshwar vendégeiért.",
+    "cta": "Legyen az OJAS 360 partnere",
+    "placeholderTile": "Az Ön szervezete itt",
+    "categoriesNote": "A megerősített partnerek jóváhagyás és közzététel után jelennek meg itt.",
+    "categories": {
+      "title-partners": "Főpartnerek",
+      "associate-partners": "Társult partnerek",
+      "technology-partners": "Technológiai partnerek",
+      "hospitality-partners": "Vendéglátó partnerek",
+      "community-csr-partners": "Közösségi és CSR-partnerek",
+      "knowledge-institutional-partners": "Tudás- és intézményi partnerek"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Partneri megkeresés",
+    "title": "Legyen az OJAS 360 partnere",
+    "subtitle": "Ossza meg, hogyan szeretne szervezete hozzájárulni a vendéglátáshoz, látogatói támogatáshoz, technológiához vagy kultúrához.",
+    "fields": {
+      "organizationName": "Szervezet neve",
+      "organizationType": "Szervezet típusa",
+      "contactPerson": "Kapcsolattartó",
+      "designation": "Beosztás",
+      "email": "Hivatalos e-mail",
+      "phone": "Telefon",
+      "partnershipCategory": "Partnerségi kategória",
+      "proposedContribution": "Javasolt hozzájárulás",
+      "message": "Üzenet"
+    },
+    "success": {
+      "title": "Partneri megkeresés fogadva",
+      "description": "Köszönjük a megkeresést. Őrizze meg hivatkozási számát."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Utazási felkészülés",
+    "title": "Készüljön fel a Kumbh-utazásra",
+    "subtitle": "Osszon meg néhány utazási preferenciát egy mintatervhez. Nyelvváltáskor az oldal azonnal frissül a válaszok elvesztése nélkül.",
+    "stepProgress": "{{current}} / {{total}}. lépés",
+    "steps": {
+      "preferences": "Nyelv és ország",
+      "travel": "Utazási adatok",
+      "interests": "Érdeklődés és szállás",
+      "review": "Ellenőrzés"
+    },
+    "fields": {
+      "preferredLanguage": "Preferált nyelv",
+      "preferredLanguageHelp": "A nyelv kiválasztása azonnal frissíti az oldalt.",
+      "country": "Ország",
+      "fullName": "Teljes név",
+      "email": "E-mail-cím",
+      "arrivalLocation": "Érkezési hely",
+      "arrivalDate": "Érkezés dátuma",
+      "departureDate": "Távozás dátuma",
+      "numberOfVisitors": "Látogatók száma",
+      "interests": "Érdeklődési körök",
+      "accommodationPreference": "Szálláspreferencia",
+      "notes": "További megjegyzések"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Nashik Road vasútállomás",
+      "nashikAirport": "Nashik repülőtér (Ozar)",
+      "mumbaiAirport": "Mumbai nemzetközi repülőtér",
+      "puneAirport": "Pune repülőtér",
+      "roadHighway": "Közúton",
+      "other": "Egyéb / még nincs eldöntve"
+    },
+    "interests": {
+      "ghats": "Szent ghátok",
+      "temples": "Templomok és szentélyek",
+      "akhadas": "Akhadas és előadások",
+      "culture": "Művészet és élő kultúra",
+      "cuisine": "Helyi konyha",
+      "heritage": "Örökségséták",
+      "nature": "Sahyadri természet",
+      "reflection": "Csendes elmélyülés"
+    },
+    "accommodations": {
+      "hotel": "Szálloda",
+      "heritageStay": "Örökségszállás",
+      "guestHouse": "Vendégház",
+      "ashram": "Asram / közösségi szállás",
+      "undecided": "Még nincs eldöntve"
+    },
+    "submit": "Terv mentése és minta megtekintése",
+    "success": {
+      "title": "Utazási terve elmentve",
+      "description": "Őrizze meg regisztrációs hivatkozási számát."
+    },
+    "itinerary": {
+      "title": "Mintaterv (bemutató)",
+      "disclaimer": "Ez egy szemléltető minta a kiválasztott preferenciák alapján. A hivatalos dátumokat, útvonalakat, időpontokat és foglalásokat mindig ellenőrizze hivatalos forrásokban.",
+      "dayLabel": "{{day}}. nap",
+      "slots": {
+        "arrival": {
+          "title": "Érkezés és tájékozódás a Godavari mentén",
+          "description": "Helyezkedjen el Nashikban, sétáljon nyugodtan a ghátoknál és tekintse meg a helyi útmutatókat."
+        },
+        "temples": {
+          "title": "Szent templomok és Trimbakeshwar",
+          "description": "Tervezzen nyugodt látogatást szentélyekhez, köztük a Trimbakeshwar Jyotirlingához."
+        },
+        "akhadas": {
+          "title": "Spirituális hagyományok és nyilvános előadások",
+          "description": "Fedezze fel a meghirdetett előadásokat és az Akhadas szerzetesi hagyományait."
+        },
+        "culture": {
+          "title": "Élő örökség, zene és gasztronómia",
+          "description": "Tapasztalja meg Maharashtra vendégszeretetét, klasszikus zenéjét és vegetáriánus konyháját."
+        },
+        "heritage": {
+          "title": "Panchavati és történelmi negyedek",
+          "description": "Sétáljon árnyas banyánudvarokban, ősi szentélyeknél és az óvárosi utcákban."
+        },
+        "nature": {
+          "title": "Brahmagiri-dombok és Kushavarta Kund",
+          "description": "Élvezze a reggeli csendet Trimbakeshwar és a Kushavarta Kund oszlopcsarnokai körül."
+        },
+        "departure": {
+          "title": "Csendes elmélyülés és távozás",
+          "description": "Hagyjon nyugodt időt reggel indulás előtt."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Látogatói segítség",
+    "title": "Segítségnyújtás és talált tárgyak",
+    "subtitle": "Küldjön nem sürgős támogatási kérést vagy jelentsen elveszett tárgyat.",
+    "emergencyBannerTitle": "Fontos figyelmeztetés",
+    "emergencyBannerText": "Ez az űrlap nem értesíti a segélyszolgálatokat. Vészhelyzet esetén hívja a hivatalos segélyhívó számokat.",
+    "emergencyNumbersLabel": "Hivatalos segélyhívó számok",
+    "emergencyNumbersPlaceholder": "Az ellenőrzött hivatalos segélyhívó számokat itt teszik közzé az adminisztrátorok.",
+    "fields": {
+      "type": "Kérés típusa",
+      "name": "Teljes név",
+      "phone": "Telefonszám",
+      "email": "E-mail-cím",
+      "message": "Írja le, miben segíthetünk"
+    },
+    "types": {
+      "support": "Általános támogatás",
+      "lost_found": "Talált és elveszett tárgyak",
+      "missing_person": "Eltűnt személy (nem sürgős követés)",
+      "other": "Egyéb"
+    },
+    "success": {
+      "title": "Kérés elküldve",
+      "description": "Köszönjük, hogy felkereste a látogatói segítséget. Őrizze meg hivatkozási számát."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Látogatói felkészülés indítása",
+    "safetyRequest": "Segítségnyújtás és talált tárgyak",
+    "stay": "Szállás",
+    "transport": "Közlekedés",
+    "map": "Térkép megnyitása",
+    "safety": "Biztonság és támogatás"
+  },
+  "experienceActions": {
+    "guide": "A Simhastha Kumbh bemutatása"
+  },
+  "badges": {
+    "verified": "Ellenőrizve",
+    "source": "Forrás",
+    "sampleData": "Mintaadatok",
+    "comingSoon": "Hamarosan elérhető"
+  },
+  "categories": {
+    "destination": "Helyszínek",
+    "hospital": "Kórház",
+    "police": "Rendőrség",
+    "parking": "Parkoló",
+    "toilet": "Mosdó",
+    "food": "Étel",
+    "drinking_water": "Ivóvíz",
+    "transport_hub": "Közlekedési csomópont",
+    "accommodation": "Szállás",
+    "information_centre": "Információs pont",
+    "ghat": "Ghat",
+    "temple": "Templom",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Nashik és Trimbakeshwar szent helyei",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Térkép megnyitása",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Hamarosan elérhető",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Fedezze fel Nashik és Trimbakeshwar térségét",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Valós idejű tömeginformáció nem érhető el.",
+    "notConfiguredTitle": "A térkép nincs beállítva",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Saját helyem használata",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Útvonal",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Hamarosan elérhető",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Szállás",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Elérhetőségek hamarosan",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Közlekedés",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "A Kumbh meghatározó pillanatai.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "A hivatalos dátumokat később jelentik be. Ellenőrizze a hivatalos forrásokat.",
+    "exploreEvent": "Esemény részletei",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "A Simhastha Kumbh bemutatása",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Biztonság és támogatás",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Ez a webhely nem értesíti a segélyszolgálatokat. Használja a hivatalos számokat.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "A hivatalos telefonszámok itt jelennek meg",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Helyzetem megosztása",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Személyes Kumbh-kalauzod",
+    "subtitle": "Tegyél fel egyszerű kérdéseket a hagyományokról, helyekről, utazási előkészületekről, etikettről és az OJAS 360 használatáról a saját nyelveden.",
+    "fabLabel": "Kérdezd az OJAS AI-t",
+    "panelTitle": "OJAS AI Asszisztens",
+    "openFullPage": "Teljes oldal megnyitása",
+    "closeWidget": "Asszisztens bezárása",
+    "demoBadge": "Demó mód",
+    "demoBanner": "Demó mód: mintaválaszok, nem élő MI",
+    "disclaimer": "Az OJAS AI hibázhat. Hivatalos információkért és vészhelyzetekben hivatalos forrásokat használj.",
+    "inputPlaceholder": "Kérdezz hagyományokról, helyekről vagy felkészülésről...",
+    "inputLabel": "Üzenet az OJAS AI-nak",
+    "send": "Küldés",
+    "stop": "Leállítás",
+    "newConversation": "Új beszélgetés",
+    "deleteConversation": "Beszélgetés törlése",
+    "deletedNotice": "A beszélgetés törölve lett ebből a munkamenetből.",
+    "copyMessage": "Válasz másolása",
+    "copied": "Másolva",
+    "listen": "Hangbevitel",
+    "stopListening": "Hallgatás leállítása",
+    "readAloud": "Felolvasás",
+    "stopReading": "Felolvasás leállítása",
+    "typing": "Az OJAS AI ír...",
+    "welcomeTitle": "Namaste! Miben segíthetek?",
+    "welcomeBody": "Kérdezz a 22 támogatott nyelv bármelyikén. Soha nem találok ki hivatalos dátumokat, árakat vagy segélyhívó számokat.",
+    "followUpsTitle": "Kapcsolódó kérdések",
+    "suggestionsTitle": "Próbáld megkérdezni",
+    "errorGeneric": "Jelenleg nem sikerült választ kapni. Próbáld újra.",
+    "errorNetwork": "Kapcsolódási hiba az OJAS AI elérésekor. Próbáld újra.",
+    "errorOffline": "Úgy tűnik, offline vagy. Ellenőrizd a kapcsolatot.",
+    "errorRateLimit": "Túl sok üzenet rövid idő alatt. Várj egy kicsit.",
+    "errorEmpty": "Küldés előtt írj be egy kérdést.",
+    "errorTooLong": "Az üzenetek hossza legfeljebb 1 000 karakter.",
+    "retry": "Újra",
+    "voiceError": "A hangbevitel nem indult el. Ellenőrizd a mikrofonengedélyeket.",
+    "safetyLinkLabel": "Biztonság és hivatalos kapcsolatok",
+    "youLabel": "Te",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Mitől különleges a Kumbh?",
+      "Hogyan jutok el Trimbakeshwarba?",
+      "Hol találok szállást?",
+      "Mit érdemes tudniuk a nemzetközi látogatóknak?",
+      "Hol van a legközelebbi kórház?",
+      "Mit vigyek magammal a ghatokhoz?"
+    ]
+  }
+}

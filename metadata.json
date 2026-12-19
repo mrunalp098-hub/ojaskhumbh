@@ -1,0 +1,6 @@
+{
+  "name": "OJAS 360 – Your Complete Kumbh Companion",
+  "description": "Where Every Journey Finds Guidance. An international visitor platform for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

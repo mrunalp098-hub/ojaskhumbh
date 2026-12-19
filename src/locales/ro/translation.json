@@ -1,0 +1,1066 @@
+{
+  "meta": {
+    "description": "Unde fiecare călătorie își găsește îndrumarea. Descoperiți tradițiile, locurile sacre și spiritualitatea atemporală a Simhastha Kumbh Mela 2027 din Nashik și Trimbakeshwar."
+  },
+  "brand": {
+    "name": "OJAS 360",
+    "fullTitle": "OJAS 360 – Ghidul tău complet pentru Kumbh",
+    "tagline": "Unde fiecare călătorie își găsește îndrumarea.",
+    "event": "Simhastha Kumbh Mela 2027",
+    "location": "Nashik – Trimbakeshwar | Maharashtra, India"
+  },
+  "a11y": {
+    "skipToContent": "Salt la conținutul principal",
+    "mainNav": "Navigare principală",
+    "mobileNav": "Navigare mobilă",
+    "openMenu": "Deschide meniul de navigare",
+    "closeMenu": "Închide meniul de navigare",
+    "scrollToExplore": "Derulează pentru a explora Kumbh",
+    "languageSelector": "Selectează limba",
+    "languageList": "Limbi disponibile",
+    "selectedLanguage": "Limba selectată",
+    "socialLinks": "Rețele sociale",
+    "footerNav": "Navigare subsol",
+    "breadcrumb": "Traseu navigare"
+  },
+  "nav": {
+    "home": "Acasă",
+    "discover": "Descoperă",
+    "experiences": "Experiențe",
+    "planYourVisit": "Planifică",
+    "volunteer": "Voluntariat",
+    "partners": "Parteneri",
+    "about": "Despre noi",
+    "cta": "Planifică călătoria"
+  },
+  "language": {
+    "menuTitle": "Selectează limba",
+    "searchLabel": "Caută limbi",
+    "searchPlaceholder": "Caută după nume",
+    "clearSearch": "Șterge căutarea",
+    "closeLabel": "Închide selectorul de limbă",
+    "noResults": "Nu a fost găsită nicio limbă.",
+    "footerLabel": "Limbă"
+  },
+  "hero": {
+    "label": "Nashik – Trimbakeshwar | Maharashtra, India",
+    "title": "Unde credința întâlnește eternitatea.",
+    "description": "Descoperiți extraordinara adunare spirituală a omenirii. Trăiți tradițiile, cultura și spiritualitatea atemporală a Simhastha Kumbh.",
+    "primaryCta": "Explorează experiența",
+    "secondaryCta": "Planifică călătoria",
+    "imageAlt": "Lumina aurie a zorilor deasupra treptelor istorice ale râului Godavari și turnurilor templelor din Nashik, India, cu lămpi aprinse"
+  },
+  "experience": {
+    "eyebrow": "Trăiește Kumbh",
+    "title": "Mai mult decât o adunare. O experiență eternă.",
+    "subtitle": "Înrădăcinată în secole de devotament de-a lungul sacrului Godavari, Simhastha Kumbh invită călătorii din întreaga lume într-un patrimoniu viu.",
+    "exploreCta": "Explorează",
+    "items": {
+      "ghats": {
+        "index": "01",
+        "label": "Ape sacre",
+        "title": "Ghat-urile sacre",
+        "description": "Coborâți treptele sculptate în piatră spre apele liniștite ale râului Godavari, unde ritualurile zorilor și băile sacre unesc generații.",
+        "imageAlt": "Trepte simetrice din piatră coborând în apele calme de smarald ale unui bazin de templu înconjurat de pavilioane vechi"
+      },
+      "akhadas": {
+        "index": "02",
+        "label": "Linii străvechi",
+        "title": "Akhadas",
+        "description": "Întâlniți străvechile ordine monahale și comunități spirituale ale Indiei, cu tradiții disciplinate și dialoguri filosofice.",
+        "imageAlt": "Asceți spirituali în veșminte șofran mergând liniștiți printr-o curte însorită de templu cu vase de alamă și ghirlande de gălbenele"
+      },
+      "culture": {
+        "index": "03",
+        "label": "Patrimoniu și ospitalitate",
+        "title": "Cultura vie",
+        "description": "Pătrundeți în căldura Maharashtrei – de la cântările aarti de seară și muzica clasică la ofrande florale, bucătărie regională și meșteșuguri.",
+        "imageAlt": "Curte istorică de templu la umbra unui banian sacru cu lămpi de alamă aprinse și ghirlande de gălbenele și iasomie"
+      }
+    }
+  },
+  "discover": {
+    "eyebrow": "Descoperă Nashik și Trimbakeshwar",
+    "title": "Explorează pământul sacru.",
+    "subtitle": "Cinci sanctuare venerate și repere de pe malul râului care modelează geografia spirituală a Simhastha Kumbh.",
+    "cardCta": "Explorează locul",
+    "sectionCta": "Toate destinațiile",
+    "items": {
+      "ramkund": {
+        "name": "Ramkund",
+        "location": "Malul râului Nashik",
+        "description": "Inima spirituală a râului Godavari în Nashik, venerată pentru ritualurile de baie și rugăciunile din zori și amurg.",
+        "imageAlt": "Răsărit auriu panoramic peste treptele sacre din Ramkund cu temple reflectate în apa liniștită"
+      },
+      "trimbakeshwar": {
+        "name": "Trimbakeshwar Jyotirlinga",
+        "location": "Poalele Brahmagiri",
+        "description": "Un templu antic din bazalt negru sculptat pe fundalul vârfurilor învăluite în ceață Sahyadri, unul dintre cele douăsprezece Jyotirlinga sacre.",
+        "imageAlt": "Turlele sculptate din bazalt negru ale templului Trimbakeshwar încadrate de munții verzi Sahyadri în ceața dimineții"
+      },
+      "panchavati": {
+        "name": "Panchavati",
+        "location": "Vechiul Nashik",
+        "description": "Un cartier istoric liniștit la umbra banianilor sacri, plin de sanctuare și curți de piatră legate de Ramayana.",
+        "imageAlt": "Coroana unui banian vechi peste stâlpii sculptați ai templului cu ghirlande de gălbenele și lămpi de alamă în Panchavati"
+      },
+      "kushavarta": {
+        "name": "Kushavarta Kund",
+        "location": "Trimbakeshwar",
+        "description": "Un bazin sacru liniștit în trepte, înconjurat de colonade sculptate, onorat ca izvorul simbolic al râului Godavari.",
+        "imageAlt": "Apa verde calmă a Kushavarta Kund înconjurată de trepte de bazalt și pavilioane tradiționale"
+      },
+      "godavari": {
+        "name": "Ghat-urile Godavari",
+        "location": "Nashik",
+        "description": "Kilometri de trepte istorice care leagă temple vechi, ofrande florale vibrante și ceremonii luminoase aarti seara.",
+        "imageAlt": "Vedere la amurg asupra ghat-urilor Godavari luminate de sute de lămpi de lut plutind pe apa întunecată"
+      }
+    }
+  },
+  "plan": {
+    "eyebrow": "Planifică vizita",
+    "title": "Călătoria ta începe aici.",
+    "subtitle": "Un parcurs atent în patru pași creat pentru a ajuta vizitatorii să se pregătească în liniște și să călătorească cu încredere.",
+    "cta": "Începe planificarea",
+    "stages": {
+      "prepare": {
+        "number": "01",
+        "title": "Pregătește călătoria",
+        "description": "Află despre eticheta locală, lucrurile esențiale și orientarea regională înainte de sosire."
+      },
+      "stay": {
+        "number": "02",
+        "title": "Găsește cazare",
+        "description": "Explorează cartiere și opțiuni primitoare de cazare în Nashik și Trimbakeshwar."
+      },
+      "explore": {
+        "number": "03",
+        "title": "Explorează Kumbh",
+        "description": "Descoperă ghat-urile sacre, templele și spațiile culturale pe trasee pietonale alese."
+      },
+      "assistance": {
+        "number": "04",
+        "title": "Primește asistență",
+        "description": "Accesează ghiduri pentru vizitatori, informații de accesibilitate și contacte de sprijin."
+      }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Simhastha Kumbh Mela 2027",
+    "title": "Fii parte din ceva extraordinar.",
+    "description": "Descoperă spiritul Kumbh, conectează-te cu tradițiile și bucură-te de o călătorie de neuitat.",
+    "button": "Planifică călătoria Kumbh",
+    "imageAlt": "Panoramă liniștită de seară a râului Godavari în amurg violet cu sute de lămpi plutitoare"
+  },
+  "footer": {
+    "description": "Un companion internațional dedicat ghidării fiecărui călător prin patrimoniul sacru, destinațiile și ospitalitatea Simhastha Kumbh Mela 2027 din Nashik și Trimbakeshwar.",
+    "tagline": "Unde fiecare călătorie își găsește îndrumarea.",
+    "languageLabel": "Limbă",
+    "columns": {
+      "discover": {
+        "title": "Descoperă",
+        "links": {
+          "aboutKumbh": "Despre Kumbh",
+          "destinations": "Destinații",
+          "experiences": "Experiențe",
+          "events": "Evenimente"
+        }
+      },
+      "plan": {
+        "title": "Planifică",
+        "links": {
+          "travelGuide": "Ghid de călătorie",
+          "accommodation": "Cazare",
+          "transportation": "Transport",
+          "visitorAssistance": "Asistență vizitatori"
+        }
+      },
+      "involved": {
+        "title": "Implică-te",
+        "links": {
+          "volunteer": "Voluntariat",
+          "college": "Participare universitară",
+          "corporate": "Participare companii",
+          "partner": "Devino partener"
+        }
+      },
+      "support": {
+        "title": "Suport",
+        "links": {
+          "ojasAi": "OJAS AI",
+          "faqs": "Întrebări frecvente",
+          "emergency": "Asistență de urgență",
+          "contact": "Contact"
+        }
+      }
+    },
+    "social": {
+      "instagram": "OJAS 360 pe Instagram",
+      "youtube": "OJAS 360 pe YouTube",
+      "x": "OJAS 360 pe X",
+      "linkedin": "OJAS 360 pe LinkedIn"
+    },
+    "legal": {
+      "privacy": "Politica de confidențialitate",
+      "terms": "Termeni și condiții",
+      "copyright": "© {{year}} OJAS 360. Toate drepturile rezervate."
+    }
+  },
+  "common": {
+    "comingSoon": "În curând",
+    "backHome": "Înapoi acasă",
+    "exploreHome": "Vezi pagina principală",
+    "sectionPreview": "Ce va acoperi această secțiune",
+    "inPreparation": "În pregătire pentru Simhastha Kumbh Mela 2027",
+    "separator": "·",
+    "getDirections": "Indicații",
+    "retry": "Încearcă din nou",
+    "loading": "Se încarcă...",
+    "clearFilters": "Șterge filtrele",
+    "all": "Toate",
+    "backToList": "Înapoi",
+    "informationComingSoon": "Informații în curând",
+    "openExternal": "Open link",
+    "copy": "Copiază",
+    "copied": "Copiat",
+    "share": "Distribuie",
+    "close": "Închide"
+  },
+  "forms": {
+    "submit": "Trimite",
+    "cancel": "Anulează",
+    "reset": "Resetează",
+    "required": "Acest câmp este obligatoriu.",
+    "invalidEmail": "Introduceți o adresă de e-mail validă.",
+    "success": "Mulțumim. Solicitarea a fost primită.",
+    "submitting": "Se trimite...",
+    "next": "Înainte",
+    "back": "Înapoi",
+    "requiredIndicator": "Obligatoriu",
+    "optionalLabel": "Opțional",
+    "referenceIdLabel": "Codul dvs. de referință",
+    "copyReference": "Copiază ID",
+    "copied": "Copiat",
+    "trackApplication": "Urmărește cererea",
+    "submitAnother": "Trimite alta",
+    "errorTitle": "Nu am putut trimite solicitarea",
+    "errorRetry": "A apărut o eroare la salvare. Verificați conexiunea și încercați din nou.",
+    "spamTooFast": "Vă rugăm să verificați datele înainte de a trimite.",
+    "consentPrefix": "Confirm că informațiile furnizate sunt corecte și accept",
+    "consentLink": "Politica de confidențialitate",
+    "consentSuffix": ".",
+    "selectPlaceholder": "Selectați o opțiune",
+    "searchCountry": "Caută țara",
+    "noCountryFound": "Nu a fost găsită nicio țară.",
+    "addParticipant": "Adaugă participant",
+    "removeParticipant": "Elimină",
+    "participantCount": "{{count}} / {{max}} participanți",
+    "validation": {
+      "required": "Acest câmp este obligatoriu.",
+      "tooLong": "Textul depășește lungimea maximă permisă.",
+      "invalidEmail": "Introduceți o adresă de email validă.",
+      "invalidPhone": "Introduceți un număr de telefon valid (7–20 cifre).",
+      "invalidNumber": "Introduceți un număr întreg valid.",
+      "minOne": "Introduceți cel puțin 1.",
+      "maxVisitors": "Maximum 50 de vizitatori per înregistrare.",
+      "maxCount": "Maximum 5.000 de participanți per cerere de grup.",
+      "maxParticipants": "Maximum 100 de participanți listați per trimitere.",
+      "atLeastOneParticipant": "Adăugați cel puțin un participant.",
+      "selectAtLeastOne": "Selectați cel puțin o opțiune.",
+      "invalidDate": "Selectați o dată validă.",
+      "dateOrder": "Data plecării trebuie să fie în sau după data sosirii.",
+      "ageMinimum": "Voluntarii individuali trebuie să aibă cel puțin 18 ani.",
+      "invalidAge": "Introduceți o vârstă validă.",
+      "consentRequired": "Confirmați declarația pentru a continua.",
+      "spamBlocked": "Trimiterea nu a putut fi acceptată."
+    }
+  },
+  "errors": {
+    "generic": "A apărut o eroare. Vă rugăm să încercați din nou.",
+    "notFoundTitle": "Pagina nu a fost găsită",
+    "notFoundDescription": "Pagina căutată ar putea fi mutată sau încă în pregătire. Întoarceți-vă pe pagina principală OJAS 360.",
+    "network": "Conectarea nu este posibilă acum. Verificați conexiunea la internet."
+  },
+  "pages": {
+    "discover": {
+      "eyebrow": "Descoperă",
+      "title": "Explorează pământul sacru Nashik și Trimbakeshwar",
+      "description": "Ghiduri detaliate, plimbări de patrimoniu, context arhitectural și locuri liniștite de belvedere sunt în pregătire.",
+      "highlights": {
+        "ramkund": {
+          "title": "Ramkund",
+          "detail": "Istoria sanctuarului de pe râu, eticheta băilor sacre și locuri liniștite dimineața."
+        },
+        "trimbakeshwar": {
+          "title": "Trimbakeshwar Jyotirlinga",
+          "detail": "Arhitectura templului, potecile Brahmagiri și sfaturi pentru vizită."
+        },
+        "panchavati": {
+          "title": "Panchavati",
+          "detail": "Sanctuare istorice, baniani străvechi și alei culturale autoghidate."
+        },
+        "kushavarta": {
+          "title": "Kushavarta Kund",
+          "detail": "Tradițiile bazinului sacru, colonade sculptate și spații de reculegere."
+        },
+        "godavari": {
+          "title": "Ghat-urile Godavari",
+          "detail": "Maluri conectate, puncte pentru aarti de seară și patrimoniu restaurat."
+        },
+        "events": {
+          "title": "Evenimente",
+          "detail": "Întâlniri culturale, seri muzicale și celebrări după anunțul oficial."
+        }
+      }
+    },
+    "experiences": {
+      "eyebrow": "Experiențe",
+      "title": "Călătorii spirituale și culturale alese",
+      "description": "Ghiduri dedicate vizitatorilor internaționali pentru a înțelege și respecta tradițiile Simhastha Kumbh vor apărea curând.",
+      "highlights": {
+        "ghats": {
+          "title": "Ghat-urile sacre",
+          "detail": "Înțelegerea ritmului ritualurilor de dimineață, ofrandelor și băilor din Godavari."
+        },
+        "akhadas": {
+          "title": "Akhadas",
+          "detail": "Context cultural respectuos despre străvechile linii monahale din India."
+        },
+        "culture": {
+          "title": "Cultura vie",
+          "detail": "Ospitalitatea tradițională din Maharashtra, arte clasice, bucătărie vegetariană și meșteșuguri."
+        }
+      }
+    },
+    "plan": {
+      "eyebrow": "Planifică",
+      "title": "Planificarea călătoriei și ghidarea vizitatorilor",
+      "description": "Itinerare detaliate, sfaturi regionale, prezentări de cazare și resurse de asistență sunt pregătite cu grijă.",
+      "highlights": {
+        "prepare": {
+          "title": "Ghid de călătorie",
+          "detail": "Rute către Nashik și Trimbakeshwar, climă și etichetă culturală."
+        },
+        "stay": {
+          "title": "Cazare",
+          "detail": "Prezentare verificată a cartierelor cu hoteluri, cazări tradiționale și zone de primire."
+        },
+        "transportation": {
+          "title": "Transport",
+          "detail": "Informații clare despre conexiunile feroviare, rutiere, aeriene și pietonale."
+        },
+        "assistance": {
+          "title": "Asistență vizitatori",
+          "detail": "Orientare multilingvă, accesibilitate, OJAS AI, întrebări frecvente și ajutor de urgență."
+        }
+      }
+    },
+    "volunteer": {
+      "eyebrow": "Implică-te",
+      "title": "Sprijină cu grijă și rost",
+      "description": "Oportunitățile pentru persoane, universități și companii de a susține ospitalitatea internațională vor fi disponibile curând.",
+      "highlights": {
+        "individual": {
+          "title": "Voluntariat",
+          "detail": "Sprijin lingvistic, orientare culturală, sustenabilitate și birouri de întâmpinare."
+        },
+        "college": {
+          "title": "Participare universitară",
+          "detail": "Programe de ambasadori studenți realizate împreună cu universitățile."
+        },
+        "corporate": {
+          "title": "Participare companii",
+          "detail": "Voluntariat de echipă orientat către o experiență responsabilă."
+        }
+      }
+    },
+    "partners": {
+      "eyebrow": "Parteneri",
+      "title": "Colaborăm pentru o adunare primitoare",
+      "description": "Informațiile pentru instituții culturale, hoteluri, universități și parteneri de călătorie vor fi publicate în curând.",
+      "highlights": {
+        "hospitality": {
+          "title": "Ospitalitate și cultură",
+          "detail": "Colaborare cu meșteșugari și gazde locale pentru experiențe liniștite și demne."
+        },
+        "civic": {
+          "title": "Devino partener",
+          "detail": "Canalele pentru propuneri de parteneriat se vor deschide înainte de 2027."
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "Despre noi",
+      "title": "Viziunea din spatele OJAS 360",
+      "description": "OJAS 360 este gândit ca un companion calm și modern pentru vizitatorii Simhastha Kumbh Mela 2027 din Nashik și Trimbakeshwar.",
+      "highlights": {
+        "mission": {
+          "title": "Despre Kumbh",
+          "detail": "O poveste clară și respectuoasă despre semnificația durabilă a Simhastha Kumbh."
+        },
+        "faqs": {
+          "title": "Întrebări frecvente",
+          "detail": "Răspunsuri simple la cele mai frecvente întrebări ale vizitatorilor."
+        },
+        "contact": {
+          "title": "Contact",
+          "detail": "Datele directe de contact vor fi afișate înainte de lansare."
+        }
+      }
+    },
+    "privacy": {
+      "eyebrow": "Legal",
+      "title": "Politica de confidențialitate",
+      "description": "Politica completă de confidențialitate va fi publicată în curând. Această previzualizare nu colectează date personale."
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "Termeni și condiții",
+      "description": "Termenii și condițiile complete pentru utilizarea OJAS 360 vor fi publicate aici înainte de lansarea publică."
+    }
+  },
+  "volunteerPage": {
+    "eyebrow": "Voluntariat",
+    "title": "Fii schimbarea. Fii parte din Kumbh.",
+    "subtitle": "Un eveniment de această amploare este posibil datorită miilor de oameni dedicați. Alăturați-vă nouă pentru a întâmpina vizitatorii, a sprijini comunitățile și a crea o experiență semnificativă pentru milioane.",
+    "registerCta": "Înscrie-te ca voluntar",
+    "trackCta": "Urmărește cererea",
+    "opportunitiesEyebrow": "Domenii de serviciu",
+    "opportunitiesTitle": "Categorii de voluntariat",
+    "opportunitiesSubtitle": "Explorați cele zece domenii în care voluntarii sprijină ospitalitatea, ghidarea, curățenia și grija față de vizitatori.",
+    "opportunities": {
+      "internationalVisitorAssistance": {
+        "title": "Asistență pentru vizitatori internaționali",
+        "description": "Ajutați oaspeții globali cu obiceiurile locale și orientarea esențială."
+      },
+      "touristGuidanceHospitality": {
+        "title": "Ghidare turistică și ospitalitate",
+        "description": "Întâmpinați călătorii cu căldură și context respectuos despre locurile sacre."
+      },
+      "crowdAssistancePublicGuidance": {
+        "title": "Ghidare publică",
+        "description": "Sprijiniți fluxul pietonal și indicați intrările marcate clar."
+      },
+      "informationDeskManagement": {
+        "title": "Gestionarea birourilor de informații",
+        "description": "Asigurați punctele de informare cu detalii precise și comunicare calmă."
+      },
+      "languageTranslation": {
+        "title": "Traducere lingvistică",
+        "description": "Facilitați comunicarea între limbi pentru vizitatori internaționali și locali."
+      },
+      "medicalSupportCoordination": {
+        "title": "Coordonare sprijin medical",
+        "description": "Îndrumați vizitatorii către punctele medicale oficiale cu sprijin non-clinic."
+      },
+      "digitalTechnicalSupport": {
+        "title": "Suport digital și tehnic",
+        "description": "Ajutați cu hărți digitale, instrumente multilingve și conectivitate."
+      },
+      "environmentalAwarenessCleanliness": {
+        "title": "Conștientizare ecologică și curățenie",
+        "description": "Promovați reciclarea, reducerea plasticului și grija față de râul Godavari."
+      },
+      "culturalEventAssistance": {
+        "title": "Asistență pentru evenimente culturale",
+        "description": "Sprijiniți accesibilitatea, locurile și logistica întâlnirilor culturale."
+      },
+      "communitySupport": {
+        "title": "Sprijin comunitar",
+        "description": "Oferiți ajutor atent vârstnicilor, familiilor și vizitatorilor care au nevoie de sprijin."
+      }
+    }
+  },
+  "volunteerRegister": {
+    "eyebrow": "Înregistrare voluntari",
+    "title": "Cum doriți să faceți voluntariat?",
+    "subtitle": "Alegeți varianta potrivită. Datele rămân salvate dacă schimbați limba.",
+    "noteNoBenefits": "Voluntariatul este o inițiativă voluntară în folosul comunității. Înregistrarea nu promite certificate, indemnizații sau beneficii financiare.",
+    "paths": {
+      "college": {
+        "title": "Prin facultatea mea",
+        "description": "Înscrieți-vă ca student individual sau trimiteți un grup coordonat de instituție."
+      },
+      "corporate": {
+        "title": "Prin compania mea",
+        "description": "Coordonați voluntariatul angajaților și implicarea comunitară."
+      },
+      "individual": {
+        "title": "Ca persoană individuală",
+        "description": "Alăturați-vă independent pentru sprijinul vizitatorilor (minimum 18 ani)."
+      }
+    },
+    "collegeMode": {
+      "label": "Alegeți modul de participare",
+      "individual": "Student individual",
+      "group": "Grup coordonat de facultate"
+    },
+    "fields": {
+      "fullName": "Nume complet",
+      "email": "Adresă de email",
+      "officialEmail": "Email oficial",
+      "phone": "Număr de telefon",
+      "college": "Universitate / facultate",
+      "department": "Departament",
+      "academicYear": "An de studiu",
+      "studentId": "Număr matricol",
+      "skills": "Competențe",
+      "languages": "Limbi cunoscute",
+      "interests": "Domenii de interes",
+      "preferredDates": "Date preferate",
+      "availability": "Disponibilitate",
+      "organizationName": "Numele instituției",
+      "companyName": "Numele companiei",
+      "organizationType": "Tipul organizației",
+      "representativeName": "Coordonator / reprezentant",
+      "designation": "Funcție",
+      "participantCount": "Număr de angajați participanți",
+      "csrInterest": "Interes CSR / comunitar",
+      "message": "Mesaj suplimentar",
+      "participantsTitle": "Lista participanților",
+      "participantsHelp": "Adăugați detalii pentru fiecare participant (până la 100 de rânduri).",
+      "employeesTitle": "Lista angajaților (opțional)",
+      "employeesHelp": "Opțional enumerați membrii echipei acum (până la 100 de rânduri).",
+      "age": "Vârstă",
+      "ageHelper": "Voluntarii individuali trebuie să aibă cel puțin 18 ani.",
+      "city": "Oraș",
+      "emergencyContactName": "Contact de urgență (nume)",
+      "emergencyContactPhone": "Contact de urgență (telefon)",
+      "roleOrDept": "Departament / rol",
+      "yearOrNote": "An de studiu / notă"
+    },
+    "skills": {
+      "communication": "Comunicare",
+      "hospitality": "Ospitalitate",
+      "firstAid": "Noțiuni de prim ajutor",
+      "crowdManagement": "Ghidare publică",
+      "translation": "Traducere",
+      "itSupport": "Suport digital / IT",
+      "eventCoordination": "Coordonare evenimente",
+      "accessibility": "Accesibilitate",
+      "sustainability": "Sustenabilitate",
+      "documentation": "Documentare"
+    },
+    "orgTypes": {
+      "corporation": "Companie / corporație",
+      "startup": "Startup / IMM",
+      "ngo": "ONG / non-profit",
+      "university": "Universitate / facultate",
+      "hospitalityGroup": "Grup hotelier",
+      "culturalInstitution": "Instituție culturală",
+      "publicBody": "Organism public",
+      "other": "Altul"
+    },
+    "success": {
+      "title": "Cerere primită",
+      "description": "Vă mulțumim că sprijiniți vizitatorii Simhastha Kumbh. Păstrați codul de referință."
+    }
+  },
+  "volunteerTrack": {
+    "eyebrow": "Starea cererii",
+    "title": "Urmărește cererea de voluntariat",
+    "subtitle": "Introduceți codul de referință și adresa de email folosite la înregistrare. Pentru confidențialitate, este afișată doar starea actuală.",
+    "referenceLabel": "Cod de referință",
+    "referencePlaceholder": "VOL-2027-XXXXXX",
+    "emailLabel": "Adresă de email",
+    "submit": "Verifică starea",
+    "notFound": "Nu a fost găsită nicio cerere corespunzătoare. Verificați codul de referință și emailul.",
+    "submittedOn": "Trimisă la",
+    "categoryLabel": "Categorie",
+    "timelineTitle": "Evoluția stării",
+    "statuses": {
+      "pending": "În așteptare",
+      "under_review": "În evaluare",
+      "approved": "Aprobată",
+      "rejected": "Respinsă"
+    },
+    "categories": {
+      "college": "Facultate",
+      "corporate": "Companie",
+      "individual": "Individual"
+    }
+  },
+  "partnersPage": {
+    "eyebrow": "Parteneri",
+    "title": "Împreună facem acest lucru posibil.",
+    "subtitle": "OJAS 360 colaborează cu organizații responsabile, grupuri hoteliere și instituții dedicate primirii oaspeților în Nashik și Trimbakeshwar.",
+    "cta": "Devino partener OJAS 360",
+    "placeholderTile": "Organizația dvs. aici",
+    "categoriesNote": "Partenerii confirmați vor apărea aici după aprobare și publicare.",
+    "categories": {
+      "title-partners": "Parteneri principali",
+      "associate-partners": "Parteneri asociați",
+      "technology-partners": "Parteneri tehnologici",
+      "hospitality-partners": "Parteneri de ospitalitate",
+      "community-csr-partners": "Parteneri comunitari și CSR",
+      "knowledge-institutional-partners": "Parteneri educaționali și instituționali"
+    }
+  },
+  "partnerInquire": {
+    "eyebrow": "Solicitare parteneriat",
+    "title": "Devino partener OJAS 360",
+    "subtitle": "Spuneți-ne cum dorește organizația dvs. să contribuie la ospitalitate, sprijin, tehnologie sau cultură pentru Simhastha Kumbh.",
+    "fields": {
+      "organizationName": "Numele organizației",
+      "organizationType": "Tipul organizației",
+      "contactPerson": "Persoană de contact",
+      "designation": "Funcție",
+      "email": "Email oficial",
+      "phone": "Telefon",
+      "partnershipCategory": "Categorie parteneriat",
+      "proposedContribution": "Contribuție propusă",
+      "message": "Mesaj"
+    },
+    "success": {
+      "title": "Solicitare de parteneriat primită",
+      "description": "Vă mulțumim că ne-ați contactat. Păstrați codul de referință."
+    }
+  },
+  "onboarding": {
+    "eyebrow": "Pregătirea vizitei",
+    "title": "Pregătiți călătoria la Kumbh",
+    "subtitle": "Împărtășiți câteva preferințe pentru un itinerariu exemplu. Schimbarea limbii actualizează site-ul imediat fără a șterge răspunsurile.",
+    "stepProgress": "Pasul {{current}} din {{total}}",
+    "steps": {
+      "preferences": "Limbă și origine",
+      "travel": "Detalii călătorie",
+      "interests": "Interese și cazare",
+      "review": "Verificare"
+    },
+    "fields": {
+      "preferredLanguage": "Limba preferată",
+      "preferredLanguageHelp": "Selectarea unei limbi actualizează site-ul imediat.",
+      "country": "Țară",
+      "fullName": "Nume complet",
+      "email": "Adresă de email",
+      "arrivalLocation": "Locul sosirii",
+      "arrivalDate": "Data sosirii",
+      "departureDate": "Data plecării",
+      "numberOfVisitors": "Număr de vizitatori",
+      "interests": "Interese",
+      "accommodationPreference": "Preferință cazare",
+      "notes": "Note suplimentare"
+    },
+    "arrivals": {
+      "nashikRoadRail": "Gara Nashik Road",
+      "nashikAirport": "Aeroportul Nashik (Ozar)",
+      "mumbaiAirport": "Aeroportul Internațional Mumbai",
+      "puneAirport": "Aeroportul Pune",
+      "roadHighway": "Rutier",
+      "other": "Altul / nedecis"
+    },
+    "interests": {
+      "ghats": "Ghaturi sacre",
+      "temples": "Temple și sanctuare",
+      "akhadas": "Akhadas și discursuri",
+      "culture": "Arte și cultură vie",
+      "cuisine": "Bucătărie regională",
+      "heritage": "Plimbări de patrimoniu",
+      "nature": "Natură Sahyadri",
+      "reflection": "Reflecție liniștită"
+    },
+    "accommodations": {
+      "hotel": "Hotel",
+      "heritageStay": "Cazare istorică",
+      "guestHouse": "Pensiune",
+      "ashram": "Ashram / cazare comunitară",
+      "undecided": "Nedecis încă"
+    },
+    "submit": "Salvează planul și vezi exemplul",
+    "success": {
+      "title": "Planul dvs. de călătorie a fost salvat",
+      "description": "Păstrați codul de referință al înregistrării."
+    },
+    "itinerary": {
+      "title": "Itinerariu exemplu (demonstrație)",
+      "disclaimer": "Acesta este un exemplu ilustrativ bazat pe preferințele dvs. Verificați întotdeauna datele, rutele, orele și rezervările din surse oficiale.",
+      "dayLabel": "Ziua {{day}}",
+      "slots": {
+        "arrival": {
+          "title": "Sosire și orientare pe Godavari",
+          "description": "Instalați-vă în Nashik, faceți o plimbare liniștită pe ghaturi și consultați ghidul local."
+        },
+        "temples": {
+          "title": "Temple sacre și Trimbakeshwar",
+          "description": "Planificați o vizită calmă la sanctuare precum Trimbakeshwar Jyotirlinga."
+        },
+        "akhadas": {
+          "title": "Linii spirituale și discursuri publice",
+          "description": "Descoperiți discursurile anunțate și tradițiile monahale vechi ale Akhadas."
+        },
+        "culture": {
+          "title": "Patrimoniu viu, muzică și bucătărie",
+          "description": "Descoperiți ospitalitatea din Maharashtra, muzica clasică, meșteșugurile și bucătăria vegetariană."
+        },
+        "heritage": {
+          "title": "Panchavati și cartiere istorice",
+          "description": "Plimbați-vă prin curți umbrite de baniani, altare vechi și străzile vechiului Nashik."
+        },
+        "nature": {
+          "title": "Colinele Brahmagiri și Kushavarta Kund",
+          "description": "Bucurați-vă de liniștea dimineții la Trimbakeshwar și colonadele Kushavarta Kund."
+        },
+        "departure": {
+          "title": "Reflecție calmă și plecare",
+          "description": "Acordați-vă o dimineață liniștită înainte de plecare."
+        }
+      }
+    }
+  },
+  "safetyRequest": {
+    "eyebrow": "Asistență vizitatori",
+    "title": "Asistență și obiecte pierdute",
+    "subtitle": "Trimiteți o cerere non-urgentă sau raportați un obiect pierdut.",
+    "emergencyBannerTitle": "Notificare importantă",
+    "emergencyBannerText": "Acest formular nu contactează serviciile de urgență. În caz de urgență, sunați la numerele oficiale de urgență.",
+    "emergencyNumbersLabel": "Numere oficiale de urgență",
+    "emergencyNumbersPlaceholder": "Numerele oficiale verificate de urgență vor fi publicate aici de administratori.",
+    "fields": {
+      "type": "Tip solicitare",
+      "name": "Nume complet",
+      "phone": "Telefon",
+      "email": "Adresă de email",
+      "message": "Descrieți cum vă putem ajuta"
+    },
+    "types": {
+      "support": "Asistență generală",
+      "lost_found": "Obiecte pierdute și găsite",
+      "missing_person": "Persoană dispărută (urmărire non-urgentă)",
+      "other": "Altul"
+    },
+    "success": {
+      "title": "Solicitare trimisă",
+      "description": "Vă mulțumim că ați contactat asistența vizitatorilor. Păstrați codul de referință."
+    }
+  },
+  "planActions": {
+    "startOnboarding": "Începe pregătirea vizitei",
+    "safetyRequest": "Asistență și obiecte pierdute",
+    "stay": "Cazare",
+    "transport": "Transport",
+    "map": "Deschide harta",
+    "safety": "Siguranță și suport"
+  },
+  "experienceActions": {
+    "guide": "Ghid Simhastha Kumbh"
+  },
+  "badges": {
+    "verified": "Verificat",
+    "source": "Sursă",
+    "sampleData": "Date exemplu",
+    "comingSoon": "Informații în curând"
+  },
+  "categories": {
+    "destination": "Destinații",
+    "hospital": "Spital",
+    "police": "Poliție",
+    "parking": "Parcare",
+    "toilet": "Toalete",
+    "food": "Mâncare",
+    "drinking_water": "Apă potabilă",
+    "transport_hub": "Nod de transport",
+    "accommodation": "Cazare",
+    "information_centre": "Centru de informare",
+    "ghat": "Ghat",
+    "temple": "Templu",
+    "akhada": "Akhada"
+  },
+  "discoverPage": {
+    "eyebrow": "Discover",
+    "title": "Locuri sacre din Nashik și Trimbakeshwar",
+    "subtitle": "Explore revered ghats, historic temples, and heritage quarters prepared for international visitors.",
+    "openMap": "Deschide harta",
+    "viewCalendar": "View Snan Calendar",
+    "exploreDestination": "Explore destination",
+    "backToDiscover": "Back to Discover",
+    "emptyTitle": "Destinations will appear here soon.",
+    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "errorBody": "Unable to load destinations right now. Please try again.",
+    "notFoundTitle": "Destination not found",
+    "notFoundBody": "This destination may not be published yet or the link may have changed.",
+    "visitorInfoTitle": "Visitor Information",
+    "etiquetteTitle": "Etiquette",
+    "whatToCarryTitle": "What to Carry",
+    "bestTimeTitle": "Best Time to Visit",
+    "locationTitle": "Location & Directions",
+    "coordinatesComingSoon": "Informații în curând",
+    "nearbyFacilitiesTitle": "Nearby Facilities",
+    "nearbyFacilitiesNote": "Distances are shown once verified coordinates are available for both locations.",
+    "noFacilities": "No published facilities are listed yet.",
+    "distanceAway": "{{distance}} away"
+  },
+  "map": {
+    "eyebrow": "Interactive Map",
+    "title": "Explorează Nashik și Trimbakeshwar",
+    "subtitle": "Browse destinations and visitor facilities by category. Only verified records include official links.",
+    "crowdBanner": "Informațiile live despre aglomerație nu sunt disponibile.",
+    "notConfiguredTitle": "Harta nu este configurată",
+    "notConfiguredBody": "Interactive map tiles require a public Mapbox token in VITE_MAPBOX_TOKEN. You can still browse, search, and filter all places in the list.",
+    "coordinatesComingSoon": "Verified coordinates are not yet available for this place.",
+    "searchPlaceholder": "Search places, temples, or facilities...",
+    "filtersLabel": "Filter by category",
+    "useMyLocation": "Folosește locația mea",
+    "locating": "Locating...",
+    "locationDenied": "Location access was declined or is unavailable. You can still browse and search all listings.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "yourLocation": "Your location",
+    "nearbyTitle": "Nearby facilities",
+    "radiusLabel": "Radius",
+    "radiusAll": "Any distance",
+    "radiusKm": "{{km}} km",
+    "viewMap": "Map",
+    "viewList": "List",
+    "routeTitle": "Route planning",
+    "routePlaceholder": "Select a destination",
+    "travelModeLabel": "Travel mode",
+    "driving": "Driving",
+    "walking": "Walking",
+    "openDirections": "Indicații",
+    "routeNoCoords": "Verified coordinates are required before opening directions.",
+    "emptyTitle": "No matching places found.",
+    "emptyBody": "Try adjusting your search or clearing category filters.",
+    "errorBody": "Unable to load map listings right now. Please try again.",
+    "clusterLabel": "{{count}} places in this area",
+    "noCoordsNote": "Informații în curând",
+    "unmappedSectionTitle": "Listed without map coordinates",
+    "unmappedSectionNote": "These published records do not yet have verified coordinates and are shown in the list only."
+  },
+  "stayPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Cazare",
+    "subtitle": "Browse published hotels, dharamshalas, and guest houses. Contact and booking links appear only when verified.",
+    "typeLabel": "Type",
+    "typeAll": "All types",
+    "typeHotel": "Hotel",
+    "typeDharamshala": "Dharamshala",
+    "typeGuestHouse": "Guest House",
+    "areaLabel": "Area",
+    "areaAll": "All areas",
+    "priceLabel": "Price range",
+    "priceAll": "All price ranges",
+    "contactComingSoon": "Detalii de contact în curând",
+    "bookingLink": "Official booking",
+    "emptyTitle": "No accommodation listings match your filters.",
+    "emptyBody": "Published accommodation options will appear here once added and verified by administrators.",
+    "errorBody": "Unable to load accommodation listings right now. Please try again."
+  },
+  "transportPage": {
+    "eyebrow": "Plan Your Visit",
+    "title": "Transport",
+    "subtitle": "General arrival and local mobility guidance for Nashik and Trimbakeshwar. Timetables, fares, and shuttle routes are added only from verified official sources.",
+    "officialSource": "Official source",
+    "listedHubsTitle": "Published Transport Hubs & Parking",
+    "listedHubsEmpty": "No published transport hubs or parking locations are listed yet.",
+    "errorBody": "Unable to load transport facilities right now.",
+    "sections": {
+      "airport": {
+        "title": "Airport Guidance",
+        "body": "Information coming soon. Official airport transfer details and advisories will be published here once confirmed."
+      },
+      "railway": {
+        "title": "Railway Station Guidance",
+        "body": "Information coming soon. Official railway access instructions and station facilities will be shared once confirmed."
+      },
+      "bus": {
+        "title": "Bus Services",
+        "body": "Information coming soon. Verified state and intercity bus schedules and terminals will be linked when announced."
+      },
+      "shuttles": {
+        "title": "Shuttle Services",
+        "body": "Information coming soon. Verified festival shuttle routes and boarding points will appear here once officially released."
+      },
+      "parking": {
+        "title": "Parking",
+        "body": "Information coming soon. Official designated parking zones and walking corridors will be published once confirmed."
+      },
+      "local": {
+        "title": "Local Transport",
+        "body": "Information coming soon. Guidance on local transit options and pedestrian-only zones will be posted once verified."
+      }
+    }
+  },
+  "eventsPage": {
+    "eyebrow": "Snan Calendar",
+    "title": "Momente care definesc Kumbh.",
+    "subtitle": "Key gatherings and sacred bathing observances of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "officialPlaceholder": "Datele oficiale vor fi anunțate. Verificați sursele oficiale.",
+    "exploreEvent": "Vezi evenimentul",
+    "backToCalendar": "Back to Snan Calendar",
+    "officialDate": "Official date",
+    "datePending": "Official date to be announced",
+    "location": "Location",
+    "explanation": "Overview",
+    "visitorInstructions": "Visitor Instructions",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event is not published yet or the link may have changed.",
+    "errorBody": "Unable to load events right now. Please try again.",
+    "officialSource": "Official source"
+  },
+  "guidePage": {
+    "eyebrow": "Cultural Guide",
+    "title": "Ghid Simhastha Kumbh",
+    "subtitle": "A respectful introduction to the history, traditions, and everyday terms of the Nashik–Trimbakeshwar Simhastha Kumbh Mela for international visitors.",
+    "sections": {
+      "history": {
+        "title": "Kumbh History",
+        "body": "Simhastha Kumbh Mela in Nashik and Trimbakeshwar is traditionally held on a twelve-year cycle connected with celestial alignments. Visitors gather along the Godavari river for pilgrimage, reflection, and shared cultural heritage. Specific 2027 program details: Information coming soon."
+      },
+      "akhadas": {
+        "title": "Akhadas",
+        "body": "Akhadas are historic monastic orders preserving diverse spiritual lineages, philosophical study, and traditional practices across India. Visitors should observe processions respectfully from designated areas. Procession schedules: Information coming soon."
+      },
+      "rituals": {
+        "title": "Rituals",
+        "body": "Common practices include ceremonial bathing (snan) along sacred ghats, lighting lamps during evening aarti, quiet prayer, and temple visits (darshan). Specific ritual timings and access rules: Information coming soon."
+      },
+      "temples": {
+        "title": "Temples",
+        "body": "The region is home to revered sanctuaries including Trimbakeshwar Jyotirlinga and historic temples around Panchavati and Ramkund. Opening hours and festival entry guidelines: Information coming soon."
+      },
+      "etiquette": {
+        "title": "Cultural Etiquette",
+        "body": "Dress modestly when visiting temples and ghats, remove footwear where requested, ask permission before photographing individuals, and keep riverbanks clean and peaceful. Local site-specific rules: Information coming soon."
+      },
+      "traditions": {
+        "title": "Traditions",
+        "body": "Community hospitality, devotional music, floral offerings, and storytelling keep centuries-old traditions alive along the Godavari. Curated cultural program listings: Information coming soon."
+      }
+    },
+    "glossaryTitle": "Glossary of Terms",
+    "glossarySubtitle": "Plain-language meanings of commonly heard terms for first-time international guests.",
+    "glossarySearchPlaceholder": "Search terms (e.g., snan, ghat, akhada)...",
+    "glossaryNoResults": "No glossary terms match your search.",
+    "glossary": {
+      "snan": {
+        "term": "Snan",
+        "meaning": "Ceremonial sacred bath taken in a river or temple tank as an act of renewal and devotion."
+      },
+      "ghat": {
+        "term": "Ghat",
+        "meaning": "A flight of stone steps leading down to a river or sacred water body for bathing and prayer."
+      },
+      "akhada": {
+        "term": "Akhada",
+        "meaning": "A traditional monastic order or fellowship representing a distinct spiritual lineage."
+      },
+      "darshan": {
+        "term": "Darshan",
+        "meaning": "The respectful act of seeing and being in the presence of a deity, shrine, or revered teacher."
+      },
+      "prasad": {
+        "term": "Prasad",
+        "meaning": "Food or sweets offered during worship and shared afterward as a blessing."
+      },
+      "aarti": {
+        "term": "Aarti",
+        "meaning": "A devotional lamp-offering ceremony accompanied by chanting, bells, and song, often at dawn or dusk."
+      },
+      "parikrama": {
+        "term": "Parikrama",
+        "meaning": "Walking mindfully clockwise around a sacred shrine, hill, or town as a form of prayer."
+      },
+      "kund": {
+        "term": "Kund",
+        "meaning": "A stone-lined sacred water tank, such as Kushavarta Kund or Ramkund, used for rituals."
+      },
+      "mandap": {
+        "term": "Mandap",
+        "meaning": "A covered pavilion or temporary hall used for gatherings, ceremonies, or hospitality."
+      },
+      "dharamshala": {
+        "term": "Dharamshala",
+        "meaning": "Simple, modest pilgrim lodging typically operated by a charitable trust or community."
+      }
+    }
+  },
+  "safetyPage": {
+    "eyebrow": "Safety & Support",
+    "title": "Siguranță și suport",
+    "subtitle": "Clear non-emergency guidance, official contact directory, and location sharing tools for your stay.",
+    "persistentBanner": "Acest site nu contactează serviciile de urgență. Folosiți numerele oficiale.",
+    "contactsTitle": "Official Emergency Contacts",
+    "contactsPlaceholder": "Numerele oficiale vor apărea aici",
+    "contactsEmptyNote": "Verified emergency numbers published by administrators will be listed in this section.",
+    "contactsError": "Unable to load emergency contacts right now. Please try again.",
+    "shareLocationTitle": "Share My Location",
+    "shareLocationBody": "Request your device coordinates only when needed so you can copy or share them with family or local authorities. This does not contact emergency services.",
+    "shareLocationButton": "Distribuie locația mea",
+    "locating": "Getting coordinates...",
+    "locationDenied": "Location permission was declined or is unavailable on this device.",
+    "locationUnsupported": "Geolocation is not supported by this browser.",
+    "coordinatesLabel": "Your current coordinates",
+    "accuracyNote": "Approximate accuracy: ±{{meters}} m",
+    "shareText": "My current location coordinates: {{coords}}",
+    "cards": {
+      "police": {
+        "title": "Police",
+        "body": "In an urgent situation, use official emergency numbers published by local authorities."
+      },
+      "medical": {
+        "title": "Medical",
+        "body": "Find medical facilities on the map or use official emergency numbers for urgent care.",
+        "action": "View hospitals on map"
+      },
+      "lostFound": {
+        "title": "Lost and Found",
+        "body": "Report a lost item or inquire about recovered belongings through our assistance desk form.",
+        "action": "Open assistance form"
+      },
+      "missingPerson": {
+        "title": "Missing Person",
+        "body": "For non-emergency coordination follow-up, submit details to the visitor desk. Always alert official authorities immediately in urgent cases.",
+        "action": "Submit follow-up report"
+      }
+    }
+  },
+  "ai": {
+    "eyebrow": "OJAS AI",
+    "title": "Ghidul Tău Personal pentru Kumbh",
+    "subtitle": "Pune întrebări simple despre tradiții, locuri, pregătirea călătoriei, etichetă și folosirea OJAS 360 în limba ta.",
+    "fabLabel": "Întreabă OJAS AI",
+    "panelTitle": "Asistent OJAS AI",
+    "openFullPage": "Deschide pagina completă",
+    "closeWidget": "Închide asistentul",
+    "demoBadge": "Mod demo",
+    "demoBanner": "Mod demo: răspunsuri exemplu, nu AI live",
+    "disclaimer": "OJAS AI poate greși. Pentru informații oficiale și urgențe, folosește surse oficiale.",
+    "inputPlaceholder": "Întreabă despre tradiții, locuri sau pregătire...",
+    "inputLabel": "Mesaj către OJAS AI",
+    "send": "Trimite",
+    "stop": "Oprește",
+    "newConversation": "Conversație nouă",
+    "deleteConversation": "Șterge conversația",
+    "deletedNotice": "Conversația a fost ștearsă din această sesiune.",
+    "copyMessage": "Copiază răspunsul",
+    "copied": "Copiat",
+    "listen": "Intrare vocală",
+    "stopListening": "Oprește ascultarea",
+    "readAloud": "Citește cu voce tare",
+    "stopReading": "Oprește citirea",
+    "typing": "OJAS AI scrie...",
+    "welcomeTitle": "Namaste! Cum te pot ghida?",
+    "welcomeBody": "Întreabă în oricare dintre cele 22 de limbi acceptate. Nu inventez niciodată date oficiale, tarife sau numere de urgență.",
+    "followUpsTitle": "Întrebări sugerate",
+    "suggestionsTitle": "Încearcă să întrebi",
+    "errorGeneric": "Nu se poate obține un răspuns acum. Încearcă din nou.",
+    "errorNetwork": "Problemă de conexiune cu OJAS AI. Încearcă din nou.",
+    "errorOffline": "Se pare că ești offline. Verifică conexiunea.",
+    "errorRateLimit": "Prea multe mesaje într-un timp scurt. Așteaptă puțin.",
+    "errorEmpty": "Introdu o întrebare înainte de trimitere.",
+    "errorTooLong": "Mesajele sunt limitate la 1.000 de caractere.",
+    "retry": "Reîncearcă",
+    "voiceError": "Intrarea vocală nu a putut porni. Verifică permisiunile microfonului.",
+    "safetyLinkLabel": "Siguranță și contacte oficiale",
+    "youLabel": "Tu",
+    "assistantLabel": "OJAS AI",
+    "suggestions": [
+      "Ce face Kumbh special?",
+      "Cum ajung la Trimbakeshwar?",
+      "Unde pot găsi cazare?",
+      "Ce ar trebui să știe vizitatorii internaționali?",
+      "Unde este cel mai apropiat spital?",
+      "Ce ar trebui să iau cu mine la ghaturi?"
+    ]
+  }
+}

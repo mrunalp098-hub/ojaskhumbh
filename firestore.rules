@@ -1,0 +1,1095 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // -------------------------------------------------------------------------
+    // 1. Global Safety Net (Default Deny)
+    // -------------------------------------------------------------------------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // 2. Identity & Role Helpers (Never store roles on profiles)
+    // -------------------------------------------------------------------------
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrapAdmin() {
+      return isVerifiedUser() &&
+        request.auth.token.email == 'mrunalpawar073@gmail.com';
+    }
+
+    function hasRole(userId, role) {
+      return exists(/databases/$(database)/documents/user_roles/$(userId)) &&
+        get(/databases/$(database)/documents/user_roles/$(userId)).data.role == role;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        isBootstrapAdmin() ||
+        hasRole(request.auth.uid, 'admin')
+      );
+    }
+
+    function isModerator() {
+      return isSignedIn() && hasRole(request.auth.uid, 'moderator');
+    }
+
+    // -------------------------------------------------------------------------
+    // 3. Static Validation Primitives
+    // -------------------------------------------------------------------------
+    function isValidId(id) {
+      return id is string &&
+        id.size() >= 1 &&
+        id.size() <= 128 &&
+        id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidSlug(slug) {
+      return slug is string &&
+        slug.size() >= 1 &&
+        slug.size() <= 100 &&
+        slug.matches('^[a-z0-9\\-]+$');
+    }
+
+    function isValidTranslationId(id) {
+      return id is string &&
+        id.size() >= 5 &&
+        id.size() <= 200 &&
+        id.matches('^[a-z]{2}__[a-zA-Z0-9_\\-]+__[a-zA-Z0-9_.\\-]+$') &&
+        !id.matches('.*\\.\\..*');
+    }
+
+    function isValidTrackingHash(hash) {
+      return hash is string &&
+        hash.size() == 64 &&
+        hash.matches('^[a-f0-9]{64}$');
+    }
+
+    function isNonEmptyString(val, maxLen) {
+      return val is string && val.size() >= 1 && val.size() <= maxLen;
+    }
+
+    function isOptionalString(data, field, maxLen) {
+      return !(field in data) ||
+        data[field] == null ||
+        (data[field] is string && data[field].size() <= maxLen);
+    }
+
+    function isValidEmail(val) {
+      return val is string &&
+        val.size() >= 5 &&
+        val.size() <= 254 &&
+        val.matches('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$');
+    }
+
+    function isValidPhone(val) {
+      return val is string &&
+        val.size() >= 7 &&
+        val.size() <= 20 &&
+        val.matches('^\\+?[0-9\\s\\-\\(\\)]{7,20}$');
+    }
+
+    function isValidIsoDate(val) {
+      return val is string &&
+        val.size() == 10 &&
+        val.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$');
+    }
+
+    function isOptionalHttpsUrl(data, field) {
+      return !(field in data) ||
+        data[field] == null ||
+        (
+          data[field] is string &&
+          data[field].size() >= 9 &&
+          data[field].size() <= 1000 &&
+          data[field].matches('^https://[^\\s]+$')
+        );
+    }
+
+    function isOptionalSafeImagePath(data, field) {
+      return !(field in data) ||
+        data[field] == null ||
+        (
+          data[field] is string &&
+          data[field].size() >= 1 &&
+          data[field].size() <= 1000 &&
+          (
+            data[field].matches('^https://[^\\s]+$') ||
+            data[field].matches('^/src/assets/images/[a-zA-Z0-9_\\-\\.]+$')
+          )
+        );
+    }
+
+    function isSupportedLanguage(lang) {
+      return lang is string && lang in [
+        'en', 'fr', 'de', 'es', 'it', 'pt', 'nl',
+        'ru', 'uk', 'pl', 'el', 'sv', 'no', 'da',
+        'fi', 'cs', 'ro', 'hu', 'tr', 'hr', 'sr', 'bg'
+      ];
+    }
+
+    function isBoundedStringList(data, field, maxItems) {
+      return !(field in data) || (
+        data[field] is list &&
+        data[field].size() <= maxItems &&
+        (data[field].size() == 0 || (data[field][0] is string && data[field][0].size() <= 100))
+      );
+    }
+
+    function isBoundedMap(val, maxKeys) {
+      return val is map && val.size() <= maxKeys;
+    }
+
+    function isOptionalMap(data, field, maxKeys) {
+      return !(field in data) || (data[field] is map && data[field].size() <= maxKeys);
+    }
+
+    function isOptionalNumber(data, field, minVal, maxVal) {
+      return !(field in data) ||
+        data[field] == null ||
+        ((data[field] is int || data[field] is float) && data[field] >= minVal && data[field] <= maxVal);
+    }
+
+    function isOptionalTimestamp(data, field) {
+      return !(field in data) || data[field] == null || data[field] is timestamp;
+    }
+
+    function isValidRef(val, prefix) {
+      return val is string &&
+        val.size() == 15 &&
+        val.matches('^' + prefix + '-2027-[A-Z0-9]{6}$');
+    }
+
+    function isUnchangedOptionalField(field) {
+      return ((field in incoming()) == (field in existing())) &&
+        (!(field in existing()) || incoming()[field] == existing()[field]);
+    }
+
+    // -------------------------------------------------------------------------
+    // 4. Entity Validation Blueprints (Anti-Update-Gap)
+    // -------------------------------------------------------------------------
+    function isValidProfile(data, userId) {
+      return data.keys().hasAll(['id', 'fullName', 'preferredLanguage', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'fullName', 'preferredLanguage', 'createdAt']) &&
+        data.id == userId &&
+        isValidId(data.id) &&
+        isNonEmptyString(data.fullName, 200) &&
+        isSupportedLanguage(data.preferredLanguage) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidUserRole(data, userId) {
+      return data.keys().hasAll(['userId', 'role', 'updatedAt']) &&
+        data.keys().hasOnly(['userId', 'role', 'updatedAt']) &&
+        data.userId == userId &&
+        isValidId(data.userId) &&
+        data.role in ['admin', 'moderator', 'user'] &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidVisitorProfile(data) {
+      return data.keys().hasAll(['fullName', 'email', 'country', 'preferredLanguage', 'createdAt']) &&
+        data.keys().hasOnly([
+          'userId', 'fullName', 'email', 'country',
+          'preferredLanguage', 'interests', 'accommodationPreference', 'createdAt'
+        ]) &&
+        (!('userId' in data) || data.userId == null || isValidId(data.userId)) &&
+        isNonEmptyString(data.fullName, 200) &&
+        isValidEmail(data.email) &&
+        isNonEmptyString(data.country, 100) &&
+        isSupportedLanguage(data.preferredLanguage) &&
+        isBoundedStringList(data, 'interests', 20) &&
+        isOptionalString(data, 'accommodationPreference', 200) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidVisitorRegistration(data) {
+      return data.keys().hasAll([
+          'referenceId', 'visitorProfileId', 'arrivalLocation',
+          'arrivalDate', 'departureDate', 'numberOfVisitors', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'referenceId', 'visitorProfileId', 'arrivalLocation',
+          'arrivalDate', 'departureDate', 'numberOfVisitors', 'notes', 'createdAt'
+        ]) &&
+        isValidRef(data.referenceId, 'REG') &&
+        isValidId(data.visitorProfileId) &&
+        isNonEmptyString(data.arrivalLocation, 200) &&
+        isValidIsoDate(data.arrivalDate) &&
+        isValidIsoDate(data.departureDate) &&
+        data.departureDate >= data.arrivalDate &&
+        data.numberOfVisitors is int &&
+        data.numberOfVisitors >= 1 &&
+        data.numberOfVisitors <= 50 &&
+        isOptionalString(data, 'notes', 2000) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidVolunteerGroup(data) {
+      return data.keys().hasAll([
+          'referenceId', 'groupType', 'organizationName', 'representativeName',
+          'designation', 'email', 'phone', 'participantCount', 'status', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'referenceId', 'groupType', 'organizationName', 'representativeName',
+          'designation', 'email', 'phone', 'participantCount', 'status', 'createdAt'
+        ]) &&
+        isValidRef(data.referenceId, 'GRP') &&
+        data.groupType in ['college', 'company'] &&
+        isNonEmptyString(data.organizationName, 200) &&
+        isNonEmptyString(data.representativeName, 200) &&
+        isNonEmptyString(data.designation, 150) &&
+        isValidEmail(data.email) &&
+        isValidPhone(data.phone) &&
+        data.participantCount is int &&
+        data.participantCount >= 1 &&
+        data.participantCount <= 5000 &&
+        data.status in ['pending', 'under_review', 'approved', 'rejected'] &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidVolunteerApplication(data) {
+      return data.keys().hasAll([
+          'referenceId', 'category', 'fullName', 'email', 'phone',
+          'consent', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'referenceId', 'category', 'groupId', 'fullName', 'email', 'phone',
+          'details', 'skills', 'languages', 'interests', 'preferredDates',
+          'availability', 'consent', 'status', 'adminNotes', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidRef(data.referenceId, 'VOL') &&
+        data.category in ['college', 'corporate', 'individual'] &&
+        (!('groupId' in data) || data.groupId == null || isValidId(data.groupId)) &&
+        isNonEmptyString(data.fullName, 200) &&
+        isValidEmail(data.email) &&
+        isValidPhone(data.phone) &&
+        isOptionalMap(data, 'details', 30) &&
+        isBoundedStringList(data, 'skills', 20) &&
+        isBoundedStringList(data, 'languages', 22) &&
+        isBoundedStringList(data, 'interests', 20) &&
+        isOptionalString(data, 'preferredDates', 200) &&
+        isOptionalString(data, 'availability', 200) &&
+        data.consent is bool &&
+        data.consent == true &&
+        data.status in ['pending', 'under_review', 'approved', 'rejected'] &&
+        isOptionalString(data, 'adminNotes', 2000) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidVolunteerParticipant(data) {
+      return data.keys().hasAll(['groupId', 'fullName', 'email', 'phone', 'createdAt']) &&
+        data.keys().hasOnly(['groupId', 'fullName', 'email', 'phone', 'details', 'createdAt']) &&
+        isValidId(data.groupId) &&
+        isNonEmptyString(data.fullName, 200) &&
+        isValidEmail(data.email) &&
+        isValidPhone(data.phone) &&
+        isOptionalMap(data, 'details', 25) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidPartnershipInquiry(data) {
+      return data.keys().hasAll([
+          'referenceId', 'organizationName', 'organizationType', 'contactPerson',
+          'designation', 'email', 'phone', 'partnershipCategory', 'message',
+          'status', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'referenceId', 'organizationName', 'organizationType', 'contactPerson',
+          'designation', 'email', 'phone', 'partnershipCategory',
+          'proposedContribution', 'message', 'status', 'adminNotes', 'createdAt'
+        ]) &&
+        isValidRef(data.referenceId, 'PRT') &&
+        isNonEmptyString(data.organizationName, 200) &&
+        isNonEmptyString(data.organizationType, 120) &&
+        isNonEmptyString(data.contactPerson, 200) &&
+        isNonEmptyString(data.designation, 150) &&
+        isValidEmail(data.email) &&
+        isValidPhone(data.phone) &&
+        isNonEmptyString(data.partnershipCategory, 150) &&
+        isOptionalString(data, 'proposedContribution', 2000) &&
+        isNonEmptyString(data.message, 2000) &&
+        data.status in ['new', 'under_review', 'contacted', 'in_discussion', 'confirmed', 'declined', 'closed'] &&
+        isOptionalString(data, 'adminNotes', 2000) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSponsorCategory(data, categoryId) {
+      return data.keys().hasAll(['slug', 'name', 'sortOrder', 'createdAt']) &&
+        data.keys().hasOnly(['slug', 'name', 'sortOrder', 'createdAt']) &&
+        isValidSlug(data.slug) &&
+        data.slug == categoryId &&
+        isBoundedMap(data.name, 22) &&
+        data.name.size() >= 1 &&
+        data.sortOrder is int &&
+        data.sortOrder >= 0 &&
+        data.sortOrder <= 1000 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSponsor(data) {
+      return data.keys().hasAll(['categoryId', 'name', 'isVisible', 'isConfirmed', 'createdAt']) &&
+        data.keys().hasOnly([
+          'categoryId', 'name', 'logoUrl', 'websiteUrl',
+          'isVisible', 'isConfirmed', 'createdAt'
+        ]) &&
+        isValidId(data.categoryId) &&
+        isNonEmptyString(data.name, 200) &&
+        isOptionalHttpsUrl(data, 'logoUrl') &&
+        isOptionalHttpsUrl(data, 'websiteUrl') &&
+        data.isVisible is bool &&
+        data.isConfirmed is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidDestination(data, destinationId) {
+      return data.keys().hasAll(['slug', 'name', 'description', 'isPublished', 'createdAt']) &&
+        data.keys().hasOnly([
+          'slug', 'name', 'description', 'latitude', 'longitude',
+          'category', 'imageUrl', 'address', 'etiquette', 'whatToCarry',
+          'bestTime', 'isVerified', 'sourceUrl', 'isPublished', 'createdAt'
+        ]) &&
+        isValidSlug(data.slug) &&
+        data.slug == destinationId &&
+        isBoundedMap(data.name, 22) &&
+        data.name.size() >= 1 &&
+        isBoundedMap(data.description, 22) &&
+        data.description.size() >= 1 &&
+        isOptionalNumber(data, 'latitude', -90, 90) &&
+        isOptionalNumber(data, 'longitude', -180, 180) &&
+        isOptionalString(data, 'category', 100) &&
+        isOptionalSafeImagePath(data, 'imageUrl') &&
+        isOptionalString(data, 'address', 300) &&
+        isOptionalMap(data, 'etiquette', 22) &&
+        isOptionalMap(data, 'whatToCarry', 22) &&
+        isOptionalMap(data, 'bestTime', 22) &&
+        (!('isVerified' in data) || data.isVerified is bool) &&
+        isOptionalHttpsUrl(data, 'sourceUrl') &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidFacility(data, facilityId) {
+      return data.keys().hasAll([
+          'id', 'category', 'name', 'description', 'isVerified', 'isPublished', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'category', 'name', 'description', 'latitude', 'longitude',
+          'address', 'phone', 'accommodationType', 'area', 'priceRange',
+          'bookingUrl', 'isVerified', 'sourceUrl', 'isPublished', 'createdAt'
+        ]) &&
+        data.id == facilityId &&
+        isValidId(data.id) &&
+        data.category in [
+          'hospital', 'police', 'parking', 'toilet', 'food', 'drinking_water',
+          'transport_hub', 'accommodation', 'information_centre', 'ghat', 'temple', 'akhada'
+        ] &&
+        isBoundedMap(data.name, 22) &&
+        data.name.size() >= 1 &&
+        isBoundedMap(data.description, 22) &&
+        data.description.size() >= 1 &&
+        isOptionalNumber(data, 'latitude', -90, 90) &&
+        isOptionalNumber(data, 'longitude', -180, 180) &&
+        isOptionalString(data, 'address', 300) &&
+        (!('phone' in data) || data.phone == null || isValidPhone(data.phone)) &&
+        (!('accommodationType' in data) || data.accommodationType == null || data.accommodationType in ['hotel', 'dharamshala', 'guest_house']) &&
+        isOptionalString(data, 'area', 150) &&
+        isOptionalString(data, 'priceRange', 100) &&
+        isOptionalHttpsUrl(data, 'bookingUrl') &&
+        data.isVerified is bool &&
+        isOptionalHttpsUrl(data, 'sourceUrl') &&
+        (
+          data.isVerified == false ||
+          ('sourceUrl' in data && data.sourceUrl is string && data.sourceUrl.matches('^https://[^\\s]+$'))
+        ) &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidEmergencyContact(data, contactId) {
+      return data.keys().hasAll([
+          'id', 'label', 'phone', 'isVerified', 'sortOrder', 'isPublished', 'createdAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'label', 'phone', 'isVerified', 'sourceUrl', 'sortOrder', 'isPublished', 'createdAt'
+        ]) &&
+        data.id == contactId &&
+        isValidId(data.id) &&
+        isBoundedMap(data.label, 22) &&
+        data.label.size() >= 1 &&
+        data.phone is string &&
+        data.phone.size() >= 3 &&
+        data.phone.size() <= 20 &&
+        data.phone.matches('^\\+?[0-9\\s\\-\\(\\)]{3,20}$') &&
+        data.isVerified is bool &&
+        isOptionalHttpsUrl(data, 'sourceUrl') &&
+        data.sortOrder is int &&
+        data.sortOrder >= 0 &&
+        data.sortOrder <= 1000 &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidEvent(data, eventId) {
+      return data.keys().hasAll(['slug', 'title', 'description', 'isOfficial', 'isPublished', 'createdAt']) &&
+        data.keys().hasOnly([
+          'slug', 'title', 'description', 'explanation', 'visitorInstructions',
+          'location', 'startDate', 'endDate', 'isOfficial', 'isVerified',
+          'sourceUrl', 'isPublished', 'createdAt'
+        ]) &&
+        isValidSlug(data.slug) &&
+        data.slug == eventId &&
+        isBoundedMap(data.title, 22) &&
+        data.title.size() >= 1 &&
+        isBoundedMap(data.description, 22) &&
+        data.description.size() >= 1 &&
+        isOptionalMap(data, 'explanation', 22) &&
+        isOptionalMap(data, 'visitorInstructions', 22) &&
+        isOptionalString(data, 'location', 200) &&
+        isOptionalTimestamp(data, 'startDate') &&
+        isOptionalTimestamp(data, 'endDate') &&
+        (
+          !('startDate' in data) || !('endDate' in data) ||
+          data.startDate == null || data.endDate == null ||
+          data.endDate >= data.startDate
+        ) &&
+        data.isOfficial is bool &&
+        (!('isVerified' in data) || data.isVerified is bool) &&
+        isOptionalHttpsUrl(data, 'sourceUrl') &&
+        (
+          data.isOfficial == false ||
+          ('sourceUrl' in data && data.sourceUrl is string && data.sourceUrl.matches('^https://[^\\s]+$'))
+        ) &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidAnnouncement(data) {
+      return data.keys().hasAll(['title', 'body', 'isPublished', 'createdAt']) &&
+        data.keys().hasOnly(['title', 'body', 'isPublished', 'publishedAt', 'createdAt']) &&
+        isBoundedMap(data.title, 22) &&
+        data.title.size() >= 1 &&
+        isBoundedMap(data.body, 22) &&
+        data.body.size() >= 1 &&
+        data.isPublished is bool &&
+        isOptionalTimestamp(data, 'publishedAt') &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidAssistanceRequest(data) {
+      return data.keys().hasAll(['referenceId', 'type', 'name', 'email', 'phone', 'message', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['referenceId', 'type', 'name', 'email', 'phone', 'message', 'status', 'adminNotes', 'createdAt']) &&
+        isValidRef(data.referenceId, 'ASK') &&
+        data.type in ['support', 'lost_found', 'missing_person', 'other'] &&
+        isNonEmptyString(data.name, 200) &&
+        isValidEmail(data.email) &&
+        isValidPhone(data.phone) &&
+        isNonEmptyString(data.message, 2000) &&
+        data.status in ['open', 'in_progress', 'resolved', 'closed'] &&
+        isOptionalString(data, 'adminNotes', 2000) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidAuditLog(data, logId) {
+      return data.keys().hasAll(['id', 'userId', 'action', 'tableName', 'recordId', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'userId', 'userEmail', 'action', 'tableName', 'recordId', 'details', 'createdAt']) &&
+        data.id == logId &&
+        isValidId(data.id) &&
+        isValidId(data.userId) &&
+        isOptionalString(data, 'userEmail', 254) &&
+        isNonEmptyString(data.action, 80) &&
+        isNonEmptyString(data.tableName, 80) &&
+        isNonEmptyString(data.recordId, 200) &&
+        isOptionalMap(data, 'details', 25) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidFaq(data, faqId) {
+      return data.keys().hasAll(['id', 'question', 'answer', 'sortOrder', 'isPublished', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'question', 'answer', 'category', 'sortOrder', 'isPublished', 'createdAt']) &&
+        data.id == faqId &&
+        isValidId(data.id) &&
+        isBoundedMap(data.question, 22) &&
+        data.question.size() >= 1 &&
+        isBoundedMap(data.answer, 22) &&
+        data.answer.size() >= 1 &&
+        isOptionalString(data, 'category', 100) &&
+        data.sortOrder is int &&
+        data.sortOrder >= 0 &&
+        data.sortOrder <= 1000 &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidCulturalGuide(data, guideId) {
+      return data.keys().hasAll(['id', 'title', 'body', 'sortOrder', 'isPublished', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'title', 'body', 'section', 'sortOrder', 'isPublished', 'createdAt']) &&
+        data.id == guideId &&
+        isValidId(data.id) &&
+        isBoundedMap(data.title, 22) &&
+        data.title.size() >= 1 &&
+        isBoundedMap(data.body, 22) &&
+        data.body.size() >= 1 &&
+        isOptionalString(data, 'section', 100) &&
+        data.sortOrder is int &&
+        data.sortOrder >= 0 &&
+        data.sortOrder <= 1000 &&
+        data.isPublished is bool &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidStaffInvite(data, inviteId) {
+      return data.keys().hasAll(['id', 'email', 'role', 'invitedBy', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['id', 'email', 'role', 'invitedBy', 'status', 'createdAt']) &&
+        data.id == inviteId &&
+        isValidId(data.id) &&
+        isValidEmail(data.email) &&
+        data.role in ['admin', 'moderator'] &&
+        isValidId(data.invitedBy) &&
+        data.status in ['pending', 'accepted', 'revoked'] &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidFeedback(data) {
+      return data.keys().hasAll(['message', 'language', 'createdAt']) &&
+        data.keys().hasOnly(['message', 'rating', 'language', 'createdAt']) &&
+        isNonEmptyString(data.message, 2000) &&
+        (!('rating' in data) || data.rating == null || (data.rating is int && data.rating >= 1 && data.rating <= 5)) &&
+        isSupportedLanguage(data.language) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidTranslationEntry(data, translationId) {
+      return data.keys().hasAll(['language', 'namespace', 'key', 'value', 'createdAt']) &&
+        data.keys().hasOnly(['language', 'namespace', 'key', 'value', 'createdAt']) &&
+        isSupportedLanguage(data.language) &&
+        data.namespace is string &&
+        data.namespace.size() >= 1 &&
+        data.namespace.size() <= 64 &&
+        data.namespace.matches('^[a-zA-Z0-9_\\-]+$') &&
+        data.key is string &&
+        data.key.size() >= 1 &&
+        data.key.size() <= 128 &&
+        data.key.matches('^[a-zA-Z0-9_.\\-]+$') &&
+        translationId == data.language + '__' + data.namespace + '__' + data.key &&
+        isNonEmptyString(data.value, 2000) &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidApplicationTracking(data) {
+      return data.keys().hasAll(['referenceId', 'category', 'status', 'createdAt']) &&
+        data.keys().hasOnly(['referenceId', 'category', 'status', 'createdAt']) &&
+        isValidRef(data.referenceId, 'VOL') &&
+        data.category in ['college', 'corporate', 'individual'] &&
+        data.status in ['pending', 'under_review', 'approved', 'rejected'] &&
+        data.createdAt is timestamp;
+    }
+
+    // -------------------------------------------------------------------------
+    // 5. Profiles & Separate RBAC Roles
+    // -------------------------------------------------------------------------
+    match /profiles/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) &&
+        isOwner(userId) &&
+        isValidProfile(incoming(), userId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(userId) &&
+        isValidProfile(incoming(), userId) &&
+        incoming().id == existing().id &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'preferredLanguage']) &&
+        (isOwner(userId) || isAdmin());
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    match /user_roles/{userId} {
+      allow get: if isValidId(userId) && (isOwner(userId) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId) &&
+        isAdmin() &&
+        isValidUserRole(incoming(), userId) &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(userId) &&
+        isAdmin() &&
+        isValidUserRole(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['role', 'updatedAt']);
+      allow delete: if isValidId(userId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // 6. Visitor Profiles & Registrations
+    // -------------------------------------------------------------------------
+    match /visitor_profiles/{visitorProfileId} {
+      allow get: if isValidId(visitorProfileId) && (
+        isAdmin() ||
+        (isSignedIn() && existing().userId == request.auth.uid)
+      );
+      allow list: if isAdmin() || (isSignedIn() && existing().userId == request.auth.uid);
+      allow create: if isValidId(visitorProfileId) &&
+        isValidVisitorProfile(incoming()) &&
+        incoming().createdAt == request.time &&
+        (
+          (!isSignedIn() && (!('userId' in incoming()) || incoming().userId == null)) ||
+          (isSignedIn() && incoming().userId == request.auth.uid) ||
+          isAdmin()
+        );
+      allow update: if isValidId(visitorProfileId) &&
+        isValidVisitorProfile(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        isUnchangedOptionalField('userId') &&
+        (
+          (
+            isSignedIn() &&
+            'userId' in existing() &&
+            existing().userId == request.auth.uid &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'fullName', 'email', 'country', 'preferredLanguage',
+              'interests', 'accommodationPreference'
+            ])
+          ) ||
+          isAdmin()
+        );
+      allow delete: if isValidId(visitorProfileId) && isAdmin();
+    }
+
+    match /visitor_registrations/{registrationId} {
+      allow get: if isValidId(registrationId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(registrationId) &&
+        isValidVisitorRegistration(incoming()) &&
+        incoming().referenceId == registrationId &&
+        incoming().createdAt == request.time &&
+        exists(/databases/$(database)/documents/visitor_profiles/$(incoming().visitorProfileId));
+      allow update: if isValidId(registrationId) &&
+        isAdmin() &&
+        isValidVisitorRegistration(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().visitorProfileId == existing().visitorProfileId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'arrivalLocation', 'arrivalDate', 'departureDate', 'numberOfVisitors', 'notes'
+        ]);
+      allow delete: if isValidId(registrationId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // 7. Volunteers, Groups, Participants & Applications (doc ID = referenceId)
+    // -------------------------------------------------------------------------
+    match /volunteer_groups/{groupId} {
+      allow get: if isValidId(groupId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(groupId) &&
+        isValidVolunteerGroup(incoming()) &&
+        incoming().referenceId == groupId &&
+        incoming().status == 'pending' &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(groupId) &&
+        isAdmin() &&
+        isValidVolunteerGroup(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'groupType', 'organizationName', 'representativeName',
+          'designation', 'email', 'phone', 'participantCount', 'status'
+        ]);
+      allow delete: if isValidId(groupId) && isAdmin();
+    }
+
+    match /volunteer_applications/{applicationId} {
+      allow get: if isValidId(applicationId) && (isAdmin() || isModerator());
+      allow list: if isAdmin() || isModerator();
+      allow create: if isValidId(applicationId) &&
+        isValidVolunteerApplication(incoming()) &&
+        incoming().referenceId == applicationId &&
+        incoming().status == 'pending' &&
+        (!('adminNotes' in incoming()) || incoming().adminNotes == null || incoming().adminNotes == '') &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        (
+          !('groupId' in incoming()) ||
+          incoming().groupId == null ||
+          exists(/databases/$(database)/documents/volunteer_groups/$(incoming().groupId))
+        );
+      allow update: if isValidId(applicationId) &&
+        isValidVolunteerApplication(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().category == existing().category &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            isModerator() &&
+            !(existing().status in ['approved', 'rejected']) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          ) ||
+          (
+            isAdmin() &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'groupId', 'fullName', 'email', 'phone', 'details', 'skills',
+              'languages', 'interests', 'preferredDates', 'availability',
+              'consent', 'status', 'adminNotes', 'updatedAt'
+            ])
+          )
+        );
+      allow delete: if isValidId(applicationId) && isAdmin();
+    }
+
+    match /volunteer_participants/{participantId} {
+      allow get: if isValidId(participantId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(participantId) &&
+        isValidVolunteerParticipant(incoming()) &&
+        incoming().createdAt == request.time &&
+        exists(/databases/$(database)/documents/volunteer_groups/$(incoming().groupId));
+      allow update: if isValidId(participantId) &&
+        isAdmin() &&
+        isValidVolunteerParticipant(incoming()) &&
+        incoming().groupId == existing().groupId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'email', 'phone', 'details']);
+      allow delete: if isValidId(participantId) && isAdmin();
+    }
+
+    // PII-free status tracking lookup (atomic writeBatch with volunteer_applications)
+    match /application_tracking/{trackingHash} {
+      allow get: if isValidTrackingHash(trackingHash);
+      allow list: if isAdmin();
+      allow create: if isValidTrackingHash(trackingHash) &&
+        isValidApplicationTracking(incoming()) &&
+        incoming().status == 'pending' &&
+        incoming().createdAt == request.time &&
+        existsAfter(/databases/$(database)/documents/volunteer_applications/$(incoming().referenceId)) &&
+        getAfter(/databases/$(database)/documents/volunteer_applications/$(incoming().referenceId)).data.category == incoming().category;
+      allow update: if isValidTrackingHash(trackingHash) &&
+        isValidApplicationTracking(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().category == existing().category &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['status']) &&
+        (
+          isAdmin() ||
+          (isModerator() && !(existing().status in ['approved', 'rejected']))
+        );
+      allow delete: if isValidTrackingHash(trackingHash) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // 8. Partnership Inquiries, Assistance Requests & Feedback (Insert-Only)
+    // -------------------------------------------------------------------------
+    match /partnership_inquiries/{inquiryId} {
+      allow get: if isValidId(inquiryId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(inquiryId) &&
+        isValidPartnershipInquiry(incoming()) &&
+        incoming().referenceId == inquiryId &&
+        incoming().status == 'new' &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(inquiryId) &&
+        isAdmin() &&
+        isValidPartnershipInquiry(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'organizationName', 'organizationType', 'contactPerson', 'designation',
+          'email', 'phone', 'partnershipCategory', 'proposedContribution',
+          'message', 'status', 'adminNotes'
+        ]);
+      allow delete: if isValidId(inquiryId) && isAdmin();
+    }
+
+    match /assistance_requests/{requestId} {
+      allow get: if isValidId(requestId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(requestId) &&
+        isValidAssistanceRequest(incoming()) &&
+        incoming().referenceId == requestId &&
+        incoming().status == 'open' &&
+        (!('adminNotes' in incoming()) || incoming().adminNotes == null || incoming().adminNotes == '') &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(requestId) &&
+        isAdmin() &&
+        isValidAssistanceRequest(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['type', 'name', 'email', 'phone', 'message', 'status', 'adminNotes']);
+      allow delete: if isValidId(requestId) && isAdmin();
+    }
+
+    match /feedback/{feedbackId} {
+      allow get: if isValidId(feedbackId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(feedbackId) &&
+        isValidFeedback(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(feedbackId) &&
+        isAdmin() &&
+        isValidFeedback(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['message', 'rating', 'language']);
+      allow delete: if isValidId(feedbackId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // 9. Public Read-Only Content Tables (Admin Writes Only)
+    // -------------------------------------------------------------------------
+    match /sponsor_categories/{categoryId} {
+      allow get: if isValidSlug(categoryId);
+      allow list: if true;
+      allow create: if isValidSlug(categoryId) &&
+        isAdmin() &&
+        isValidSponsorCategory(incoming(), categoryId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidSlug(categoryId) &&
+        isAdmin() &&
+        isValidSponsorCategory(incoming(), categoryId) &&
+        incoming().slug == existing().slug &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['name', 'sortOrder']);
+      allow delete: if isValidSlug(categoryId) && isAdmin();
+    }
+
+    match /sponsors/{sponsorId} {
+      allow get: if isValidId(sponsorId) && (
+        (existing().isVisible == true && existing().isConfirmed == true) ||
+        isAdmin()
+      );
+      allow list: if (existing().isVisible == true && existing().isConfirmed == true) || isAdmin();
+      allow create: if isValidId(sponsorId) &&
+        isAdmin() &&
+        isValidSponsor(incoming()) &&
+        incoming().createdAt == request.time &&
+        exists(/databases/$(database)/documents/sponsor_categories/$(incoming().categoryId));
+      allow update: if isValidId(sponsorId) &&
+        isAdmin() &&
+        isValidSponsor(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        exists(/databases/$(database)/documents/sponsor_categories/$(incoming().categoryId)) &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'categoryId', 'name', 'logoUrl', 'websiteUrl', 'isVisible', 'isConfirmed'
+        ]);
+      allow delete: if isValidId(sponsorId) && isAdmin();
+    }
+
+    match /destinations/{destinationId} {
+      allow get: if isValidSlug(destinationId) && (
+        existing().isPublished == true || isAdmin()
+      );
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidSlug(destinationId) &&
+        isAdmin() &&
+        isValidDestination(incoming(), destinationId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidSlug(destinationId) &&
+        isAdmin() &&
+        isValidDestination(incoming(), destinationId) &&
+        incoming().slug == existing().slug &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'name', 'description', 'latitude', 'longitude', 'category',
+          'imageUrl', 'address', 'etiquette', 'whatToCarry', 'bestTime',
+          'isVerified', 'sourceUrl', 'isPublished'
+        ]);
+      allow delete: if isValidSlug(destinationId) && isAdmin();
+    }
+
+    match /facilities/{facilityId} {
+      allow get: if isValidId(facilityId) && (
+        existing().isPublished == true || isAdmin()
+      );
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(facilityId) &&
+        isAdmin() &&
+        isValidFacility(incoming(), facilityId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(facilityId) &&
+        isAdmin() &&
+        isValidFacility(incoming(), facilityId) &&
+        incoming().id == existing().id &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'category', 'name', 'description', 'latitude', 'longitude',
+          'address', 'phone', 'accommodationType', 'area', 'priceRange',
+          'bookingUrl', 'isVerified', 'sourceUrl', 'isPublished'
+        ]);
+      allow delete: if isValidId(facilityId) && isAdmin();
+    }
+
+    match /emergency_contacts/{contactId} {
+      allow get: if isValidId(contactId) && (
+        existing().isPublished == true || isAdmin()
+      );
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(contactId) &&
+        isAdmin() &&
+        isValidEmergencyContact(incoming(), contactId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(contactId) &&
+        isAdmin() &&
+        isValidEmergencyContact(incoming(), contactId) &&
+        incoming().id == existing().id &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'label', 'phone', 'isVerified', 'sourceUrl', 'sortOrder', 'isPublished'
+        ]);
+      allow delete: if isValidId(contactId) && isAdmin();
+    }
+
+    match /events/{eventId} {
+      allow get: if isValidSlug(eventId) && (
+        existing().isPublished == true || isAdmin()
+      );
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidSlug(eventId) &&
+        isAdmin() &&
+        isValidEvent(incoming(), eventId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidSlug(eventId) &&
+        isAdmin() &&
+        isValidEvent(incoming(), eventId) &&
+        incoming().slug == existing().slug &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'description', 'explanation', 'visitorInstructions',
+          'location', 'startDate', 'endDate', 'isOfficial', 'isVerified',
+          'sourceUrl', 'isPublished'
+        ]);
+      allow delete: if isValidSlug(eventId) && isAdmin();
+    }
+
+    match /announcements/{announcementId} {
+      allow get: if isValidId(announcementId) && (
+        existing().isPublished == true || isAdmin()
+      );
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(announcementId) &&
+        isAdmin() &&
+        isValidAnnouncement(incoming()) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(announcementId) &&
+        isAdmin() &&
+        isValidAnnouncement(incoming()) &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'body', 'isPublished', 'publishedAt'
+        ]);
+      allow delete: if isValidId(announcementId) && isAdmin();
+    }
+
+    match /translations/{translationId} {
+      allow get: if isValidTranslationId(translationId);
+      allow list: if true;
+      allow create: if isValidTranslationId(translationId) &&
+        isAdmin() &&
+        isValidTranslationEntry(incoming(), translationId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidTranslationId(translationId) &&
+        isAdmin() &&
+        isValidTranslationEntry(incoming(), translationId) &&
+        incoming().language == existing().language &&
+        incoming().namespace == existing().namespace &&
+        incoming().key == existing().key &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['value']);
+      allow delete: if isValidTranslationId(translationId) && isAdmin();
+    }
+
+    // -------------------------------------------------------------------------
+    // 10. Immutable Audit Log, FAQs, Cultural Guides & Staff Invites
+    // -------------------------------------------------------------------------
+    match /audit_log/{logId} {
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId) &&
+        isValidAuditLog(incoming(), logId) &&
+        incoming().userId == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        (
+          isAdmin() ||
+          (
+            isModerator() &&
+            incoming().tableName == 'volunteer_applications' &&
+            incoming().action == 'status_change'
+          )
+        );
+      allow update, delete: if false;
+    }
+
+    match /faqs/{faqId} {
+      allow get: if isValidId(faqId) && (existing().isPublished == true || isAdmin());
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(faqId) &&
+        isAdmin() &&
+        isValidFaq(incoming(), faqId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(faqId) &&
+        isAdmin() &&
+        isValidFaq(incoming(), faqId) &&
+        incoming().id == existing().id &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'question', 'answer', 'category', 'sortOrder', 'isPublished'
+        ]);
+      allow delete: if isValidId(faqId) && isAdmin();
+    }
+
+    match /cultural_guides/{guideId} {
+      allow get: if isValidId(guideId) && (existing().isPublished == true || isAdmin());
+      allow list: if existing().isPublished == true || isAdmin();
+      allow create: if isValidId(guideId) &&
+        isAdmin() &&
+        isValidCulturalGuide(incoming(), guideId) &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(guideId) &&
+        isAdmin() &&
+        isValidCulturalGuide(incoming(), guideId) &&
+        incoming().id == existing().id &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'body', 'section', 'sortOrder', 'isPublished'
+        ]);
+      allow delete: if isValidId(guideId) && isAdmin();
+    }
+
+    match /staff_invites/{inviteId} {
+      allow get: if isValidId(inviteId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(inviteId) &&
+        isAdmin() &&
+        isValidStaffInvite(incoming(), inviteId) &&
+        incoming().invitedBy == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update: if isValidId(inviteId) &&
+        isAdmin() &&
+        isValidStaffInvite(incoming(), inviteId) &&
+        incoming().id == existing().id &&
+        incoming().invitedBy == existing().invitedBy &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['role', 'status']);
+      allow delete: if isValidId(inviteId) && isAdmin();
+    }
+  }
+}
