@@ -41,7 +41,7 @@ export function EventDetailPage() {
     return (
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
-          <div className="h-64 animate-pulse rounded-2xl border border-hairline bg-white" />
+          <div className="h-64 animate-pulse rounded-lg border border-hairline bg-white" />
         </Container>
       </div>
     );
@@ -51,7 +51,7 @@ export function EventDetailPage() {
     return (
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
-          <div className="rounded-2xl border border-hairline bg-white px-6 py-14 text-center">
+          <div className="rounded-lg border border-hairline bg-white px-6 py-14 text-center">
             <p className="font-sans text-sm text-ink-muted">{t('eventsPage.errorBody')}</p>
             <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-5">
               {t('common.retry')}
@@ -66,7 +66,7 @@ export function EventDetailPage() {
     return (
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
-          <div className="rounded-2xl border border-hairline bg-white px-6 py-16 text-center">
+          <div className="rounded-lg border border-hairline bg-white px-6 py-16 text-center">
             <Calendar aria-hidden="true" className="mx-auto h-8 w-8 text-ink-subtle" />
             <h1 className="mt-4 font-serif text-3xl font-medium text-brand-deep">
               {t('eventsPage.notFoundTitle')}
@@ -105,7 +105,7 @@ export function EventDetailPage() {
           <span>{t('eventsPage.backToCalendar')}</span>
         </Link>
 
-        <article className="mt-6 rounded-3xl border border-hairline bg-white p-6 sm:p-10">
+        <article className="mt-6 rounded-lg border border-hairline bg-white p-6 sm:p-10">
           <div className="flex flex-wrap items-center gap-3">
             <span className="font-sans text-xs font-semibold tracking-wider text-saffron uppercase">
               {startDate

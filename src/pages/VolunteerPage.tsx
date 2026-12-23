@@ -81,8 +81,8 @@ export function VolunteerPage() {
               const Icon = OPPORTUNITY_ICONS[id];
               return (
                 <Reveal key={id} delay={0.04 * (idx % 6)}>
-                  <article className="flex h-full flex-col rounded-2xl border border-hairline bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/60 hover:shadow-sm">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand/7 text-brand">
+                  <article className="flex h-full flex-col rounded-lg border border-hairline bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-gold/60">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-brand/7 text-brand">
                       <Icon aria-hidden="true" className="h-5 w-5" />
                     </div>
                     <h3 className="mt-5 font-serif text-xl font-medium text-brand-deep">
@@ -98,7 +98,7 @@ export function VolunteerPage() {
           </div>
         </section>
 
-        <section className="mt-16 rounded-2xl border border-hairline bg-white p-7 sm:p-10">
+        <section className="mt-16 rounded-lg border border-hairline bg-white p-7 sm:p-10">
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             <div id="college" className="scroll-mt-28">
               <div className="flex items-center gap-2.5 text-brand">

@@ -479,7 +479,7 @@ export function AdminVolunteersPage() {
       </div>
 
       {/* Filters */}
-      <div className="grid gap-3 rounded-xl border border-hairline bg-white p-4 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid gap-3 rounded-lg border border-hairline bg-white p-4 sm:grid-cols-2 lg:grid-cols-5">
         <div className="relative">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-subtle" aria-hidden="true" />
           <input
@@ -531,7 +531,7 @@ export function AdminVolunteersPage() {
 
       {/* Bulk actions bar */}
       {tab !== 'groups' && selectedIds.size > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-brand/20 bg-brand/[0.04] px-4 py-3">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-brand/20 bg-brand/[0.04] px-4 py-3">
           <span className="text-xs font-semibold text-brand-deep">
             {selectedIds.size} application{selectedIds.size === 1 ? '' : 's'} selected
           </span>

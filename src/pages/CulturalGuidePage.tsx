@@ -55,7 +55,7 @@ export function CulturalGuidePage() {
             <section
               key={id}
               id={id}
-              className="rounded-2xl border border-hairline bg-white p-6 scroll-mt-28"
+              className="rounded-lg border border-hairline bg-white p-6 scroll-mt-28"
             >
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-ivory text-saffron">
                 <Icon aria-hidden="true" className="h-5 w-5" />
@@ -102,7 +102,7 @@ export function CulturalGuidePage() {
           ) : (
             <dl className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {filteredTerms.map((key) => (
-                <div key={key} className="rounded-2xl border border-hairline bg-white p-5">
+                <div key={key} className="rounded-lg border border-hairline bg-white p-5">
                   <dt className="font-serif text-lg font-medium text-brand-deep">
                     {t(`guidePage.glossary.${key}.term`)}
                   </dt>

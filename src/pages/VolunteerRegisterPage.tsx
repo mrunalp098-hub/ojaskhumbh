@@ -43,7 +43,7 @@ export function VolunteerRegisterPage() {
           </Button>
         </div>
 
-        <p className="mt-5 rounded-xl border border-gold/30 bg-white px-4 py-3 font-sans text-xs sm:text-sm leading-relaxed text-ink-muted">
+        <p className="mt-5 rounded-lg border border-gold/30 bg-white px-4 py-3 font-sans text-xs sm:text-sm leading-relaxed text-ink-muted">
           {t('volunteerRegister.noteNoBenefits')}
         </p>
 
@@ -61,14 +61,14 @@ export function VolunteerRegisterPage() {
                 role="radio"
                 aria-checked={active}
                 onClick={() => setSelectedPath(id)}
-                className={`flex flex-col items-start rounded-2xl border p-6 text-left transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron ${
+                className={`flex flex-col items-start rounded-lg border p-6 text-left transition-all duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron ${
                   active
-                    ? 'border-brand bg-brand text-white shadow-md'
-                    : 'border-hairline bg-white text-brand-deep hover:border-gold hover:shadow-xs'
+                    ? 'border-brand bg-brand text-white'
+                    : 'border-hairline bg-white text-brand-deep hover:border-gold'
                 }`}
               >
                 <div
-                  className={`flex h-11 w-11 items-center justify-center rounded-xl ${
+                  className={`flex h-11 w-11 items-center justify-center rounded-lg ${
                     active ? 'bg-white/15 text-gold-light' : 'bg-brand/7 text-brand'
                   }`}
                 >
@@ -101,7 +101,7 @@ export function VolunteerRegisterPage() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.25, ease: 'easeOut' }}
-              className="mt-10 rounded-2xl border border-hairline bg-white p-6 sm:p-9 shadow-xs"
+              className="mt-10 rounded-lg border border-hairline bg-white p-6 sm:p-9"
             >
               {selectedPath === 'college' && (
                 <div>
@@ -112,7 +112,7 @@ export function VolunteerRegisterPage() {
                     <div
                       role="tablist"
                       aria-label={t('volunteerRegister.collegeMode.label')}
-                      className="inline-flex flex-wrap gap-2 rounded-xl border border-hairline bg-ivory p-1.5"
+                      className="inline-flex flex-wrap gap-2 rounded-lg border border-hairline bg-ivory p-1.5"
                     >
                       {(['individual', 'group'] as const).map((mode) => {
                         const active = collegeMode === mode;
@@ -125,7 +125,7 @@ export function VolunteerRegisterPage() {
                             onClick={() => setCollegeMode(mode)}
                             className={`rounded-lg px-4 py-2 font-sans text-sm font-medium transition-all cursor-pointer ${
                               active
-                                ? 'bg-brand text-white shadow-xs'
+                                ? 'bg-brand text-white'
                                 : 'text-ink-muted hover:text-brand-deep'
                             }`}
                           >

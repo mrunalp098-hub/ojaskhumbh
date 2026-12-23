@@ -80,7 +80,7 @@ export function ParticipantListEditor<TForm extends FieldValues>({
   };
 
   return (
-    <div className="rounded-2xl border border-hairline bg-ivory/60 p-5 sm:p-6">
+    <div className="rounded-lg border border-hairline bg-ivory/60 p-5 sm:p-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h3 className="font-serif text-lg sm:text-xl font-medium text-brand-deep">
@@ -109,7 +109,7 @@ export function ParticipantListEditor<TForm extends FieldValues>({
           return (
             <div
               key={field.id}
-              className="rounded-xl border border-hairline bg-white p-4 sm:p-5"
+              className="rounded-lg border border-hairline bg-white p-4 sm:p-5"
             >
               <div className="mb-3 flex items-center justify-between gap-3">
                 <span className="font-sans text-xs font-semibold uppercase tracking-[0.12em] text-ink-subtle">

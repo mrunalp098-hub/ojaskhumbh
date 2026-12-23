@@ -1,6 +1,8 @@
 import {
   GoogleAuthProvider,
   createUserWithEmailAndPassword,
+  multiFactor,
+  sendEmailVerification,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
@@ -10,6 +12,54 @@ import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
 import { normalizeLanguageCode, type LanguageCode } from '../i18n/languages';
 import { AppRole, COLLECTIONS, type Profile, type UserRole } from '../types/database';
 import { OperationType, auth, db, handleFirestoreError } from './firebase';
+import { validateStrongPassword } from './matchingEngine';
+
+const LOGIN_THROTTLE_WINDOW_MS = 15 * 60 * 1000;
+const LOGIN_MAX_FAILURES = 5;
+const loginFailures = new Map<string, { count: number; lockedUntil: number }>();
+
+export function isLoginThrottled(email: string): { throttled: boolean; retryAfterSec: number } {
+  const key = email.trim().toLowerCase();
+  const entry = loginFailures.get(key);
+  if (!entry) return { throttled: false, retryAfterSec: 0 };
+  const remainingMs = entry.lockedUntil - Date.now();
+  if (remainingMs > 0) {
+    return { throttled: true, retryAfterSec: Math.ceil(remainingMs / 1000) };
+  }
+  if (entry.lockedUntil > 0 && remainingMs <= 0) {
+    loginFailures.delete(key);
+  }
+  return { throttled: false, retryAfterSec: 0 };
+}
+
+export function recordLoginFailure(email: string): void {
+  const key = email.trim().toLowerCase();
+  const current = loginFailures.get(key) ?? { count: 0, lockedUntil: 0 };
+  const nextCount = current.count + 1;
+  loginFailures.set(key, {
+    count: nextCount,
+    lockedUntil: nextCount >= LOGIN_MAX_FAILURES ? Date.now() + LOGIN_THROTTLE_WINDOW_MS : 0,
+  });
+}
+
+export function clearLoginFailures(email: string): void {
+  loginFailures.delete(email.trim().toLowerCase());
+}
+
+export function isMfaEnrolled(user: User | null): boolean {
+  if (!user) return false;
+  try {
+    return multiFactor(user).enrolledFactors.length > 0;
+  } catch {
+    return false;
+  }
+}
+
+export async function sendVerificationEmailSafe(user: User): Promise<void> {
+  if (!user.emailVerified) {
+    await sendEmailVerification(user);
+  }
+}
 
 /**
  * Auto-creates a user profile document on first sign-in / signup.
@@ -47,13 +97,19 @@ export async function signUpWithEmail(
   fullName: string,
   preferredLanguage: LanguageCode = 'en',
 ): Promise<User> {
+  const strength = validateStrongPassword(password);
+  if (!strength.valid) {
+    throw new Error(strength.issues[0] ?? 'Password does not meet security requirements.');
+  }
   const credential = await createUserWithEmailAndPassword(auth, email.trim(), password);
   await ensureUserProfile(credential.user, fullName, preferredLanguage);
+  await sendVerificationEmailSafe(credential.user).catch(() => {});
   return credential.user;
 }
 
 export async function signInWithEmail(email: string, password: string): Promise<User> {
   const credential = await signInWithEmailAndPassword(auth, email.trim(), password);
+  clearLoginFailures(email);
   await ensureUserProfile(credential.user);
   return credential.user;
 }

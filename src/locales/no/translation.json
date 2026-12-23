@@ -3,8 +3,8 @@
     "description": "Der hver reise finner veiledning. Oppdag tradisjonene, de hellige stedene og den tidløse åndeligheten under Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar."
   },
   "brand": {
-    "name": "OJAS 360",
-    "fullTitle": "OJAS 360 – Din komplette Kumbh-ledsager",
+    "name": "OjasKumbh 360",
+    "fullTitle": "OjasKumbh 360 – Din komplette Kumbh-ledsager",
     "tagline": "Der hver reise finner veiledning.",
     "event": "Simhastha Kumbh Mela 2027",
     "location": "Nashik – Trimbakeshwar | Maharashtra, India"
@@ -196,15 +196,16 @@
       }
     },
     "social": {
-      "instagram": "OJAS 360 på Instagram",
-      "youtube": "OJAS 360 på YouTube",
-      "x": "OJAS 360 på X",
-      "linkedin": "OJAS 360 på LinkedIn"
+      "instagram": "OjasKumbh 360 på Instagram",
+      "youtube": "OjasKumbh 360 på YouTube",
+      "x": "OjasKumbh 360 på X",
+      "linkedin": "OjasKumbh 360 på LinkedIn"
     },
     "legal": {
       "privacy": "Personvern",
       "terms": "Vilkår og betingelser",
-      "copyright": "© {{year}} OJAS 360. Alle rettigheter forbeholdt."
+      "copyright": "© {{year}} OjasKumbh 360. Alle rettigheter forbeholdt.",
+      "cookies": "Informasjonskapsler"
     }
   },
   "common": {
@@ -279,7 +280,7 @@
   "errors": {
     "generic": "Noe gikk galt. Vennligst prøv igjen.",
     "notFoundTitle": "Side ikke funnet",
-    "notFoundDescription": "Siden du leter etter kan ha blitt flyttet eller er fortsatt under forberedelse. Gå tilbake til forsiden til OJAS 360.",
+    "notFoundDescription": "Siden du leter etter kan ha blitt flyttet eller er fortsatt under forberedelse. Gå tilbake til forsiden til OjasKumbh 360.",
     "network": "Kan ikke koble til akkurat nå. Sjekk tilkoblingen din."
   },
   "pages": {
@@ -392,8 +393,8 @@
     },
     "about": {
       "eyebrow": "Om oss",
-      "title": "Visjonen bak OJAS 360",
-      "description": "OJAS 360 utformes som en rolig, moderne ledsager for gjester under Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar.",
+      "title": "Visjonen bak OjasKumbh 360",
+      "description": "OjasKumbh 360 utformes som en rolig, moderne ledsager for gjester under Simhastha Kumbh Mela 2027 i Nashik og Trimbakeshwar.",
       "highlights": {
         "mission": {
           "title": "Om Kumbh",
@@ -417,7 +418,7 @@
     "terms": {
       "eyebrow": "Juridisk",
       "title": "Vilkår og betingelser",
-      "description": "Fullstendige vilkår for bruk av OJAS 360 blir publisert her før offentlig lansering."
+      "description": "Fullstendige vilkår for bruk av OjasKumbh 360 blir publisert her før offentlig lansering."
     }
   },
   "volunteerPage": {
@@ -584,8 +585,8 @@
   "partnersPage": {
     "eyebrow": "Partnere",
     "title": "Sammen gjør vi det mulig.",
-    "subtitle": "OJAS 360 samarbeider med ansvarlige organisasjoner, hotellgrupper og institusjoner for å ta imot gjester i Nashik og Trimbakeshwar.",
-    "cta": "Bli partner med OJAS 360",
+    "subtitle": "OjasKumbh 360 samarbeider med ansvarlige organisasjoner, hotellgrupper og institusjoner for å ta imot gjester i Nashik og Trimbakeshwar.",
+    "cta": "Bli partner med OjasKumbh 360",
     "placeholderTile": "Din organisasjon her",
     "categoriesNote": "Bekreftede partnere vises her når de er godkjent og publisert.",
     "categories": {
@@ -599,7 +600,7 @@
   },
   "partnerInquire": {
     "eyebrow": "Partnerhenvendelse",
-    "title": "Bli partner med OJAS 360",
+    "title": "Bli partner med OjasKumbh 360",
     "subtitle": "Del hvordan organisasjonen din ønsker å bidra til gjestfrihet, besøksstøtte, teknologi eller kultur under Simhastha Kumbh.",
     "fields": {
       "organizationName": "Organisasjonsnavn",
@@ -775,7 +776,7 @@
     "exploreDestination": "Explore destination",
     "backToDiscover": "Back to Discover",
     "emptyTitle": "Destinations will appear here soon.",
-    "emptyBody": "Published destinations from the OJAS 360 directory will be shown here once added by administrators.",
+    "emptyBody": "Published destinations from the OjasKumbh 360 directory will be shown here once added by administrators.",
     "errorBody": "Unable to load destinations right now. Please try again.",
     "notFoundTitle": "Destination not found",
     "notFoundBody": "This destination may not be published yet or the link may have changed.",
@@ -1017,7 +1018,7 @@
   "ai": {
     "eyebrow": "OJAS AI",
     "title": "Din Personlige Kumbh-guide",
-    "subtitle": "Still enkle spørsmål om tradisjoner, steder, reiseforberedelser, etikette og bruk av OJAS 360 på ditt språk.",
+    "subtitle": "Still enkle spørsmål om tradisjoner, steder, reiseforberedelser, etikette og bruk av OjasKumbh 360 på ditt språk.",
     "fabLabel": "Spør OJAS AI",
     "panelTitle": "OJAS AI Assistent",
     "openFullPage": "Åpne full side",
@@ -1062,5 +1063,487 @@
       "Hvor er nærmeste sykehus?",
       "Hva bør jeg ta med til ghatene?"
     ]
+  },
+  "seo": {
+    "home": {
+      "title": "Your Complete Kumbh Companion",
+      "description": "Where Every Journey Finds Guidance. Discover the traditions, sacred destinations, and timeless spirituality of the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027."
+    },
+    "discover": {
+      "title": "Discover Sacred Destinations",
+      "description": "Explore Ramkund, Trimbakeshwar Jyotirlinga, Panchavati, Kushavarta Kund, and the Godavari Ghats with etiquette tips and orientation."
+    },
+    "map": {
+      "title": "Interactive Map & Facilities",
+      "description": "Browse verified destinations, hospitals, police stations, drinking water points, transit hubs, and visitor facilities around Nashik and Trimbakeshwar."
+    },
+    "ai": {
+      "title": "OJAS AI Visitor Companion",
+      "description": "Ask multilingual questions about Kumbh traditions, cultural etiquette, destinations, and visitor preparation across 22 languages."
+    },
+    "events": {
+      "title": "Events & Snan Calendar",
+      "description": "Check official and announced schedules for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027, labeled clearly with verification status."
+    },
+    "experiences": {
+      "title": "Experiences",
+      "description": "Discover the sacred ghats, ancient Akhadas, and living cultural heritage along the Godavari river."
+    },
+    "guide": {
+      "title": "Cultural Guide & Etiquette",
+      "description": "Essential guidance on temple dress codes, photography etiquette, riverfront respect, and local customs for international visitors."
+    },
+    "plan": {
+      "title": "Plan Your Visit",
+      "description": "Prepare your journey with onboarding guidance, accommodation areas, transportation options, and visitor support resources."
+    },
+    "onboarding": {
+      "title": "Visitor Registration",
+      "description": "Share your travel dates, language preference, and interests to help plan your visit to Simhastha Kumbh Mela 2027."
+    },
+    "stay": {
+      "title": "Accommodation",
+      "description": "Browse hotels, dharamshalas, and guest houses across Nashik and Trimbakeshwar with verification labels."
+    },
+    "transport": {
+      "title": "Transportation & Arrival",
+      "description": "General arrival guidance by air, rail, bus, and local transit for reaching Nashik and Trimbakeshwar."
+    },
+    "safety": {
+      "title": "Safety & Visitor Support",
+      "description": "Access verified emergency contacts, safety tips, location sharing, and official assistance resources."
+    },
+    "safetyRequest": {
+      "title": "Assistance & Lost and Found",
+      "description": "Submit a visitor assistance, lost and found, or inquiry request to the OjasKumbh 360 support team."
+    },
+    "volunteer": {
+      "title": "Volunteer Program",
+      "description": "Join as an individual, college, or corporate volunteer to welcome and assist visitors during Simhastha Kumbh Mela 2027."
+    },
+    "volunteerRegister": {
+      "title": "Volunteer Registration",
+      "description": "Register as an individual, college group, or corporate volunteer team for OjasKumbh 360."
+    },
+    "volunteerTrack": {
+      "title": "Track Volunteer Application",
+      "description": "Check the current review status of your volunteer application using your reference ID and email address."
+    },
+    "partners": {
+      "title": "Partners & Sponsors",
+      "description": "Explore officially confirmed partner organizations supporting visitor guidance and hospitality on OjasKumbh 360."
+    },
+    "partnerInquire": {
+      "title": "Partnership Inquiry",
+      "description": "Submit a sponsorship, institutional, or civic partnership inquiry to the OjasKumbh 360 team."
+    },
+    "about": {
+      "title": "About OjasKumbh 360",
+      "description": "Learn about the mission, visitor guidance philosophy, and support resources behind OjasKumbh 360."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Learn what data OjasKumbh 360 collects, how it is processed and retained, third-party processors, and how to request data deletion."
+    },
+    "terms": {
+      "title": "Terms and Conditions",
+      "description": "Review the terms governing use of the OjasKumbh 360 website, information accuracy notices, and visitor submissions."
+    },
+    "cookies": {
+      "title": "Cookie & Storage Notice",
+      "description": "See how OjasKumbh 360 uses essential and optional browser storage and manage your preferences."
+    },
+    "assistanceRequest": {
+      "title": "Request Volunteer Assistance",
+      "description": "Request verified, language-matched volunteer guidance at public venues for Simhastha Kumbh Mela 2027."
+    },
+    "orgDashboard": {
+      "title": "Organization Dashboard",
+      "description": "Organization-scoped workspace for volunteer CSV import, verification tracking, and shift scheduling."
+    },
+    "orgRegister": {
+      "title": "Register Organization",
+      "description": "Register your college, company, or NGO to deploy verified 18+ volunteers for OjasKumbh 360."
+    },
+    "verifyVolunteer": {
+      "title": "Verify Volunteer ID",
+      "description": "Public-safe QR verification showing only volunteer first name, organization, status, and validity."
+    },
+    "volunteerDashboard": {
+      "title": "Volunteer Dashboard",
+      "description": "Track verification stage, access your QR Digital ID, manage shifts, and coordinate in public locations."
+    },
+    "volunteerOnboarding": {
+      "title": "Volunteer Onboarding (18+)",
+      "description": "Complete 18+ onboarding, safeguarding briefing, and quiz to join OjasKumbh 360 as a verified volunteer."
+    }
+  },
+  "cookies": {
+    "bannerLabel": "Informasjonskapsler",
+    "bannerText": "Vi bruker valgfri lagring kun for bekvemmelighet. Nødvendig lagring for språk, sikkerhet og skjemaer er alltid aktiv.",
+    "learnMore": "Les mer",
+    "accept": "Godta",
+    "decline": "Avslå"
+  },
+  "legal": {
+    "placeholderNoticeTitle": "Pre-launch legal placeholder notice",
+    "controllerPlaceholder": "Organisation: [ORGANISATION_NAME] | Contact Email: [CONTACT_EMAIL] | Address: [POSTAL_ADDRESS]",
+    "privacy": {
+      "eyebrow": "Legal",
+      "title": "Privacy Policy",
+      "updated": "Last updated: [LAUNCH_DATE]",
+      "intro": "This Privacy Policy explains how [ORGANISATION_NAME] collects, uses, protects, and deletes personal information when you use OjasKumbh 360.",
+      "sections": {
+        "collected": {
+          "title": "1. Data We Collect",
+          "body": "We collect only the information you submit voluntarily: (a) Visitor Onboarding Data (name, email, country, preferred language, travel dates, group size, accommodation preferences, interests, and notes); (b) Volunteer Data (name, email, phone, organization, category, skills, languages, availability, and consent); (c) Partner Inquiry Data (organization details, contact person, email, phone, and proposal message); (d) Support & Deletion Requests (name, email, phone, and request message); and (e) AI Chat Data (temporary session messages stored only in your browser sessionStorage, plus anonymous server metadata such as language code, topic category, and message length—never chat text or personal data in server logs)."
+        },
+        "purpose": {
+          "title": "2. Purpose of Processing",
+          "body": "We use submitted data solely to coordinate visitor guidance, review volunteer and group applications, manage application tracking status, respond to partnership inquiries, handle support and data deletion requests, improve multilingual content, and keep the platform secure."
+        },
+        "access": {
+          "title": "3. Who Can Access Your Data",
+          "body": "Personal submissions are isolated from public access by database security rules. Authorized administrators can access operational records, while moderators can access and update volunteer applications only. We do not sell personal information."
+        },
+        "retention": {
+          "title": "4. Data Retention",
+          "body": "We retain records only as long as necessary to support the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027, fulfill legal obligations, or complete active requests, after which records are archived or deleted according to [RETENTION_POLICY_PERIOD]. Temporary AI chat transcripts clear automatically when your browser tab closes or when you click Delete conversation."
+        },
+        "processors": {
+          "title": "5. Third-Party Processors",
+          "body": "To operate OjasKumbh 360 reliably, we use trusted service providers: Firebase (Google Cloud Firestore, Authentication, and Cloud Storage) for database, access control, and media storage; cloud application hosting for serving the website and API routes; Google Gemini API for server-side AI responses (when live AI is enabled; never sent directly from your browser); and Mapbox (when VITE_MAPBOX_TOKEN is configured) for optional interactive map tiles."
+        },
+        "rights": {
+          "title": "6. Your Rights & Data Deletion",
+          "body": "You may request access, correction, or deletion of your personal data at any time by emailing [CONTACT_EMAIL] or submitting the Data Deletion Request form below."
+        }
+      }
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "Terms and Conditions",
+      "updated": "Last updated: [LAUNCH_DATE]",
+      "intro": "By accessing OjasKumbh 360, operated by [ORGANISATION_NAME] ([POSTAL_ADDRESS], [CONTACT_EMAIL]), you agree to these terms.",
+      "sections": {
+        "acceptance": {
+          "title": "1. Use of the Platform",
+          "body": "OjasKumbh 360 provides travel guidance, cultural orientation, and visitor registration tools for informational purposes. Use the platform lawfully and do not submit misleading, abusive, or automated spam entries."
+        },
+        "information": {
+          "title": "2. Accuracy & Verification Labels",
+          "body": "Dates, schedules, facilities, and contacts are labeled as Verified (with an official source link) or Sample / Unverified. Always confirm critical travel details, visas, official Snan dates, and emergency information directly with authorized government sources."
+        },
+        "submissions": {
+          "title": "3. Forms & Applications",
+          "body": "Submitting a volunteer application, visitor onboarding form, or partnership inquiry does not guarantee acceptance, confirmation, certificates, stipends, or financial compensation."
+        },
+        "emergency": {
+          "title": "4. Not an Emergency Service",
+          "body": "OjasKumbh 360 and OJAS AI do not contact police, medical, or emergency responders. In any urgent safety or medical situation, contact verified local emergency authorities immediately."
+        },
+        "liability": {
+          "title": "5. Limitation of Liability",
+          "body": "To the fullest extent permitted by applicable law, [ORGANISATION_NAME] is not liable for indirect losses arising from reliance on unverified or sample listings, third-party links, or temporary service interruptions."
+        },
+        "contact": {
+          "title": "6. Contact",
+          "body": "For questions regarding these Terms, contact [ORGANISATION_NAME] at [CONTACT_EMAIL] or write to [POSTAL_ADDRESS]."
+        }
+      }
+    },
+    "cookies": {
+      "eyebrow": "Legal",
+      "title": "Cookie & Storage Notice",
+      "updated": "Last updated: [LAUNCH_DATE]",
+      "intro": "OjasKumbh 360 prioritizes visitor privacy. We avoid third-party advertising trackers and use browser storage transparently.",
+      "resetButton": "Reset Storage Consent Preference",
+      "resetDone": "Your consent preference was reset. The notice will reappear on your next visit or refresh.",
+      "sections": {
+        "essential": {
+          "title": "1. Essential Storage (Always Active)",
+          "body": "We store strictly necessary data in your browser to keep the site functional: your selected language preference (localStorage), authentication sessions for authorized staff (Firebase Auth), and your active OJAS AI conversation (sessionStorage, cleared on tab close or deletion)."
+        },
+        "optional": {
+          "title": "2. Optional Storage",
+          "body": "If you accept the consent banner, OjasKumbh 360 stores your consent decision (ojas360_storage_consent) and enables optional convenience features without third-party advertising cookies or cross-site tracking."
+        },
+        "manage": {
+          "title": "3. Managing Your Choices",
+          "body": "You may decline optional storage at any time via the banner or reset your saved choice below. You can also clear site data directly in your browser settings."
+        }
+      }
+    },
+    "deletion": {
+      "title": "Request Data Deletion",
+      "description": "Submit this form to request removal of your visitor, volunteer, partner, or support records. Requests are tracked directly by our team.",
+      "submit": "Submit Deletion Request",
+      "successTitle": "Deletion Request Received",
+      "successBody": "Your request has been logged under reference ID {{referenceId}}. Our privacy team will review and follow up at your email address.",
+      "submitAnother": "Submit another request",
+      "fields": {
+        "name": "Full Name",
+        "email": "Email Address",
+        "phone": "Phone Number",
+        "referenceId": "Related Reference ID (optional)",
+        "referencePlaceholder": "e.g. VOL-2027-XXXXXX or REG-2027-XXXXXX",
+        "details": "Which data should be deleted?",
+        "detailsPlaceholder": "Describe the form or records you would like removed."
+      },
+      "errors": {
+        "name": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "phone": "Please enter a valid phone number.",
+        "details": "Please describe the data you want deleted.",
+        "submit": "Unable to submit your request right now. Please try again later."
+      }
+    }
+  },
+  "errorBoundary": {
+    "title": "Noe gikk galt",
+    "description": "An unexpected error interrupted this page. Please reload to continue.",
+    "reload": "Reload Page",
+    "home": "Return Home"
+  },
+  "offline": {
+    "message": "Du ser ut til å være frakoblet. Noe innhold og skjemaer kan være utilgjengelige."
+  },
+  "maintenance": {
+    "title": "Planlagt vedlikehold",
+    "description": "OjasKumbh 360 is temporarily undergoing updates. Please check back shortly."
+  },
+  "institutional": {
+    "becomeVolunteerCta": "Become a Volunteer",
+    "logoSlotLabel": "Partner Logo Slot",
+    "orgPortal": "Organization Portal",
+    "registerOrg": "Register Organization",
+    "requestAssistanceCta": "Request Assistance",
+    "volunteerPortal": "Volunteer Portal"
+  },
+  "trustStrip": {
+    "ariaLabel": "Platform trust indicators",
+    "orgs": {
+      "label": "Verified organizations",
+      "detail": "Colleges, companies, and NGOs verified before deploying volunteers"
+    },
+    "volunteers": {
+      "label": "Verified volunteers",
+      "detail": "Age 18+ briefing completed with public QR Digital ID verification"
+    },
+    "languages": {
+      "label": "22 languages",
+      "detail": "Multilingual interface built for international visitors"
+    },
+    "sources": {
+      "label": "Official sources linked",
+      "detail": "Verified badges link directly to authoritative source URLs"
+    }
+  },
+  "safeguarding": {
+    "title": "Safeguarding & Conduct Rules",
+    "subtitle": "Mandatory standards protecting international visitors and volunteers across every OjasKumbh 360 assignment.",
+    "noBenefitsNotice": "Volunteering is strictly voluntary. OjasKumbh 360 does not promise certificates, stipends, transport, or any official benefit unless separately approved in writing.",
+    "rules": {
+      "age": "All volunteers must be 18 years or older and complete identity checks and briefing.",
+      "locations": "All assistance takes place in public or designated official locations only.",
+      "group": "Group assistance is encouraged whenever practical; never meet visitors in private rooms.",
+      "noMoney": "Volunteers must never ask for or accept money, tips, fees, or gifts from visitors.",
+      "report": "Report any safety concern or misconduct immediately via the confidential incident button."
+    }
+  },
+  "volunteerId": {
+    "cardHeader": "Digital Volunteer ID",
+    "idNumber": "ID Number",
+    "name": "First Name",
+    "openPublicLink": "Open public verification page",
+    "organization": "Organization",
+    "qrAlt": "QR code for public volunteer verification",
+    "scanToVerify": "Scan to verify active status",
+    "validUntil": "Valid Until"
+  },
+  "verifyPage": {
+    "notFoundBody": "No active volunteer Digital ID matches this code. Do not accept unverified credentials.",
+    "notFoundTitle": "ID Not Found or Inactive",
+    "privacyNote": "For privacy protection, this public verification page displays only first name, organization, status, and validity date. Phone numbers, emails, and addresses are never shown.",
+    "verified": "Verified Active Volunteer"
+  },
+  "messaging": {
+    "empty": "No messages yet. Coordinate meeting times at public locations only.",
+    "moderationFlag": "Automated safety notice: please avoid sharing phone numbers, emails, money requests, or private meeting locations.",
+    "placeholder": "Write a short coordination message...",
+    "privacyNotice": "Keep all coordination inside this thread. Never share personal phone numbers, emails, or financial requests.",
+    "report": "Report",
+    "reportConfirmed": "Message reported for administrator review.",
+    "reportError": "Unable to report message right now. Please try again.",
+    "reported": "Reported",
+    "send": "Send",
+    "sendError": "Unable to send message. Please try again.",
+    "title": "In-App Coordination Thread"
+  },
+  "org": {
+    "eyebrow": "Organization Onboarding",
+    "registerTitle": "Register Your Organization",
+    "registerSubtitle": "Colleges, companies, and NGOs can apply to deploy trained, verified 18+ volunteers to assist international visitors.",
+    "submit": "Submit Organization Application",
+    "types": {
+      "college": "College / University",
+      "company": "Company / Corporate",
+      "ngo": "NGO / Non-profit"
+    },
+    "fields": {
+      "type": "Organization Type",
+      "name": "Organization Name",
+      "registrationNumber": "Registration / Accreditation Number",
+      "address": "Registered Address",
+      "officialEmail": "Official Domain Email",
+      "phone": "Coordinator Phone",
+      "representativeName": "Coordinator Full Name",
+      "designation": "Coordinator Designation",
+      "capacity": "Estimated Volunteer Capacity",
+      "preferredDates": "Preferred Deployment Dates",
+      "activities": "Activities Offered",
+      "consentDeclaration": "I confirm that the submitted details are accurate and consent to verification under the OjasKumbh 360 Privacy Policy.",
+      "safeguardingDeclaration": "I agree to uphold the OjasKumbh 360 Safeguarding & Conduct Rules and ensure all nominated volunteers are 18+."
+    },
+    "errors": {
+      "activities": "Select at least one activity type.",
+      "consent": "Please accept both declarations to proceed.",
+      "domainEmail": "Please use an official institutional email address (not a free personal email provider).",
+      "submit": "Unable to submit organization registration. Please review fields and retry."
+    },
+    "success": {
+      "title": "Application Submitted for Verification",
+      "codeLabel": "Organization Code",
+      "body": "Your application is queued for verification. Once verified, you can import volunteer cohorts and schedule shifts from the Organization Dashboard."
+    },
+    "dashboard": {
+      "title": "Organization Dashboard",
+      "subtitle": "Manage only your organization volunteers, bulk CSV imports, and assigned public shifts.",
+      "scopeNotice": "Organization-scoped view: you can access records strictly belonging to your selected organization.",
+      "selectOrg": "Select Organization",
+      "empty": "No registered organizations found yet. Submit an organization application first.",
+      "loadError": "Unable to load organization workspace right now.",
+      "pendingVerificationNotice": "This organization is pending verification. Bulk CSV import and shift scheduling unlock fully once verified by an administrator.",
+      "volunteersTitle": "Organization Volunteers",
+      "noVolunteers": "No volunteers enrolled for this organization yet.",
+      "csvTitle": "Bulk Volunteer CSV Import",
+      "csvHint": "Columns: fullName,email,city,languages,skills (one volunteer per row).",
+      "previewCsv": "Preview CSV",
+      "importValid": "Import Valid Rows",
+      "importSuccess": "Valid volunteer rows queued for onboarding.",
+      "shiftTitle": "Schedule Volunteer Shift",
+      "selectVolunteer": "Select Volunteer",
+      "shiftLocationPlaceholder": "Public venue (e.g., Ramkund Help Desk)",
+      "assignShift": "Assign Shift",
+      "shiftCreated": "Shift scheduled successfully.",
+      "scheduledShifts": "Scheduled Shifts"
+    }
+  },
+  "volunteerOnboarding": {
+    "eyebrow": "Volunteer Onboarding",
+    "title": "Become a Verified Volunteer (18+)",
+    "subtitle": "Join through a registered organization code or apply directly. All volunteers must complete the mandatory safeguarding briefing and quiz.",
+    "submit": "Submit Volunteer Onboarding",
+    "fields": {
+      "orgCode": "Organization Code (optional for direct 18+)",
+      "fullName": "Full Name",
+      "email": "Email Address",
+      "city": "City",
+      "language": "Primary Language",
+      "proficiency": "Proficiency Level",
+      "skills": "Assistance Skills",
+      "availabilityDates": "Available Dates (comma-separated)",
+      "emergencyHeading": "Emergency Contact (Sensitive — Admin Only)",
+      "emergencySensitiveNote": "Stored strictly in restricted admin/safety records. Never displayed on your public Digital ID or shared with visitors.",
+      "emergencyName": "Emergency Contact Name",
+      "emergencyPhone": "Emergency Contact Phone"
+    },
+    "briefing": {
+      "title": "Mandatory Safeguarding Briefing & Quiz",
+      "intro": "Answer all three questions correctly to complete onboarding. Public locations only, zero money or gifts, and immediate escalation for emergencies."
+    },
+    "declarations": {
+      "over18": "I confirm that I am 18 years of age or older.",
+      "conduct": "I accept the OjasKumbh 360 Safeguarding & Conduct Rules.",
+      "consent": "I consent to processing of my onboarding details under the OjasKumbh 360 Privacy Policy."
+    },
+    "errors": {
+      "declarations": "Please accept all three mandatory declarations.",
+      "quiz": "Please answer all briefing questions correctly before submitting.",
+      "skills": "Select at least one assistance skill.",
+      "submit": "Unable to submit onboarding right now. Please try again."
+    },
+    "success": {
+      "title": "Onboarding Submitted",
+      "stage": "Current Stage",
+      "body": "An administrator will verify your profile and issue your public QR Digital ID once approved."
+    }
+  },
+  "volunteerDash": {
+    "eyebrow": "Volunteer Workspace",
+    "title": "Volunteer Dashboard",
+    "subtitle": "View your verification status, Digital QR ID, assigned shifts, and visitor coordination threads.",
+    "empty": "No volunteer profile found yet. Complete Volunteer Onboarding first.",
+    "verificationPending": "Your profile is under review. Once approved by an administrator, your Digital QR ID will appear here.",
+    "idUnlockedAfterApproval": "Digital QR ID unlocks immediately after approval.",
+    "assignmentsTitle": "Assigned Assistance Tasks",
+    "noAssignments": "No active visitor assignments yet.",
+    "shiftsTitle": "Your Upcoming Shifts",
+    "checkIn": "Check In",
+    "checkOut": "Check Out",
+    "checkedIn": "Checked in to shift.",
+    "checkedOut": "Checked out of shift.",
+    "supportTitle": "Coordinator Alerts & Safety Reporting",
+    "notEmergencyNotice": "For active emergencies, contact official local emergency services immediately before submitting a report here.",
+    "issuePlaceholder": "Describe the issue or assistance needed...",
+    "reportIssue": "Report Issue",
+    "needHelp": "Request Coordinator Help",
+    "alertSent": "Confidential alert sent to administrators."
+  },
+  "assistance": {
+    "eyebrow": "Visitor Assistance",
+    "title": "Request Volunteer Assistance",
+    "subtitle": "Request verified, language-matched volunteer guidance at public locations during Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.",
+    "submit": "Submit Assistance Request",
+    "fields": {
+      "firstName": "First Name",
+      "email": "Email Address (for status updates)",
+      "helpType": "Type of Assistance Needed",
+      "language": "Preferred Language",
+      "date": "Preferred Date",
+      "timeWindow": "Preferred Time Window",
+      "location": "Public Meeting Location",
+      "groupSize": "Group Size",
+      "accessibility": "Accessibility or Mobility Notes (Optional)",
+      "accessibilitySensitiveNote": "Optional sensitive note visible only to authorized administrators for safe matching.",
+      "consent": "I understand OjasKumbh 360 is a pilot coordination platform (not an emergency dispatch service) and consent under the Privacy Policy.",
+      "nationality": "Nationality / Country of Passport",
+      "arrivalMode": "Arrival Mode",
+      "arrivalHub": "Arrival Airport / Railway Hub",
+      "carrierName": "Airline / Train Operator",
+      "flightNumber": "Flight / Train Number",
+      "ticketReference": "Ticket / PNR Reference (Optional)",
+      "arrivalDateTime": "Arrival Date & Time",
+      "departureDate": "Planned Departure Date",
+      "visaType": "Visa Type",
+      "visaExpiry": "Visa Expiry Date",
+      "passportExpiry": "Passport Expiry Date",
+      "documentPrivacyNote": "Do NOT upload or enter full passport numbers, scans, or Aadhaar/ID numbers. Only optional expiry dates are used to flag potential travel readiness issues before departure."
+    },
+    "errors": {
+      "consent": "Please accept the consent declaration before submitting.",
+      "submit": "Unable to submit your request right now. Please try again."
+    },
+    "success": {
+      "title": "Assistance Request Received",
+      "refLabel": "Reference ID",
+      "body": "An authorized coordinator will review and match your request with an approved 18+ volunteer."
+    },
+    "sections": {
+      "basic": "International Visitor Details",
+      "travel": "Arrival, Flight / Train & Ticket Details (Optional)",
+      "visa": "Visa & Passport Expiry Dates (Optional — Dates Only)",
+      "meeting": "Local Meeting Point & Accessibility"
+    }
   }
 }

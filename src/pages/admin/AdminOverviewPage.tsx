@@ -193,7 +193,7 @@ export function AdminOverviewPage() {
         title="Overview"
         description={
           session.isAdmin
-            ? 'Live database totals and items requiring staff review for OJAS 360.'
+            ? 'Live database totals and items requiring staff review for OjasKumbh 360.'
             : 'Volunteer application queue assigned to your moderator role.'
         }
         actions={
@@ -222,7 +222,7 @@ export function AdminOverviewPage() {
                 <Link
                   key={m.label}
                   to={m.to}
-                  className="group rounded-xl border border-hairline bg-white p-5 transition-colors hover:border-brand/40 hover:bg-ivory/40"
+                  className="group rounded-lg border border-hairline bg-white p-5 transition-colors hover:border-brand/40 hover:bg-ivory/40"
                 >
                   <div className="flex items-center justify-between">
                     <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand/[0.06] text-brand">
@@ -259,7 +259,7 @@ export function AdminOverviewPage() {
             ) : (
               <div className={`grid gap-6 ${session.isAdmin ? 'lg:grid-cols-3' : 'lg:grid-cols-1'}`}>
                 {/* Pending Volunteer Applications */}
-                <div className="flex flex-col rounded-xl border border-hairline bg-white">
+                <div className="flex flex-col rounded-lg border border-hairline bg-white">
                   <div className="flex items-center justify-between border-b border-hairline px-5 py-3.5">
                     <h3 className="text-sm font-semibold text-ink">Pending Volunteers</h3>
                     <Link
@@ -298,7 +298,7 @@ export function AdminOverviewPage() {
                 {session.isAdmin && (
                   <>
                     {/* New Partnership Inquiries */}
-                    <div className="flex flex-col rounded-xl border border-hairline bg-white">
+                    <div className="flex flex-col rounded-lg border border-hairline bg-white">
                       <div className="flex items-center justify-between border-b border-hairline px-5 py-3.5">
                         <h3 className="text-sm font-semibold text-ink">New Inquiries</h3>
                         <Link
@@ -337,7 +337,7 @@ export function AdminOverviewPage() {
                     </div>
 
                     {/* Open Assistance Requests */}
-                    <div className="flex flex-col rounded-xl border border-hairline bg-white">
+                    <div className="flex flex-col rounded-lg border border-hairline bg-white">
                       <div className="flex items-center justify-between border-b border-hairline px-5 py-3.5">
                         <h3 className="text-sm font-semibold text-ink">Open Support Requests</h3>
                         <Link

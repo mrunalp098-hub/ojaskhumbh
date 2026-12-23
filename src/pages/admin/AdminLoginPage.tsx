@@ -1,8 +1,15 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Eye, EyeOff, Loader2, Lock } from 'lucide-react';
-import { getUserRole, signInWithEmail } from '../../lib/auth';
+import {
+  clearLoginFailures,
+  getUserRole,
+  isLoginThrottled,
+  recordLoginFailure,
+  signInWithEmail,
+} from '../../lib/auth';
 import { useFirebaseAuth } from '../../lib/FirebaseProvider';
+import { BrandMark } from '../../components/BrandMark';
 import { AppRole } from '../../types/database';
 import { isStaffRole, isVerifiedBootstrapAdmin } from '../../utils/adminUtils';
 
@@ -62,20 +69,30 @@ export function AdminLoginPage() {
       return;
     }
 
+    const throttle = isLoginThrottled(email);
+    if (throttle.throttled) {
+      setError(
+        `Too many failed attempts. Please wait ${Math.ceil(throttle.retryAfterSec / 60)} minute(s) before trying again.`,
+      );
+      return;
+    }
+
     setSubmitting(true);
     try {
       const signedIn = await signInWithEmail(email.trim(), password);
+      clearLoginFailures(email);
       const isBootstrap = isVerifiedBootstrapAdmin(signedIn.email, signedIn.emailVerified);
       const role = isBootstrap ? AppRole.ADMIN : await getUserRole(signedIn.uid).catch(() => AppRole.USER);
 
       if (role === AppRole.MODERATOR) {
         navigate('/admin/volunteers', { replace: true });
       } else {
-        navigate(state?.from && state.from.startsWith('/admin/') ? state.from : '/admin', {
+        navigate(state?.from && state.from.startsWith('/admin/') ? state.from : '/admin/operations', {
           replace: true,
         });
       }
     } catch {
+      recordLoginFailure(email);
       // Generic message to prevent account enumeration
       setError('Invalid email or password');
     } finally {
@@ -91,22 +108,20 @@ export function AdminLoginPage() {
           className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-muted transition-colors hover:text-brand"
         >
           <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          Back to OJAS 360
+          Back to OjasKumbh 360
         </Link>
       </div>
 
       <div className="mx-auto my-8 w-full max-w-md">
-        <div className="overflow-hidden rounded-2xl border border-hairline bg-white shadow-sm">
+        <div className="overflow-hidden rounded-lg border border-hairline bg-white">
           <div className="bg-brand-deep px-8 py-7 text-white">
             <div className="flex items-center gap-3">
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-saffron font-serif text-xl font-bold text-white">
-                O
-              </div>
+              <BrandMark size="lg" tone="onDark" />
               <div>
                 <p className="font-serif text-xl font-semibold leading-none tracking-wide">
-                  OJAS 360
+                  OjasKumbh 360
                 </p>
-                <p className="mt-1 text-[11px] uppercase tracking-[0.18em] text-white/65">
+                <p className="mt-1 text-[11px] uppercase tracking-[0.18em] text-white/70">
                   Staff Admin Portal
                 </p>
               </div>
@@ -122,7 +137,7 @@ export function AdminLoginPage() {
                 role="status"
                 className="rounded-lg border border-amber-200 bg-amber-50 px-3.5 py-2.5 text-xs font-medium text-amber-900"
               >
-                You were signed out after 60 minutes of inactivity. Please sign in again.
+                You were signed out after 30 minutes of inactivity. Please sign in again.
               </div>
             )}
 
@@ -205,7 +220,7 @@ export function AdminLoginPage() {
       </div>
 
       <p className="text-center text-[11px] text-ink-subtle">
-        OJAS 360 Operations Console &bull; Authorized Staff Only
+        OjasKumbh 360 Operations Console &bull; Authorized Staff Only
       </p>
     </div>
   );

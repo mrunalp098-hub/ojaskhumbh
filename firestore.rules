@@ -1091,5 +1091,466 @@ service cloud.firestore {
         incoming().diff(existing()).affectedKeys().hasOnly(['role', 'status']);
       allow delete: if isValidId(inviteId) && isAdmin();
     }
+
+    // -------------------------------------------------------------------------
+    // 11. Institutional Coordination Collections (Cloud Functions Write Only)
+    //     Least privilege, org-scoped isolation, PII protection, immutable audit
+    // -------------------------------------------------------------------------
+    function platformRoleDoc(uid) {
+      return get(/databases/$(database)/documents/roles/$(uid)).data;
+    }
+
+    function hasPlatformRole(roleName) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/roles/$(request.auth.uid)) &&
+        platformRoleDoc(request.auth.uid).role == roleName;
+    }
+
+    function isPlatformAdmin() {
+      return isAdmin() || hasPlatformRole('admin');
+    }
+
+    function isPlatformModerator() {
+      return isModerator() || hasPlatformRole('moderator');
+    }
+
+    function isOrgCoordinatorFor(orgId) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/roles/$(request.auth.uid)) &&
+        platformRoleDoc(request.auth.uid).role == 'orgCoordinator' &&
+        platformRoleDoc(request.auth.uid).orgId == orgId;
+    }
+
+    match /roles/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isPlatformAdmin());
+      allow list: if isPlatformAdmin();
+      // Role mutations strictly via Admin SDK / Cloud Functions only
+      allow create, update, delete: if false;
+    }
+
+    match /organizations/{orgId} {
+      allow get: if isValidId(orgId) && (isPlatformAdmin() || isPlatformModerator() || isOrgCoordinatorFor(orgId));
+      allow list: if isPlatformAdmin() || isPlatformModerator();
+      allow create, update, delete: if false;
+    }
+
+    match /organizationMembers/{memberId} {
+      allow get: if isValidId(memberId) && (
+        isPlatformAdmin() ||
+        isOrgCoordinatorFor(existing().orgId) ||
+        (isSignedIn() && existing().uid == request.auth.uid)
+      );
+      allow list: if isPlatformAdmin() || (isSignedIn() && isOrgCoordinatorFor(existing().orgId));
+      allow create, update, delete: if false;
+    }
+
+    match /volunteerProfiles/{volunteerId} {
+      allow get: if isValidId(volunteerId) && (
+        isPlatformAdmin() ||
+        isPlatformModerator() ||
+        (isSignedIn() && existing().uid == request.auth.uid) ||
+        ('orgId' in existing() && isOrgCoordinatorFor(existing().orgId))
+      );
+      allow list: if isPlatformAdmin() || isPlatformModerator() || (
+        isSignedIn() && 'orgId' in existing() && isOrgCoordinatorFor(existing().orgId)
+      );
+      allow create, update, delete: if false;
+    }
+
+    match /volunteerVerifications/{verificationId} {
+      allow get: if isValidId(verificationId) && (isPlatformAdmin() || isPlatformModerator());
+      allow list: if isPlatformAdmin() || isPlatformModerator();
+      allow create, update, delete: if false;
+    }
+
+    // Public QR verification card: strictly name, organization, status, validity (zero PII)
+    match /volunteerIds/{volunteerCode} {
+      allow get: if isValidId(volunteerCode);
+      allow list: if isPlatformAdmin() || isPlatformModerator();
+      allow create, update, delete: if false;
+    }
+
+    match /shifts/{shiftId} {
+      allow get: if isValidId(shiftId) && (
+        isPlatformAdmin() ||
+        isPlatformModerator() ||
+        isOrgCoordinatorFor(existing().orgId) ||
+        (isSignedIn() && existing().volunteerId == request.auth.uid)
+      );
+      allow list: if isPlatformAdmin() || isPlatformModerator() || (
+        isSignedIn() && isOrgCoordinatorFor(existing().orgId)
+      );
+      allow create, update, delete: if false;
+    }
+
+    match /assistanceRequests/{requestId} {
+      allow get: if isValidId(requestId) && (
+        isPlatformAdmin() ||
+        isPlatformModerator() ||
+        (isSignedIn() && existing().visitorUid == request.auth.uid)
+      );
+      allow list: if isPlatformAdmin() || isPlatformModerator() || (
+        isSignedIn() && existing().visitorUid == request.auth.uid
+      );
+      allow create, update, delete: if false;
+    }
+
+    match /assignments/{assignmentId} {
+      allow get: if isValidId(assignmentId) && (
+        isPlatformAdmin() ||
+        isPlatformModerator() ||
+        (isSignedIn() && existing().volunteerId == request.auth.uid) ||
+        ('orgId' in existing() && isOrgCoordinatorFor(existing().orgId))
+      );
+      allow list: if isPlatformAdmin() || isPlatformModerator() || (
+        isSignedIn() && existing().volunteerId == request.auth.uid
+      );
+      allow create, update, delete: if false;
+    }
+
+    match /messages/{messageId} {
+      allow get: if isValidId(messageId) && (isPlatformAdmin() || isPlatformModerator());
+      allow list: if isPlatformAdmin() || isPlatformModerator();
+      allow create, update, delete: if false;
+    }
+
+    // Strictly confidential safeguarding incident reports: admin-only read, Cloud Functions write
+    match /incidents/{incidentId} {
+      allow get: if isValidId(incidentId) && isPlatformAdmin();
+      allow list: if isPlatformAdmin();
+      allow create, update, delete: if false;
+    }
+
+    // Immutable platform audit log: admin-only read, zero client write/update/delete
+    match /auditLog/{logId} {
+      allow get: if isValidId(logId) && isPlatformAdmin();
+      allow list: if isPlatformAdmin();
+      allow create, update, delete: if false;
+    }
+
+    // -------------------------------------------------------------------------
+    // 12. Persistent Operations Intake Collections (Insert-Only, Strictly Validated)
+    //     Keeps /org/register, /volunteer/onboarding, and /assistance/request permanent
+    // -------------------------------------------------------------------------
+    function isValidConsentMap(consent) {
+      return consent is map &&
+        consent.keys().hasAll(['policyVersion', 'acceptedAt', 'safeguardingAccepted']) &&
+        consent.keys().hasOnly(['policyVersion', 'acceptedAt', 'safeguardingAccepted', 'isOver18']) &&
+        isNonEmptyString(consent.policyVersion, 40) &&
+        isNonEmptyString(consent.acceptedAt, 60) &&
+        consent.safeguardingAccepted is bool &&
+        consent.safeguardingAccepted == true &&
+        (!('isOver18' in consent) || consent.isOver18 is bool);
+    }
+
+    function isValidOrgRegistration(data, orgCode) {
+      return data.keys().hasAll([
+          'id', 'orgCode', 'name', 'type', 'registrationNumber', 'officialEmail',
+          'domain', 'address', 'representativeName', 'representativeDesignation',
+          'phone', 'volunteerCapacity', 'preferredActivities', 'preferredDates',
+          'status', 'consent', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'orgCode', 'name', 'type', 'registrationNumber', 'officialEmail',
+          'domain', 'address', 'representativeName', 'representativeDesignation',
+          'phone', 'volunteerCapacity', 'preferredActivities', 'preferredDates',
+          'status', 'rejectionReason', 'documentRequestNote', 'consent',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidRef(orgCode, 'ORG') &&
+        data.id == orgCode &&
+        data.orgCode == orgCode &&
+        isNonEmptyString(data.name, 200) &&
+        data.type in ['company', 'college', 'ngo'] &&
+        isNonEmptyString(data.registrationNumber, 100) &&
+        isValidEmail(data.officialEmail) &&
+        isNonEmptyString(data.domain, 180) &&
+        isNonEmptyString(data.address, 400) &&
+        isNonEmptyString(data.representativeName, 200) &&
+        isNonEmptyString(data.representativeDesignation, 150) &&
+        isValidPhone(data.phone) &&
+        data.volunteerCapacity is int &&
+        data.volunteerCapacity >= 1 &&
+        data.volunteerCapacity <= 5000 &&
+        data.preferredActivities is list &&
+        data.preferredActivities.size() >= 1 &&
+        data.preferredActivities.size() <= 6 &&
+        data.preferredActivities[0] is string &&
+        isNonEmptyString(data.preferredDates, 200) &&
+        data.status in ['submitted', 'under_verification', 'verified', 'rejected'] &&
+        isOptionalString(data, 'rejectionReason', 500) &&
+        isOptionalString(data, 'documentRequestNote', 500) &&
+        isValidConsentMap(data.consent) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidVolunteerOnboarding(data, volunteerCode) {
+      return data.keys().hasAll([
+          'id', 'volunteerCode', 'fullName', 'firstName', 'email', 'city',
+          'languages', 'skills', 'availabilityDates', 'isOver18',
+          'emergencyContactName', 'emergencyContactPhone', 'briefingCompleted',
+          'consent', 'stage', 'backgroundCheckStatus', 'activeAssignmentCount',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'volunteerCode', 'orgCode', 'fullName', 'firstName', 'email', 'city',
+          'languages', 'skills', 'availabilityDates', 'isOver18',
+          'emergencyContactName', 'emergencyContactPhone', 'briefingCompleted',
+          'briefingScore', 'consent', 'stage', 'backgroundCheckStatus',
+          'activeAssignmentCount', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidRef(volunteerCode, 'VOL') &&
+        data.id == volunteerCode &&
+        data.volunteerCode == volunteerCode &&
+        isOptionalString(data, 'orgCode', 40) &&
+        isNonEmptyString(data.fullName, 200) &&
+        isNonEmptyString(data.firstName, 100) &&
+        isValidEmail(data.email) &&
+        isNonEmptyString(data.city, 120) &&
+        data.languages is list &&
+        data.languages.size() >= 1 &&
+        data.languages.size() <= 22 &&
+        data.languages[0] is map &&
+        data.skills is list &&
+        data.skills.size() <= 20 &&
+        (data.skills.size() == 0 || data.skills[0] is string) &&
+        data.availabilityDates is list &&
+        data.availabilityDates.size() <= 31 &&
+        (data.availabilityDates.size() == 0 || data.availabilityDates[0] is string) &&
+        data.isOver18 is bool &&
+        data.isOver18 == true &&
+        isNonEmptyString(data.emergencyContactName, 160) &&
+        isValidPhone(data.emergencyContactPhone) &&
+        data.briefingCompleted is bool &&
+        (!('briefingScore' in data) || data.briefingScore == null || (data.briefingScore is int && data.briefingScore >= 0 && data.briefingScore <= 100)) &&
+        isValidConsentMap(data.consent) &&
+        data.stage in ['submitted', 'identity_verified', 'briefing_completed', 'approved', 'rejected'] &&
+        data.backgroundCheckStatus in ['not_configured', 'pending', 'verified', 'flagged'] &&
+        data.activeAssignmentCount is int &&
+        data.activeAssignmentCount >= 0 &&
+        data.activeAssignmentCount <= 100 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isOptionalTravelDetails(data) {
+      return !('travelDetails' in data) ||
+        data.travelDetails == null ||
+        (
+          data.travelDetails is map &&
+          data.travelDetails.size() <= 11 &&
+          data.travelDetails.keys().hasOnly([
+            'nationality', 'arrivalMode', 'carrierName', 'flightOrTrainNumber',
+            'arrivalHub', 'ticketReference', 'arrivalDateTime', 'departureDate',
+            'visaType', 'visaExpiryDate', 'passportExpiryDate'
+          ]) &&
+          isOptionalString(data.travelDetails, 'nationality', 80) &&
+          (!('arrivalMode' in data.travelDetails) || data.travelDetails.arrivalMode in ['flight', 'train', 'bus', 'road']) &&
+          isOptionalString(data.travelDetails, 'carrierName', 100) &&
+          isOptionalString(data.travelDetails, 'flightOrTrainNumber', 40) &&
+          isOptionalString(data.travelDetails, 'arrivalHub', 160) &&
+          isOptionalString(data.travelDetails, 'ticketReference', 60) &&
+          isOptionalString(data.travelDetails, 'arrivalDateTime', 40) &&
+          isOptionalString(data.travelDetails, 'departureDate', 20) &&
+          (!('visaType' in data.travelDetails) || data.travelDetails.visaType in ['e_tourist', 'tourist', 'business', 'entry', 'other', 'not_applicable']) &&
+          isOptionalString(data.travelDetails, 'visaExpiryDate', 20) &&
+          isOptionalString(data.travelDetails, 'passportExpiryDate', 20)
+        );
+    }
+
+    function isValidIntlAssistanceRequest(data, referenceId) {
+      return data.keys().hasAll([
+          'id', 'referenceId', 'visitorFirstName', 'visitorEmail', 'helpType',
+          'preferredLanguages', 'date', 'timeWindow', 'location', 'groupSize',
+          'consent', 'status', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'referenceId', 'visitorFirstName', 'visitorEmail', 'helpType',
+          'preferredLanguages', 'date', 'timeWindow', 'location', 'groupSize',
+          'accessibilityNeeds', 'travelDetails', 'consent', 'status',
+          'assignedVolunteerId', 'assignedVolunteerCode',
+          'assignedVolunteerFirstName', 'assignedVolunteerLanguages',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidRef(referenceId, 'AST') &&
+        data.id == referenceId &&
+        data.referenceId == referenceId &&
+        isNonEmptyString(data.visitorFirstName, 100) &&
+        isValidEmail(data.visitorEmail) &&
+        data.helpType in [
+          'airport_railway_arrival', 'local_travel', 'accommodation_help',
+          'ghat_visit_guidance', 'translation', 'general_guidance'
+        ] &&
+        data.preferredLanguages is list &&
+        data.preferredLanguages.size() >= 1 &&
+        data.preferredLanguages.size() <= 10 &&
+        isSupportedLanguage(data.preferredLanguages[0]) &&
+        isValidIsoDate(data.date) &&
+        isNonEmptyString(data.timeWindow, 80) &&
+        isNonEmptyString(data.location, 240) &&
+        data.groupSize is int &&
+        data.groupSize >= 1 &&
+        data.groupSize <= 50 &&
+        isOptionalString(data, 'accessibilityNeeds', 500) &&
+        isOptionalTravelDetails(data) &&
+        isValidConsentMap(data.consent) &&
+        data.status in ['requested', 'matching', 'assigned', 'in_progress', 'completed', 'cancelled', 'escalated'] &&
+        isOptionalString(data, 'assignedVolunteerId', 128) &&
+        isOptionalString(data, 'assignedVolunteerCode', 40) &&
+        isOptionalString(data, 'assignedVolunteerFirstName', 100) &&
+        isBoundedStringList(data, 'assignedVolunteerLanguages', 10) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    match /org_registrations/{orgCode} {
+      allow get: if isValidId(orgCode) && (isAdmin() || isModerator());
+      allow list: if isAdmin() || isModerator();
+      allow create: if isValidId(orgCode) &&
+        isValidOrgRegistration(incoming(), orgCode) &&
+        incoming().status == 'submitted' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(orgCode) &&
+        isAdmin() &&
+        isValidOrgRegistration(incoming(), orgCode) &&
+        incoming().id == existing().id &&
+        incoming().orgCode == existing().orgCode &&
+        incoming().officialEmail == existing().officialEmail &&
+        incoming().domain == existing().domain &&
+        incoming().consent == existing().consent &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'rejectionReason', 'documentRequestNote', 'updatedAt'
+        ]);
+      allow delete: if isValidId(orgCode) && isAdmin();
+    }
+
+    match /volunteer_onboardings/{volunteerCode} {
+      allow get: if isValidId(volunteerCode) && (isAdmin() || isModerator());
+      allow list: if isAdmin() || isModerator();
+      allow create: if isValidId(volunteerCode) &&
+        isValidVolunteerOnboarding(incoming(), volunteerCode) &&
+        incoming().activeAssignmentCount == 0 &&
+        incoming().backgroundCheckStatus == 'not_configured' &&
+        (
+          incoming().stage == 'submitted' ||
+          (incoming().stage == 'briefing_completed' && incoming().briefingCompleted == true && incoming().briefingScore == 100)
+        ) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(volunteerCode) &&
+        isValidVolunteerOnboarding(incoming(), volunteerCode) &&
+        incoming().id == existing().id &&
+        incoming().volunteerCode == existing().volunteerCode &&
+        incoming().email == existing().email &&
+        incoming().isOver18 == existing().isOver18 &&
+        incoming().consent == existing().consent &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            isModerator() &&
+            !(existing().stage in ['approved', 'rejected']) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['stage', 'updatedAt'])
+          ) ||
+          (
+            isAdmin() &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'stage', 'backgroundCheckStatus', 'activeAssignmentCount', 'updatedAt'
+            ])
+          )
+        );
+      allow delete: if isValidId(volunteerCode) && isAdmin();
+    }
+
+    match /intl_assistance_requests/{referenceId} {
+      allow get: if isValidId(referenceId) && (isAdmin() || isModerator());
+      allow list: if isAdmin() || isModerator();
+      allow create: if isValidId(referenceId) &&
+        isValidIntlAssistanceRequest(incoming(), referenceId) &&
+        incoming().status == 'requested' &&
+        !('assignedVolunteerId' in incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidId(referenceId) &&
+        isAdmin() &&
+        isValidIntlAssistanceRequest(incoming(), referenceId) &&
+        incoming().id == existing().id &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().consent == existing().consent &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'assignedVolunteerId', 'assignedVolunteerCode',
+          'assignedVolunteerFirstName', 'assignedVolunteerLanguages', 'updatedAt'
+        ]);
+      allow delete: if isValidId(referenceId) && isAdmin();
+    }
+
+    function isValidAssistanceTracking(data) {
+      return data.keys().hasAll([
+          'referenceId', 'status', 'helpType', 'date', 'timeWindow',
+          'location', 'preferredLanguages', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'referenceId', 'status', 'helpType', 'date', 'timeWindow',
+          'location', 'preferredLanguages', 'assignedVolunteerCode',
+          'assignedVolunteerFirstName', 'assignedVolunteerLanguages',
+          'createdAt', 'updatedAt'
+        ]) &&
+        isValidRef(data.referenceId, 'AST') &&
+        data.status in ['requested', 'matching', 'assigned', 'in_progress', 'completed', 'cancelled', 'escalated'] &&
+        data.helpType in [
+          'airport_railway_arrival', 'local_travel', 'accommodation_help',
+          'ghat_visit_guidance', 'translation', 'general_guidance'
+        ] &&
+        isValidIsoDate(data.date) &&
+        isNonEmptyString(data.timeWindow, 80) &&
+        isNonEmptyString(data.location, 240) &&
+        data.preferredLanguages is list &&
+        data.preferredLanguages.size() >= 1 &&
+        data.preferredLanguages.size() <= 10 &&
+        isSupportedLanguage(data.preferredLanguages[0]) &&
+        isOptionalString(data, 'assignedVolunteerCode', 40) &&
+        isOptionalString(data, 'assignedVolunteerFirstName', 100) &&
+        isBoundedStringList(data, 'assignedVolunteerLanguages', 10) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    // PII-free visitor handholding status tracker (keyed by SHA-256 of REF:email)
+    match /assistance_tracking/{trackingHash} {
+      allow get: if isValidTrackingHash(trackingHash);
+      allow list: if isAdmin() || isModerator();
+      allow create: if isValidTrackingHash(trackingHash) &&
+        isValidAssistanceTracking(incoming()) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            incoming().status == 'requested' &&
+            !('assignedVolunteerCode' in incoming()) &&
+            existsAfter(/databases/$(database)/documents/intl_assistance_requests/$(incoming().referenceId))
+          ) ||
+          (
+            isAdmin() &&
+            exists(/databases/$(database)/documents/intl_assistance_requests/$(incoming().referenceId))
+          )
+        );
+      allow update: if isValidTrackingHash(trackingHash) &&
+        isAdmin() &&
+        isValidAssistanceTracking(incoming()) &&
+        incoming().referenceId == existing().referenceId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'status', 'assignedVolunteerCode', 'assignedVolunteerFirstName',
+          'assignedVolunteerLanguages', 'updatedAt'
+        ]);
+      allow delete: if isValidTrackingHash(trackingHash) && isAdmin();
+    }
   }
 }

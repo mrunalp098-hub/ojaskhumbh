@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /api/
+
+Sitemap: https://ais-pre-c2shic2e4cx7w4lncfr5xn-633919058800.asia-southeast1.run.app/sitemap.xml

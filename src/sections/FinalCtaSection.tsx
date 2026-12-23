@@ -1,67 +1,101 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { ArrowRight, Flame } from 'lucide-react';
+import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { IMAGES } from '../data/siteConfig';
+import { IMAGES, getResponsiveSrcSet } from '../data/siteConfig';
 import { Button } from '../components/Button';
 import { Container } from '../components/Container';
 import { Reveal } from '../components/Reveal';
 
 export function FinalCtaSection() {
   const { t } = useTranslation();
+  const shouldReduceMotion = useReducedMotion();
   const [imageFailed, setImageFailed] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
+
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ['start end', 'end start'],
+  });
+  const bgY = useTransform(scrollYProgress, [0, 1], ['-7%', '7%']);
 
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="final-cta-heading"
-      className="relative flex min-h-[540px] sm:min-h-[600px] w-full items-center overflow-hidden bg-brand-deep"
+      className="relative flex min-h-[500px] w-full items-center overflow-hidden bg-brand"
     >
-      <div className="absolute inset-0">
+      <motion.div
+        style={shouldReduceMotion ? undefined : { y: bgY }}
+        className="absolute -inset-y-20 inset-x-0 will-change-transform"
+      >
         {!imageFailed ? (
           <img
             src={IMAGES.ctaAartiDusk}
+            srcSet={getResponsiveSrcSet(IMAGES.ctaAartiDusk)}
+            sizes="100vw"
             alt={t('finalCta.imageAlt')}
             loading="lazy"
+            decoding="async"
             referrerPolicy="no-referrer"
             onError={() => setImageFailed(true)}
             className="h-full w-full object-cover object-center"
           />
         ) : (
-          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-brand-deep via-brand to-saffron/60">
-            <Flame className="h-16 w-16 text-gold-light/40" aria-hidden="true" />
+          <div className="flex h-full w-full items-center justify-center bg-brand">
+            <Flame className="h-16 w-16 text-ivory" aria-hidden="true" />
           </div>
         )}
 
+        {/* Uniform solid midnight navy overlay (no gradient) */}
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-brand-deep/85 via-brand-deep/60 to-brand-deep/70"
+          className="absolute inset-0 bg-[#061529]/75"
         />
-      </div>
+      </motion.div>
 
-      <Container size="narrow" className="relative z-10 py-24 text-center">
+      <Container size="narrow" className="relative z-10 py-20 text-center">
         <Reveal>
           <div className="mb-5 flex items-center justify-center gap-3">
-            <span aria-hidden="true" className="h-px w-8 bg-gold-light" />
-            <span className="font-sans text-xs font-medium tracking-[0.18em] text-gold-light uppercase">
+            <motion.span
+              aria-hidden="true"
+              initial={shouldReduceMotion ? false : { scaleX: 0 }}
+              whileInView={{ scaleX: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+              className="h-0.5 w-10 origin-right bg-saffron"
+            />
+            <span className="font-sans text-xs font-medium tracking-[0.16em] text-ivory uppercase">
               {t('finalCta.eyebrow')}
             </span>
-            <span aria-hidden="true" className="h-px w-8 bg-gold-light" />
+            <motion.span
+              aria-hidden="true"
+              initial={shouldReduceMotion ? false : { scaleX: 0 }}
+              whileInView={{ scaleX: 1 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+              className="h-0.5 w-10 origin-left bg-saffron"
+            />
           </div>
 
           <h2
             id="final-cta-heading"
-            className="font-serif text-[clamp(2.15rem,4vw,3.5rem)] font-medium leading-[1.12] tracking-[-0.015em] text-white"
+            className="font-serif text-[clamp(2rem,4vw,3.2rem)] font-semibold leading-[1.15] text-white"
           >
             {t('finalCta.title')}
           </h2>
 
-          <p className="mx-auto mt-6 max-w-xl font-sans text-base sm:text-lg leading-[1.7] text-white/90">
+          <p className="mx-auto mt-6 max-w-xl font-sans text-base sm:text-lg leading-[1.7] text-ivory">
             {t('finalCta.description')}
           </p>
 
-          <div className="mt-10 flex justify-center">
-            <Button to="/plan-your-visit" variant="primary" size="lg">
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Button to="/assistance/request" variant="primary" size="lg">
               <span>{t('finalCta.button')}</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Button>
+            <Button to="/org/register" variant="outlineLight" size="lg">
+              {t('institutional.registerOrg')}
             </Button>
           </div>
         </Reveal>

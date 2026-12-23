@@ -144,7 +144,7 @@ export function PartnerInquirePage() {
             <form
               onSubmit={handleSubmit(onSubmit)}
               noValidate
-              className="rounded-2xl border border-hairline bg-white p-6 sm:p-9 shadow-xs space-y-6"
+              className="rounded-lg border border-hairline bg-white p-6 sm:p-9 space-y-6"
             >
               <HoneypotField id="partner-website" {...register('website')} />
               <FormErrorBanner message={submitError} />

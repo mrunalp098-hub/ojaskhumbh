@@ -388,6 +388,111 @@
         "createdAt": { "type": "string", "format": "date-time" }
       },
       "required": ["id", "email", "role", "invitedBy", "status", "createdAt"]
+    },
+    "OrgRegistration": {
+      "title": "OrgRegistration",
+      "description": "Persistent insert-only organization registration submitted via /org/register.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 15, "pattern": "^ORG-2027-[A-Z0-9]{6}$" },
+        "orgCode": { "type": "string", "maxLength": 15, "pattern": "^ORG-2027-[A-Z0-9]{6}$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "type": { "type": "string", "enum": ["company", "college", "ngo"] },
+        "registrationNumber": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "officialEmail": { "type": "string", "format": "email", "maxLength": 254 },
+        "domain": { "type": "string", "minLength": 3, "maxLength": 180 },
+        "address": { "type": "string", "minLength": 1, "maxLength": 400 },
+        "representativeName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "representativeDesignation": { "type": "string", "minLength": 1, "maxLength": 150 },
+        "phone": { "type": "string", "maxLength": 20 },
+        "volunteerCapacity": { "type": "integer" },
+        "preferredActivities": { "type": "array", "description": "Up to 6 activity tags." },
+        "preferredDates": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "status": { "type": "string", "enum": ["submitted", "under_verification", "verified", "rejected"] },
+        "rejectionReason": { "type": "string", "maxLength": 500 },
+        "documentRequestNote": { "type": "string", "maxLength": 500 },
+        "consent": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "orgCode", "name", "type", "registrationNumber", "officialEmail", "domain", "address", "representativeName", "representativeDesignation", "phone", "volunteerCapacity", "preferredActivities", "preferredDates", "status", "consent", "createdAt", "updatedAt"]
+    },
+    "VolunteerOnboarding": {
+      "title": "VolunteerOnboarding",
+      "description": "Persistent insert-only 18+ volunteer onboarding submitted via /volunteer/onboarding.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 15, "pattern": "^VOL-2027-[A-Z0-9]{6}$" },
+        "volunteerCode": { "type": "string", "maxLength": 15, "pattern": "^VOL-2027-[A-Z0-9]{6}$" },
+        "orgCode": { "type": "string", "maxLength": 40 },
+        "fullName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "firstName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 254 },
+        "city": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "languages": { "type": "array", "description": "Up to 22 language skills." },
+        "skills": { "type": "array", "description": "Up to 20 skill enums." },
+        "availabilityDates": { "type": "array", "description": "Up to 31 ISO dates." },
+        "isOver18": { "type": "boolean" },
+        "emergencyContactName": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "emergencyContactPhone": { "type": "string", "maxLength": 20 },
+        "briefingCompleted": { "type": "boolean" },
+        "briefingScore": { "type": "integer" },
+        "consent": { "type": "object" },
+        "stage": { "type": "string", "enum": ["submitted", "identity_verified", "briefing_completed", "approved", "rejected"] },
+        "backgroundCheckStatus": { "type": "string", "enum": ["not_configured", "pending", "verified", "flagged"] },
+        "activeAssignmentCount": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "volunteerCode", "fullName", "firstName", "email", "city", "languages", "skills", "availabilityDates", "isOver18", "emergencyContactName", "emergencyContactPhone", "briefingCompleted", "consent", "stage", "backgroundCheckStatus", "activeAssignmentCount", "createdAt", "updatedAt"]
+    },
+    "IntlAssistanceRequest": {
+      "title": "IntlAssistanceRequest",
+      "description": "Persistent insert-only international visitor assistance request submitted via /assistance/request.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 15, "pattern": "^AST-2027-[A-Z0-9]{6}$" },
+        "referenceId": { "type": "string", "maxLength": 15, "pattern": "^AST-2027-[A-Z0-9]{6}$" },
+        "visitorFirstName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "visitorEmail": { "type": "string", "format": "email", "maxLength": 254 },
+        "helpType": { "type": "string", "maxLength": 60 },
+        "preferredLanguages": { "type": "array", "description": "1 to 10 supported language codes." },
+        "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "timeWindow": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "location": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "groupSize": { "type": "integer" },
+        "accessibilityNeeds": { "type": "string", "maxLength": 500 },
+        "travelDetails": { "type": "object", "description": "Optional arrival/flight/train/ticket and visa/passport expiry dates only." },
+        "consent": { "type": "object" },
+        "status": { "type": "string", "enum": ["requested", "matching", "assigned", "in_progress", "completed", "cancelled", "escalated"] },
+        "assignedVolunteerId": { "type": "string", "maxLength": 128 },
+        "assignedVolunteerCode": { "type": "string", "maxLength": 40 },
+        "assignedVolunteerFirstName": { "type": "string", "maxLength": 100 },
+        "assignedVolunteerLanguages": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "referenceId", "visitorFirstName", "visitorEmail", "helpType", "preferredLanguages", "date", "timeWindow", "location", "groupSize", "consent", "status", "createdAt", "updatedAt"]
+    },
+    "AssistanceTracking": {
+      "title": "AssistanceTracking",
+      "description": "PII-free lookup projection keyed by SHA-256(REF:email) enabling visitors to track assigned volunteers and handholding stages safely.",
+      "type": "object",
+      "properties": {
+        "referenceId": { "type": "string", "maxLength": 15, "pattern": "^AST-2027-[A-Z0-9]{6}$" },
+        "status": { "type": "string", "enum": ["requested", "matching", "assigned", "in_progress", "completed", "cancelled", "escalated"] },
+        "helpType": { "type": "string", "enum": ["airport_railway_arrival", "local_travel", "accommodation_help", "ghat_visit_guidance", "translation", "general_guidance"] },
+        "date": { "type": "string", "format": "date", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "timeWindow": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "location": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "preferredLanguages": { "type": "array", "description": "1 to 10 supported language codes." },
+        "assignedVolunteerCode": { "type": "string", "maxLength": 40 },
+        "assignedVolunteerFirstName": { "type": "string", "maxLength": 100 },
+        "assignedVolunteerLanguages": { "type": "array", "description": "Up to 10 language codes." },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["referenceId", "status", "helpType", "date", "timeWindow", "location", "preferredLanguages", "createdAt", "updatedAt"]
     }
   },
   "firestore": {
@@ -482,6 +587,22 @@
     "/staff_invites/{inviteId}": {
       "schema": { "$ref": "#/entities/StaffInvite" },
       "description": "Admin-only staff role invitation records."
+    },
+    "/org_registrations/{orgCode}": {
+      "schema": { "$ref": "#/entities/OrgRegistration" },
+      "description": "Insert-only organization registrations from /org/register; admin/moderator read, admin status update."
+    },
+    "/volunteer_onboardings/{volunteerCode}": {
+      "schema": { "$ref": "#/entities/VolunteerOnboarding" },
+      "description": "Insert-only 18+ volunteer onboarding submissions from /volunteer/onboarding; staff read/stage update."
+    },
+    "/intl_assistance_requests/{referenceId}": {
+      "schema": { "$ref": "#/entities/IntlAssistanceRequest" },
+      "description": "Insert-only international visitor assistance requests with optional travel metadata from /assistance/request; staff read, admin update."
+    },
+    "/assistance_tracking/{trackingHash}": {
+      "schema": { "$ref": "#/entities/AssistanceTracking" },
+      "description": "PII-free visitor handholding tracker keyed by SHA-256(REF:email); anonymous single-doc get, staff list, admin update."
     }
   }
 }

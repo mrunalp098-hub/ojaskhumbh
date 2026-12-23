@@ -40,7 +40,7 @@ export function DetailDrawer({
 
   return (
     <div
-      className="fixed inset-0 z-[60] flex justify-end bg-ink/40 backdrop-blur-[1px]"
+      className="fixed inset-0 z-[60] flex justify-end bg-ink/40"
       role="dialog"
       aria-modal="true"
       aria-labelledby={titleId}
@@ -49,7 +49,7 @@ export function DetailDrawer({
       }}
     >
       <div
-        className={`flex h-full w-full flex-col border-l border-hairline bg-white shadow-2xl ${
+        className={`flex h-full w-full flex-col border-l border-hairline bg-white ${
           wide ? 'max-w-2xl' : 'max-w-lg'
         }`}
       >

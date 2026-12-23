@@ -417,7 +417,7 @@ export function AdminSponsorsPage() {
           emptyDescription="Incoming sponsor and institutional inquiries will appear here."
         />
       ) : tab === 'categories' ? (
-        <div className="divide-y divide-hairline rounded-xl border border-hairline bg-white">
+        <div className="divide-y divide-hairline rounded-lg border border-hairline bg-white">
           {categories.length === 0 ? (
             <p className="px-6 py-10 text-center text-sm text-ink-subtle">No sponsor categories created yet.</p>
           ) : (

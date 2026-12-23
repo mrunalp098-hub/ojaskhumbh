@@ -53,18 +53,18 @@ export function EventsPage() {
           {loading ? (
             <div className="space-y-6">
               {Array.from({ length: 3 }).map((_, idx) => (
-                <div key={idx} className="h-36 animate-pulse rounded-2xl border border-hairline bg-white" />
+                <div key={idx} className="h-36 animate-pulse rounded-lg border border-hairline bg-white" />
               ))}
             </div>
           ) : error ? (
-            <div className="rounded-2xl border border-hairline bg-white px-6 py-14 text-center">
+            <div className="rounded-lg border border-hairline bg-white px-6 py-14 text-center">
               <p className="font-sans text-sm text-ink-muted">{t('eventsPage.errorBody')}</p>
               <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-5">
                 {t('common.retry')}
               </Button>
             </div>
           ) : events.length === 0 ? (
-            <div className="flex flex-col items-center rounded-2xl border border-dashed border-hairline bg-white/85 px-6 py-16 text-center">
+            <div className="flex flex-col items-center rounded-lg border border-dashed border-hairline bg-white/85 px-6 py-16 text-center">
               <Calendar aria-hidden="true" className="h-8 w-8 text-saffron" />
               <p className="mt-4 max-w-md font-serif text-xl font-medium text-brand-deep">
                 {t('eventsPage.officialPlaceholder')}
@@ -75,7 +75,7 @@ export function EventsPage() {
               {!hasOfficialEvents && (
                 <div
                   role="note"
-                  className="mb-8 flex items-center gap-3 rounded-xl border border-gold/40 bg-white px-4 py-3 text-sm text-brand-deep"
+                  className="mb-8 flex items-center gap-3 rounded-lg border border-gold/40 bg-white px-4 py-3 text-sm text-brand-deep"
                 >
                   <Calendar aria-hidden="true" className="h-4 w-4 shrink-0 text-saffron" />
                   <p className="font-sans text-sm">{t('eventsPage.officialPlaceholder')}</p>
@@ -96,7 +96,7 @@ export function EventsPage() {
                         aria-hidden="true"
                         className="absolute top-6 -left-[31px] h-3.5 w-3.5 rounded-full border-2 border-ivory bg-saffron sm:-left-[39px]"
                       />
-                      <article className="rounded-2xl border border-hairline bg-white p-6">
+                      <article className="rounded-lg border border-hairline bg-white p-6">
                         <div className="flex flex-wrap items-center justify-between gap-2">
                           <span className="font-sans text-xs font-semibold tracking-wider text-saffron uppercase">
                             {startDate

@@ -783,7 +783,7 @@ export function AdminContentPage() {
           />
 
           {(tab === 'destinations' || tab === 'events' || tab === 'facilities' || tab === 'emergency') && (
-            <div className="space-y-3 rounded-xl border border-hairline bg-ivory/40 p-4">
+            <div className="space-y-3 rounded-lg border border-hairline bg-ivory/40 p-4">
               {tab === 'events' && (
                 <label className="flex items-center gap-2 text-sm text-ink">
                   <input type="checkbox" checked={isOfficialField} onChange={(e) => setIsOfficialField(e.target.checked)} className="h-4 w-4 rounded border-hairline text-brand" />
@@ -809,7 +809,7 @@ export function AdminContentPage() {
 
           <label className="flex items-center gap-2.5 text-sm font-medium text-ink">
             <input type="checkbox" checked={isPublishedField} onChange={(e) => setIsPublishedField(e.target.checked)} className="h-4 w-4 rounded border-hairline text-brand" />
-            Published (visible on the public OJAS 360 website)
+            Published (visible on the public OjasKumbh 360 website)
           </label>
 
           <button

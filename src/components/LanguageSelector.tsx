@@ -384,7 +384,7 @@ export function LanguageSelector({
                       duration: shouldReduceMotion ? 0.05 : 0.26,
                       ease: [0.16, 1, 0.3, 1],
                     }}
-                    className="relative z-10 w-full max-h-[82svh] overflow-hidden rounded-t-2xl border-t border-hairline bg-white text-ink shadow-2xl pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+                    className="relative z-10 w-full max-h-[82svh] overflow-hidden rounded-t-2xl border-t border-hairline bg-white text-ink pb-[max(0.5rem,env(safe-area-inset-bottom))]"
                   >
                     <div className="flex justify-center pt-2.5" aria-hidden="true">
                       <span className="h-1 w-10 rounded-full bg-hairline" />
@@ -417,7 +417,7 @@ export function LanguageSelector({
                   duration: shouldReduceMotion ? 0.05 : 0.18,
                   ease: [0.16, 1, 0.3, 1],
                 }}
-                className={`absolute z-50 w-72 overflow-hidden rounded-xl border border-hairline bg-white text-ink shadow-[0_22px_50px_-18px_rgba(41,19,77,0.28)] ${
+                className={`absolute z-50 w-72 overflow-hidden rounded-lg border border-hairline bg-white text-ink ${
                   isFooter ? 'bottom-full mb-2.5' : 'top-full mt-2'
                 } ${align === 'right' ? 'right-0' : 'left-0'}`}
               >

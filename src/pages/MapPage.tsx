@@ -232,14 +232,14 @@ export function MapPage() {
       return (
         <div className="space-y-3">
           {Array.from({ length: 4 }).map((_, idx) => (
-            <div key={idx} className="h-24 animate-pulse rounded-xl border border-hairline bg-ivory" />
+            <div key={idx} className="h-24 animate-pulse rounded-lg border border-hairline bg-ivory" />
           ))}
         </div>
       );
     }
     if (error) {
       return (
-        <div className="rounded-xl border border-hairline bg-ivory p-6 text-center">
+        <div className="rounded-lg border border-hairline bg-ivory p-6 text-center">
           <p className="font-sans text-sm text-ink-muted">{t('map.errorBody')}</p>
           <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-4">
             {t('common.retry')}
@@ -249,7 +249,7 @@ export function MapPage() {
     }
     if (filteredPlaces.length === 0) {
       return (
-        <div className="rounded-xl border border-dashed border-hairline bg-ivory/70 p-6 text-center">
+        <div className="rounded-lg border border-dashed border-hairline bg-ivory/70 p-6 text-center">
           <p className="font-sans text-sm font-medium text-brand-deep">{t('map.emptyTitle')}</p>
           <p className="mt-1 font-sans text-xs text-ink-muted">{t('map.emptyBody')}</p>
           {(searchQuery || selectedCategories.size > 0 || radiusKm !== null) && (
@@ -287,7 +287,7 @@ export function MapPage() {
             <article
               key={place.id}
               onClick={() => setSelectedPlace(place)}
-              className={`cursor-pointer rounded-xl border bg-white p-4 transition-colors ${
+              className={`cursor-pointer rounded-lg border bg-white p-4 transition-colors ${
                 isSelected ? 'border-saffron ring-1 ring-saffron/30' : 'border-hairline hover:border-gold'
               }`}
             >
@@ -369,7 +369,7 @@ export function MapPage() {
         {/* Crowd disclaimer banner */}
         <div
           role="note"
-          className="mt-6 flex items-start gap-3 rounded-xl border border-gold/40 bg-white px-4 py-3 text-sm text-brand-deep"
+          className="mt-6 flex items-start gap-3 rounded-lg border border-gold/40 bg-white px-4 py-3 text-sm text-brand-deep"
         >
           <AlertTriangle aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-saffron" />
           <p className="font-sans text-xs sm:text-sm leading-relaxed">{t('map.crowdBanner')}</p>
@@ -519,7 +519,7 @@ export function MapPage() {
         </div>
 
         {/* Route Planning Strip */}
-        <div className="mt-4 rounded-2xl border border-hairline bg-white p-4">
+        <div className="mt-4 rounded-lg border border-hairline bg-white p-4">
           <div className="flex flex-col gap-3 md:flex-row md:items-center">
             <span className="shrink-0 font-sans text-xs font-semibold tracking-wider text-brand-deep uppercase">
               {t('map.routeTitle')}

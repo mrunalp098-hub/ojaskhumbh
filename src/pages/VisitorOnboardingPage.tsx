@@ -192,7 +192,7 @@ export function VisitorOnboardingPage() {
               }}
             >
               {sampleDays.length > 0 && (
-                <div className="mt-6 w-full rounded-2xl border border-gold/40 bg-ivory p-5 sm:p-6">
+                <div className="mt-6 w-full rounded-lg border border-gold/40 bg-ivory p-5 sm:p-6">
                   <div className="flex items-center gap-2.5 text-brand">
                     <CalendarDays aria-hidden="true" className="h-5 w-5 text-saffron" />
                     <h3 className="font-serif text-xl font-medium text-brand-deep">
@@ -207,7 +207,7 @@ export function VisitorOnboardingPage() {
                     {sampleDays.map((day) => (
                       <li
                         key={day.dayNumber}
-                        className="rounded-xl border border-hairline bg-white p-4"
+                        className="rounded-lg border border-hairline bg-white p-4"
                       >
                         <div className="flex flex-wrap items-baseline justify-between gap-2">
                           <span className="font-sans text-xs font-semibold uppercase tracking-[0.12em] text-saffron">
@@ -230,7 +230,7 @@ export function VisitorOnboardingPage() {
               )}
             </FormSuccessCard>
           ) : (
-            <div className="rounded-2xl border border-hairline bg-white p-6 sm:p-9 shadow-xs">
+            <div className="rounded-lg border border-hairline bg-white p-6 sm:p-9">
               <div className="mb-8">
                 <div className="flex items-center justify-between gap-3">
                   <span className="font-sans text-xs font-semibold uppercase tracking-[0.14em] text-saffron">
@@ -480,7 +480,7 @@ export function VisitorOnboardingPage() {
 
                 {step === 4 && reviewValues && (
                   <div className="space-y-6">
-                    <dl className="grid grid-cols-1 gap-4 rounded-xl border border-hairline bg-ivory/60 p-5 sm:grid-cols-2">
+                    <dl className="grid grid-cols-1 gap-4 rounded-lg border border-hairline bg-ivory/60 p-5 sm:grid-cols-2">
                       <div>
                         <dt className="font-sans text-xs text-ink-subtle">
                           {t('onboarding.fields.fullName')}

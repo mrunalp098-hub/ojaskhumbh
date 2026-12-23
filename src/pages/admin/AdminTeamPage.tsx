@@ -179,7 +179,7 @@ export function AdminTeamPage() {
         <div className="space-y-6">
           <div className="grid gap-6 lg:grid-cols-2">
             {/* Record Staff Invite */}
-            <form onSubmit={(e) => void handleInvite(e)} className="space-y-3 rounded-xl border border-hairline bg-white p-5">
+            <form onSubmit={(e) => void handleInvite(e)} className="space-y-3 rounded-lg border border-hairline bg-white p-5">
               <h2 className="font-serif text-lg font-semibold text-ink">Invite Staff Member</h2>
               <p className="text-xs text-ink-muted">Record an invitation by email and intended role.</p>
               <div className="flex flex-col gap-2.5 sm:flex-row">
@@ -211,7 +211,7 @@ export function AdminTeamPage() {
             </form>
 
             {/* Assign Role by UID */}
-            <div className="space-y-3 rounded-xl border border-hairline bg-white p-5">
+            <div className="space-y-3 rounded-lg border border-hairline bg-white p-5">
               <h2 className="font-serif text-lg font-semibold text-ink">Assign Role by User ID</h2>
               <p className="text-xs text-ink-muted">Grant or update access for an existing Firebase Auth UID.</p>
               <div className="flex flex-col gap-2.5 sm:flex-row">
@@ -244,7 +244,7 @@ export function AdminTeamPage() {
           </div>
 
           {/* Active Roles Table */}
-          <div className="overflow-hidden rounded-xl border border-hairline bg-white">
+          <div className="overflow-hidden rounded-lg border border-hairline bg-white">
             <div className="border-b border-hairline px-5 py-3.5">
               <h2 className="text-sm font-semibold text-ink">Assigned Roles ({roles.length})</h2>
             </div>
@@ -302,7 +302,7 @@ export function AdminTeamPage() {
           </div>
 
           {/* Pending / Historical Invites */}
-          <div className="overflow-hidden rounded-xl border border-hairline bg-white">
+          <div className="overflow-hidden rounded-lg border border-hairline bg-white">
             <div className="border-b border-hairline px-5 py-3.5">
               <h2 className="text-sm font-semibold text-ink">Staff Invites ({invites.length})</h2>
             </div>

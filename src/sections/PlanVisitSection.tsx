@@ -30,16 +30,22 @@ export function PlanVisitSection() {
           />
         </Reveal>
 
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-7">
           {PLAN_STAGES.map((stage, idx) => (
-            <Reveal key={stage.id} delay={0.07 * idx} className="min-w-0">
+            <Reveal key={stage.id} delay={0.08 * idx} className="min-w-0">
               <Link
                 to={stage.to}
-                className="group flex h-full min-w-0 flex-col border-t-2 border-hairline pt-7 transition-colors duration-300 hover:border-saffron focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-saffron"
+                className="group flex h-full min-w-0 flex-col rounded-lg border border-hairline border-t-[3px] border-t-brand bg-white p-6 transition-all duration-300 ease-out hover:-translate-y-1.5 hover:border-saffron hover:border-t-saffron focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-saffron"
               >
-                <span className="font-serif text-3xl sm:text-[2.25rem] font-normal text-gold transition-colors duration-300 group-hover:text-saffron tabular-nums">
-                  {formatTwoDigitIndex(idx + 1)}
-                </span>
+                <div className="flex items-center justify-between">
+                  <span className="font-serif text-3xl sm:text-[2.25rem] font-normal text-saffron tabular-nums transition-transform duration-300 group-hover:translate-x-0.5">
+                    {formatTwoDigitIndex(idx + 1)}
+                  </span>
+                  <ArrowRight
+                    className="h-4 w-4 text-ink-muted transition-all duration-300 group-hover:translate-x-1 group-hover:text-saffron-hover"
+                    aria-hidden="true"
+                  />
+                </div>
                 <h3 className="mt-5 font-serif text-xl sm:text-[1.35rem] font-medium leading-[1.25] text-brand-deep break-words">
                   {t(stage.titleKey)}
                 </h3>

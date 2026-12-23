@@ -88,7 +88,7 @@ export function SafetyRequestPage() {
 
         <div
           role="note"
-          className="mt-8 rounded-2xl border border-amber-300 bg-amber-50 p-5 sm:p-6 text-amber-950"
+          className="mt-8 rounded-lg border border-amber-300 bg-amber-50 p-5 sm:p-6 text-amber-950"
         >
           <div className="flex items-start gap-3">
             <AlertTriangle aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-amber-700" />
@@ -99,7 +99,7 @@ export function SafetyRequestPage() {
               <p className="mt-1 font-sans text-sm leading-relaxed text-amber-900">
                 {t('safetyRequest.emergencyBannerText')}
               </p>
-              <div className="mt-3 rounded-xl border border-amber-200 bg-white/80 px-4 py-3">
+              <div className="mt-3 rounded-lg border border-amber-200 bg-white/80 px-4 py-3">
                 <p className="font-sans text-xs font-semibold uppercase tracking-[0.12em] text-amber-800">
                   {t('safetyRequest.emergencyNumbersLabel')}
                 </p>
@@ -128,7 +128,7 @@ export function SafetyRequestPage() {
             <form
               onSubmit={handleSubmit(onSubmit)}
               noValidate
-              className="rounded-2xl border border-hairline bg-white p-6 sm:p-9 shadow-xs space-y-6"
+              className="rounded-lg border border-hairline bg-white p-6 sm:p-9 space-y-6"
             >
               <HoneypotField id="safety-website" {...register('website')} />
               <FormErrorBanner message={submitError} />

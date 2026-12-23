@@ -115,14 +115,14 @@ export function PartnersPage() {
 
                   {loading ? (
                     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                      <div className="h-32 animate-pulse rounded-2xl border border-hairline bg-white/70" />
-                      <div className="h-32 animate-pulse rounded-2xl border border-hairline bg-white/70" />
+                      <div className="h-32 animate-pulse rounded-lg border border-hairline bg-white/70" />
+                      <div className="h-32 animate-pulse rounded-lg border border-hairline bg-white/70" />
                     </div>
                   ) : categorySponsors.length > 0 ? (
                     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
                       {categorySponsors.map((sponsor, idx) => {
                         const content = (
-                          <div className="flex h-32 flex-col items-center justify-center rounded-2xl border border-hairline bg-white p-6 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-gold hover:shadow-sm">
+                          <div className="flex h-32 flex-col items-center justify-center rounded-lg border border-hairline bg-white p-6 text-center transition-all duration-200 hover:-translate-y-0.5 hover:border-gold">
                             {sponsor.logoUrl ? (
                               <img
                                 src={sponsor.logoUrl}
@@ -145,7 +145,7 @@ export function PartnersPage() {
                             href={sponsor.websiteUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron rounded-2xl"
+                            className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron rounded-lg"
                           >
                             {content}
                           </a>
@@ -155,7 +155,7 @@ export function PartnersPage() {
                       })}
                     </div>
                   ) : (
-                    <div className="flex h-32 max-w-sm flex-col items-center justify-center rounded-2xl border border-dashed border-hairline bg-white/70 px-6 text-center">
+                    <div className="flex h-32 max-w-sm flex-col items-center justify-center rounded-lg border border-dashed border-hairline bg-white/70 px-6 text-center">
                       <Building2 aria-hidden="true" className="h-6 w-6 text-ink-subtle/60" />
                       <span className="mt-2.5 font-sans text-sm font-medium text-ink-subtle">
                         {t('partnersPage.placeholderTile')}

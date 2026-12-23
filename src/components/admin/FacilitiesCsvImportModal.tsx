@@ -58,12 +58,12 @@ export function FacilitiesCsvImportModal({
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-center justify-center bg-ink/50 p-4 backdrop-blur-[2px]"
+      className="fixed inset-0 z-[70] flex items-center justify-center bg-ink/50 p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Bulk import facilities CSV"
     >
-      <div className="flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-xl border border-hairline bg-white shadow-2xl">
+      <div className="flex max-h-[88vh] w-full max-w-4xl flex-col overflow-hidden rounded-lg border border-hairline bg-white">
         <div className="flex items-start justify-between border-b border-hairline bg-ivory/60 px-6 py-4">
           <div>
             <h2 className="font-serif text-xl font-semibold text-ink">Bulk Import Facilities (CSV)</h2>
@@ -82,7 +82,7 @@ export function FacilitiesCsvImportModal({
         </div>
 
         <div className="flex-1 space-y-4 overflow-y-auto px-6 py-5">
-          <label className="flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-hairline bg-ivory/40 px-6 py-8 text-center transition-colors hover:border-brand/40 hover:bg-ivory">
+          <label className="flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-dashed border-hairline bg-ivory/40 px-6 py-8 text-center transition-colors hover:border-brand/40 hover:bg-ivory">
             <Upload className="h-6 w-6 text-brand" aria-hidden="true" />
             <span className="mt-2 text-sm font-medium text-ink">
               {fileName || 'Choose a CSV file to preview & validate'}

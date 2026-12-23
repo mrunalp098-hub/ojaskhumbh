@@ -10,6 +10,7 @@ import {
   LifeBuoy,
   LogOut,
   Menu,
+  Network,
   Shield,
   UserCheck,
   Users,
@@ -17,6 +18,7 @@ import {
 } from 'lucide-react';
 import { signOutUser } from '../../lib/auth';
 import { SESSION_TIMEOUT_MS } from '../../utils/adminUtils';
+import { BrandMark } from '../BrandMark';
 import { useAdminSession } from './AdminGuard';
 import { StatusBadge } from './StatusBadge';
 
@@ -30,6 +32,7 @@ interface NavItem {
 
 const NAV_ITEMS: readonly NavItem[] = [
   { to: '/admin', label: 'Overview', icon: LayoutDashboard, end: true },
+  { to: '/admin/operations', label: 'Operations', icon: Network, adminOnly: true },
   { to: '/admin/volunteers', label: 'Volunteers', icon: UserCheck },
   { to: '/admin/visitors', label: 'Visitors', icon: Users, adminOnly: true },
   { to: '/admin/sponsors', label: 'Sponsors', icon: Handshake, adminOnly: true },
@@ -53,7 +56,7 @@ export function AdminLayout({ children }: { children: ReactNode }) {
     navigate('/admin/login', { replace: true });
   }, [navigate]);
 
-  // 60-minute inactivity session timeout
+  // 30-minute inactivity session timeout
   useEffect(() => {
     const resetTimer = () => {
       if (timeoutRef.current !== null) {
@@ -90,14 +93,12 @@ export function AdminLayout({ children }: { children: ReactNode }) {
     <div className="flex h-full flex-col bg-brand-deep text-white">
       <div className="flex items-center justify-between border-b border-white/10 px-5 py-5">
         <Link to="/admin" className="flex items-center gap-2.5" onClick={() => setSidebarOpen(false)}>
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-saffron font-serif text-lg font-bold text-white shadow-sm">
-            O
-          </div>
+          <BrandMark size="md" tone="onDark" />
           <div>
             <p className="font-serif text-base font-semibold leading-none tracking-wide text-white">
-              OJAS 360
+              OjasKumbh 360
             </p>
-            <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-white/60">
+            <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-white/70">
               Staff Console
             </p>
           </div>
@@ -124,7 +125,7 @@ export function AdminLayout({ children }: { children: ReactNode }) {
               className={({ isActive }) =>
                 `flex items-center gap-3 rounded-lg px-3.5 py-2.5 text-sm font-medium transition-colors ${
                   isActive
-                    ? 'bg-saffron text-white shadow-sm'
+                    ? 'bg-saffron text-ink'
                     : 'text-white/75 hover:bg-white/10 hover:text-white'
                 }`
               }
@@ -144,8 +145,8 @@ export function AdminLayout({ children }: { children: ReactNode }) {
           <span>View Public Site</span>
           <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
         </Link>
-        <p className="mt-3 px-1 text-[11px] text-white/45">
-          Auto sign-out after 60 min idle
+        <p className="mt-3 px-1 text-[11px] text-white/70">
+          Auto sign-out after 30 min idle
         </p>
       </div>
     </div>
@@ -167,10 +168,10 @@ export function AdminLayout({ children }: { children: ReactNode }) {
           aria-label="Admin navigation"
         >
           <div
-            className="fixed inset-0 bg-ink/50 backdrop-blur-[1px]"
+            className="fixed inset-0 bg-ink/50"
             onClick={() => setSidebarOpen(false)}
           />
-          <aside className="relative z-10 h-full w-64 max-w-[82vw] shadow-2xl">
+          <aside className="relative z-10 h-full w-64 max-w-[82vw]">
             {sidebarContent}
           </aside>
         </div>
@@ -178,7 +179,7 @@ export function AdminLayout({ children }: { children: ReactNode }) {
 
       <div className="flex min-w-0 flex-1 flex-col">
         {/* Top bar */}
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b border-hairline bg-white/95 px-4 backdrop-blur sm:px-6">
+        <header className="sticky top-0 z-30 flex h-16 items-center justify-between gap-4 border-b border-hairline bg-white px-4 sm:px-6">
           <div className="flex items-center gap-3">
             <button
               type="button"

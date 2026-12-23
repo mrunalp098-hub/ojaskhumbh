@@ -57,7 +57,7 @@ export function FormSuccessCard({
       ref={cardRef}
       role="status"
       aria-live="polite"
-      className="scroll-mt-28 rounded-2xl border border-hairline bg-white p-7 sm:p-10 shadow-xs"
+      className="scroll-mt-28 rounded-lg border border-hairline bg-white p-7 sm:p-10"
     >
       <div className="flex flex-col items-start gap-4">
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-brand/8 text-brand">
@@ -72,7 +72,7 @@ export function FormSuccessCard({
           {description}
         </p>
 
-        <div className="mt-2 flex w-full max-w-md flex-wrap items-center justify-between gap-3 rounded-xl border border-gold/40 bg-ivory px-4 py-3.5">
+        <div className="mt-2 flex w-full max-w-md flex-wrap items-center justify-between gap-3 rounded-lg border border-gold/40 bg-ivory px-4 py-3.5">
           <div>
             <p className="font-sans text-[11px] font-medium uppercase tracking-[0.12em] text-ink-subtle">
               {t('forms.referenceIdLabel')}

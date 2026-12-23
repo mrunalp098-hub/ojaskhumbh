@@ -1,7 +1,14 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 
-export type ButtonVariant = 'primary' | 'secondary' | 'outlineLight' | 'primaryLight' | 'ghost';
+export type ButtonVariant =
+  | 'primary'
+  | 'secondary'
+  | 'outlineLight'
+  | 'primaryLight'
+  | 'brand'
+  | 'danger'
+  | 'ghost';
 export type ButtonSize = 'sm' | 'md' | 'lg';
 
 interface BaseProps {
@@ -26,18 +33,23 @@ interface ButtonAsNative
 export type ButtonProps = ButtonAsLink | ButtonAsNative;
 
 const BASE_CLASSES =
-  'inline-flex max-w-full items-center justify-center gap-2 whitespace-normal text-center sm:whitespace-nowrap shrink-0 rounded-full font-sans font-medium tracking-[0.01em] transition-all duration-200 ease-out cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-saffron disabled:opacity-50 disabled:cursor-not-allowed';
+  'inline-flex max-w-full items-center justify-center gap-2 whitespace-normal text-center sm:whitespace-nowrap shrink-0 rounded-lg font-sans font-medium tracking-[0.01em] transition-all duration-200 ease-out hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:translate-y-0 disabled:active:scale-100';
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
+  // Charcoal #1F2328 on #E07B00 yields >5.9:1 WCAG AA contrast
   primary:
-    'bg-saffron text-white hover:bg-saffron-hover shadow-sm hover:shadow-md active:scale-[0.99]',
+    'border border-saffron bg-saffron text-ink hover:bg-saffron-hover hover:border-saffron-hover hover:text-ink',
   secondary:
-    'border border-brand/25 bg-transparent text-brand hover:bg-brand hover:text-white hover:border-brand',
+    'border border-brand bg-white text-brand hover:bg-brand hover:text-white',
   outlineLight:
-    'border border-white/60 bg-white/10 text-white backdrop-blur-xs hover:bg-white hover:text-brand-deep hover:border-white',
+    'border border-white bg-brand text-white hover:bg-white hover:text-brand',
   primaryLight:
-    'bg-white text-brand-deep hover:bg-ivory-warm shadow-sm hover:shadow-md active:scale-[0.99]',
-  ghost: 'text-brand hover:text-saffron bg-transparent px-0',
+    'border border-white bg-white text-brand hover:bg-ivory hover:border-ivory',
+  brand:
+    'border border-brand bg-brand text-white hover:bg-ink hover:border-ink',
+  danger:
+    'border border-danger bg-danger text-white hover:bg-ink hover:border-ink',
+  ghost: 'border border-transparent bg-transparent text-brand hover:text-warning px-0',
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {

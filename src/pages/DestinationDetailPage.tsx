@@ -95,7 +95,7 @@ export function DestinationDetailPage() {
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
           <div className="h-5 w-32 animate-pulse rounded bg-white" />
-          <div className="mt-6 aspect-[16/9] animate-pulse rounded-2xl bg-white" />
+          <div className="mt-6 aspect-[16/9] animate-pulse rounded-lg bg-white" />
           <div className="mt-8 h-10 w-2/3 animate-pulse rounded bg-white" />
           <div className="mt-4 h-20 w-full animate-pulse rounded bg-white" />
         </Container>
@@ -107,7 +107,7 @@ export function DestinationDetailPage() {
     return (
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
-          <div className="rounded-2xl border border-hairline bg-white px-6 py-16 text-center">
+          <div className="rounded-lg border border-hairline bg-white px-6 py-16 text-center">
             <p className="font-sans text-sm text-ink-muted">{t('discoverPage.errorBody')}</p>
             <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-5">
               {t('common.retry')}
@@ -122,7 +122,7 @@ export function DestinationDetailPage() {
     return (
       <div className="bg-ivory pt-28 pb-20 sm:pt-36 sm:pb-28">
         <Container size="narrow">
-          <div className="rounded-2xl border border-hairline bg-white px-6 py-16 text-center">
+          <div className="rounded-lg border border-hairline bg-white px-6 py-16 text-center">
             <Compass aria-hidden="true" className="mx-auto h-8 w-8 text-ink-subtle" />
             <h1 className="mt-4 font-serif text-3xl font-medium text-brand-deep">
               {t('discoverPage.notFoundTitle')}
@@ -173,7 +173,7 @@ export function DestinationDetailPage() {
           <span>{t('discoverPage.backToDiscover')}</span>
         </Link>
 
-        <div className="mt-6 overflow-hidden rounded-3xl border border-hairline bg-white">
+        <div className="mt-6 overflow-hidden rounded-lg border border-hairline bg-white">
           <div className="relative aspect-[16/9] w-full max-h-[460px] overflow-hidden bg-brand-deep/10">
             {imageUrl ? (
               <img src={imageUrl} alt={name} className="h-full w-full object-cover" />
@@ -219,7 +219,7 @@ export function DestinationDetailPage() {
             {t('discoverPage.visitorInfoTitle')}
           </h2>
           <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3">
-            <div className="rounded-2xl border border-hairline bg-white p-6">
+            <div className="rounded-lg border border-hairline bg-white p-6">
               <div className="flex items-center gap-2.5 text-saffron">
                 <Sparkles aria-hidden="true" className="h-5 w-5" />
                 <h3 className="font-serif text-lg font-medium text-brand-deep">
@@ -228,7 +228,7 @@ export function DestinationDetailPage() {
               </div>
               <p className="mt-3 font-sans text-sm leading-relaxed text-ink-muted">{etiquette}</p>
             </div>
-            <div className="rounded-2xl border border-hairline bg-white p-6">
+            <div className="rounded-lg border border-hairline bg-white p-6">
               <div className="flex items-center gap-2.5 text-saffron">
                 <Backpack aria-hidden="true" className="h-5 w-5" />
                 <h3 className="font-serif text-lg font-medium text-brand-deep">
@@ -237,7 +237,7 @@ export function DestinationDetailPage() {
               </div>
               <p className="mt-3 font-sans text-sm leading-relaxed text-ink-muted">{whatToCarry}</p>
             </div>
-            <div className="rounded-2xl border border-hairline bg-white p-6">
+            <div className="rounded-lg border border-hairline bg-white p-6">
               <div className="flex items-center gap-2.5 text-saffron">
                 <Clock aria-hidden="true" className="h-5 w-5" />
                 <h3 className="font-serif text-lg font-medium text-brand-deep">
@@ -251,7 +251,7 @@ export function DestinationDetailPage() {
 
         {/* Embedded Map & Directions */}
         <section className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
-          <div className="flex flex-col rounded-2xl border border-hairline bg-white p-6">
+          <div className="flex flex-col rounded-lg border border-hairline bg-white p-6">
             <h2 className="font-serif text-2xl font-medium text-brand-deep">
               {t('discoverPage.locationTitle')}
             </h2>
@@ -291,7 +291,7 @@ export function DestinationDetailPage() {
           </div>
 
           {/* Nearby Facilities */}
-          <div className="rounded-2xl border border-hairline bg-white p-6">
+          <div className="rounded-lg border border-hairline bg-white p-6">
             <h2 className="font-serif text-2xl font-medium text-brand-deep">
               {t('discoverPage.nearbyFacilitiesTitle')}
             </h2>

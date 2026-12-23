@@ -6,7 +6,7 @@ import {
   type UserRole,
 } from '../types/database.ts';
 
-export const SESSION_TIMEOUT_MS = 60 * 60 * 1000; // 60 minutes inactivity auto-logout
+export const SESSION_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutes inactivity auto-logout
 
 export const ADMIN_BOOTSTRAP_EMAIL = 'mrunalpawar073@gmail.com';
 

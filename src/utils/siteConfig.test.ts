@@ -88,7 +88,7 @@ test('all 22 locale files have zero missing or empty keys compared to English', 
 
 test('required proper nouns remain unchanged across all 22 locales', () => {
   const checks: Array<[string, string]> = [
-    ['brand.name', 'OJAS 360'],
+    ['brand.name', 'OjasKumbh 360'],
     ['hero.label', 'Nashik'],
     ['hero.label', 'Trimbakeshwar'],
     ['hero.description', 'Simhastha Kumbh'],
@@ -190,8 +190,13 @@ test('Intl formatters return non-empty locale-aware outputs across all 22 langua
 
 test('all referenced generated image files exist on disk', () => {
   for (const [name, imgPath] of Object.entries(IMAGES)) {
-    const absPath = path.resolve(process.cwd(), imgPath.replace(/^\//, ''));
-    assert.ok(fs.existsSync(absPath), `Missing image asset for ${name}: ${absPath}`);
+    const rel = imgPath.replace(/^\//, '');
+    const directPath = path.resolve(process.cwd(), rel);
+    const publicPath = path.resolve(process.cwd(), 'public', rel);
+    assert.ok(
+      fs.existsSync(directPath) || fs.existsSync(publicPath),
+      `Missing image asset for ${name}: ${directPath} (or ${publicPath})`,
+    );
   }
 });
 

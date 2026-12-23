@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Check, Loader2, Search } from 'lucide-react';
-import { TRANSLATION_BUNDLES } from '../../i18n/config';
+import { enTranslation, loadAllTranslationBundles } from '../../i18n/config';
 import { LANGUAGES, type LanguageCode } from '../../i18n/languages';
 import { adminSaveTranslationOverride, type WithDocId } from '../../lib/adminRepository';
 import type { TranslationEntry } from '../../types/database';
@@ -14,6 +14,10 @@ export function TranslationsManagerPanel({
   overrides: WithDocId<TranslationEntry>[];
   onOverrideSaved: () => void;
 }) {
+  const [bundles, setBundles] = useState<Partial<Record<LanguageCode, Record<string, unknown>>>>({
+    en: enTranslation as Record<string, unknown>,
+  });
+  const [loadingBundles, setLoadingBundles] = useState(true);
   const [selectedLang, setSelectedLang] = useState<LanguageCode>('fr');
   const [search, setSearch] = useState('');
   const [showMissingOnly, setShowMissingOnly] = useState(false);
@@ -22,8 +26,20 @@ export function TranslationsManagerPanel({
   const [saving, setSaving] = useState(false);
   const [feedback, setFeedback] = useState<string | null>(null);
 
+  useEffect(() => {
+    let active = true;
+    void loadAllTranslationBundles().then((loaded) => {
+      if (!active) return;
+      setBundles(loaded);
+      setLoadingBundles(false);
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const englishFlat = useMemo(
-    () => flattenTranslationObject(TRANSLATION_BUNDLES.en as unknown as Record<string, unknown>),
+    () => flattenTranslationObject(enTranslation as unknown as Record<string, unknown>),
     [],
   );
 
@@ -39,23 +55,18 @@ export function TranslationsManagerPanel({
 
   const langStats = useMemo(() => {
     return LANGUAGES.map((lang) => {
-      const targetFlat = flattenTranslationObject(
-        TRANSLATION_BUNDLES[lang.code] as unknown as Record<string, unknown>,
-      );
+      const targetFlat = flattenTranslationObject(bundles[lang.code] ?? {});
       const overrideKeys = new Set(overrideMapByLang.get(lang.code)?.keys() ?? []);
       return {
         ...lang,
         stats: computeTranslationStats(lang.code, englishFlat, targetFlat, overrideKeys),
       };
     });
-  }, [englishFlat, overrideMapByLang]);
+  }, [bundles, englishFlat, overrideMapByLang]);
 
   const selectedBundleFlat = useMemo(
-    () =>
-      flattenTranslationObject(
-        TRANSLATION_BUNDLES[selectedLang] as unknown as Record<string, unknown>,
-      ),
-    [selectedLang],
+    () => flattenTranslationObject(bundles[selectedLang] ?? {}),
+    [bundles, selectedLang],
   );
 
   const selectedOverrides = overrideMapByLang.get(selectedLang) ?? new Map<string, string>();
@@ -93,6 +104,15 @@ export function TranslationsManagerPanel({
     }
   };
 
+  if (loadingBundles) {
+    return (
+      <div className="flex items-center justify-center rounded-lg border border-hairline bg-white py-12 text-xs text-ink-muted">
+        <Loader2 className="mr-2 h-4 w-4 animate-spin text-brand" />
+        Loading all 22 language dictionaries...
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-6">
       {feedback && (
@@ -101,7 +121,6 @@ export function TranslationsManagerPanel({
         </AdminNoticeBanner>
       )}
 
-      {/* Completion Overview Grid */}
       <div>
         <h3 className="mb-3 text-xs font-semibold uppercase tracking-wider text-ink-subtle">
           Language Completion (22 Supported Languages)
@@ -149,8 +168,7 @@ export function TranslationsManagerPanel({
         </div>
       </div>
 
-      {/* Filters */}
-      <div className="flex flex-wrap items-center gap-3 rounded-xl border border-hairline bg-white p-4">
+      <div className="flex flex-wrap items-center gap-3 rounded-lg border border-hairline bg-white p-4">
         <div className="relative flex-1 min-w-[200px]">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-subtle" />
           <input
@@ -175,8 +193,7 @@ export function TranslationsManagerPanel({
         </span>
       </div>
 
-      {/* Keys Table */}
-      <div className="overflow-hidden rounded-xl border border-hairline bg-white">
+      <div className="overflow-hidden rounded-lg border border-hairline bg-white">
         <div className="overflow-x-auto">
           <table className="min-w-full divide-y divide-hairline text-left text-xs">
             <thead className="bg-ivory-warm/70 text-[11px] uppercase tracking-wider text-ink-subtle">

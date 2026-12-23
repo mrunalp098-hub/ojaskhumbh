@@ -29,7 +29,7 @@ export const CATEGORY_META: Record<MapMarkerCategory, CategoryMeta> = {
     icon: Compass,
     bgClass: 'bg-brand-deep/10',
     textClass: 'text-brand-deep',
-    pinColor: '#29134d',
+    pinColor: '#0b2545',
   },
   [FacilityCategory.HOSPITAL]: {
     icon: Hospital,
@@ -75,9 +75,9 @@ export const CATEGORY_META: Record<MapMarkerCategory, CategoryMeta> = {
   },
   [FacilityCategory.ACCOMMODATION]: {
     icon: BedDouble,
-    bgClass: 'bg-purple-50',
+    bgClass: 'bg-slate-100',
     textClass: 'text-brand',
-    pinColor: '#3b1f6b',
+    pinColor: '#133b6b',
   },
   [FacilityCategory.INFORMATION_CENTRE]: {
     icon: Info,

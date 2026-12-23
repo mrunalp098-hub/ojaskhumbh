@@ -1,33 +1,44 @@
-# OJAS 360
+# OJAS 360 – Your Complete Kumbh Companion
 
-Your Complete Kumbh Companion for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027.
+Production-ready multilingual visitor platform for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027, supporting 22 languages, verified destinations and facilities, interactive mapping, registration and volunteer forms, a server-side AI companion, and a secured `/admin` console.
 
-## Configuring OJAS AI
+## Setup
 
-OJAS AI runs strictly behind server-side Express endpoints (`GET /api/ojas-ai/status` and `POST /api/ojas-ai`). The frontend never calls an AI provider directly and never receives an API key.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and set only the variables you need.
+3. Start the development server (Express + Vite middleware on port `3000`):
+   ```bash
+   npm run dev
+   ```
 
-### Environment Variables
+## Environment Variables (Names Only)
 
-Set these variables in the server environment (see `.env.example` for placeholders):
+- `GEMINI_API_KEY` — Optional server-side Gemini API key for live OJAS AI answers.
+- `AI_API_KEY` — Optional alternative server-side AI provider key (takes precedence over `GEMINI_API_KEY`).
+- `AI_MODEL` — Optional AI model identifier (defaults to `gemini-3.5-flash-lite`).
+- `APP_URL` — Public site origin URL used for CORS allowlisting.
+- `VITE_MAPBOX_TOKEN` — Optional public Mapbox token (`pk.*` only; never use a secret `sk.*` token) for `/map`.
+- `VITE_MAINTENANCE_MODE` — Optional flag (`"true"` displays the maintenance page on public routes while keeping `/admin` accessible).
 
-- `AI_API_KEY` (optional): Server-side provider API key. If omitted, the server falls back to `GEMINI_API_KEY`.
-- `GEMINI_API_KEY` (optional): Standard Gemini server-side API key secret.
-- `AI_MODEL` (optional): Configurable model identifier. Defaults to `gemini-3.5-flash-lite`.
-- `APP_URL` (optional): Public origin URL used in the CORS allowlist for `/api/ojas-ai`.
+If neither `AI_API_KEY` nor `GEMINI_API_KEY` is set, `/api/ojas-ai` runs in clearly labelled Demo mode and never pretends live AI is connected.
 
-### Demo Mode
+## Commands
 
-If neither `AI_API_KEY` nor `GEMINI_API_KEY` is configured on the server, `GET /api/ojas-ai/status` returns `{ "demo": true }` and `POST /api/ojas-ai` streams clearly labelled sample answers (`"Demo mode: sample answers, not live AI"`). The UI displays a visible Demo mode badge and banner so sample answers are never presented as live AI.
+- `npm run dev` — Start development server on port `3000`.
+- `npm run lint` — Run TypeScript typechecking (`tsc --noEmit`).
+- `npm run build` — Build optimized production bundle to `dist/`.
+- `npm start` — Run production Express server (`node server.ts`).
+- `npx tsx --test src/utils/*.test.ts` — Run unit and static safety tests.
+- `npx eslint firestore.rules` — Lint Firestore security rules.
 
-### Security & Privacy Safeguards
+## Production & Deployment Notes
 
-- **Validation**: Incoming chat payloads are validated with `zod` (last 20 messages max, 1,000 characters max per message, empty messages rejected, ASCII control characters stripped).
-- **Rate Limits**: 20 requests per minute and 200 requests per day per IP address, returning HTTP `429` with a `Retry-After` header.
-- **CORS**: Restricted to the application's own host, `APP_URL`, and `localhost` / `127.0.0.1` for local development.
-- **Privacy**: Server logs store only anonymous metadata (language code, timestamp, topic category, message length, and demo flag). Message text and personal data are never logged or persisted in the database. Active conversation history lives strictly in the visitor's browser `sessionStorage` and can be cleared immediately with **Delete conversation**.
-- **Safe Rendering**: Assistant markdown renders through pure React JSX (`SafeMarkdown`) without raw HTML injection. Only internal application paths and `https://` URLs are rendered as links.
-- **Grounding**: Live replies pull read-only published `destinations`, verified official `events`, and verified `facilities` from Firestore (cached briefly in memory).
-
-### Interactive Map (Optional)
-
-Set the public client token `VITE_MAPBOX_TOKEN` (a `pk.*` token only; never a secret `sk.*` token) to enable interactive map tiles on `/map`. If omitted, the app renders a friendly `"Map not configured"` list view.
+- **Backend & Security**: Uses Firebase Firestore, Authentication, Cloud Storage, and Cloud Functions v2 (target region: `asia-south1` Mumbai) with hardened role-based `firestore.rules` (Section 11 institutional collections deny direct client writes; `auditLog` is immutable append-only; `volunteerIds` allows public single-doc `get` with non-PII fields only). Never commit private keys or service account files.
+- **Caching & Headers**: Production Express sets immutable 1-year caching on `/assets`, 30-day caching on images/icons, `no-cache` on `index.html` / `robots.txt` / `sitemap.xml`, plus `Strict-Transport-Security`, `Content-Security-Policy` (`frame-ancestors 'none'` in production), `X-Content-Type-Options`, and `Referrer-Policy`.
+- **Key Routes**: `/org/register`, `/org`, `/volunteer/onboarding`, `/volunteer/dashboard`, `/verify/:id`, `/assistance/request`, `/admin/operations`, `/privacy`, `/terms`, `/cookies`.
+- **Documentation**: See [`ARCHITECTURE.md`](./ARCHITECTURE.md), [`SECURITY.md`](./SECURITY.md), [`DEPLOYMENT.md`](./DEPLOYMENT.md), [`DATA_PROTECTION.md`](./DATA_PROTECTION.md), [`TEST_PLAN.md`](./TEST_PLAN.md), and [`PITCH_READINESS.md`](./PITCH_READINESS.md).
+- **Before Launch**: Complete the checklist in `PITCH_READINESS.md`, enable Identity Platform TOTP MFA and App Check, fill in legal placeholders in the privacy/terms pages, and replace sample/unverified content from `/admin/content`.
+- **Admin Access**: `/admin` is disallowed in `robots.txt` and marked `noindex, nofollow`. No public admin signup exists. Staff accounts auto-logout after 30 minutes of inactivity.

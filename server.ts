@@ -17,27 +17,34 @@ import {
   selectDemoResponse,
 } from './server/ojasAiCore.ts';
 import { fetchGroundingData } from './server/firestoreGrounding.ts';
+import { createPlatformApiRouter } from './server/platformApi.ts';
 
 const PORT = Number(process.env.PORT ?? 3000);
 const IS_PROD = process.env.NODE_ENV === 'production';
 
 function getConfiguredApiKey(): string {
-  const aiKey = process.env.AI_API_KEY?.trim();
-  const geminiKey = process.env.GEMINI_API_KEY?.trim();
-  const candidate = aiKey || geminiKey || '';
-  if (
-    !candidate ||
-    candidate === 'MY_GEMINI_API_KEY' ||
-    candidate === 'MY_AI_API_KEY'
-  ) {
-    return '';
+  const geminiKey = process.env.GEMINI_API_KEY?.trim() ?? '';
+  const aiKey = process.env.AI_API_KEY?.trim() ?? '';
+  for (const candidate of [geminiKey, aiKey]) {
+    if (
+      candidate.length >= 16 &&
+      candidate !== 'MY_GEMINI_API_KEY' &&
+      candidate !== 'MY_AI_API_KEY'
+    ) {
+      return candidate;
+    }
   }
-  return candidate;
+  return '';
 }
 
+const VALID_MODEL_PATTERN = /^gemini-[a-z0-9.-]+$/i;
+
 function getConfiguredModel(): string {
-  const raw = process.env.AI_MODEL?.trim();
-  return raw || 'gemini-3.5-flash-lite';
+  const raw = process.env.AI_MODEL?.trim() ?? '';
+  if (raw && VALID_MODEL_PATTERN.test(raw)) {
+    return raw;
+  }
+  return 'gemini-3.5-flash-lite';
 }
 
 const rateLimiter = new SlidingWindowRateLimiter();
@@ -229,13 +236,60 @@ async function startServer(): Promise<void> {
         res.write(formatSseEvent({ type: 'done', followUps }));
         res.end();
       }
-    } catch {
+    } catch (err) {
+      // Log only non-sensitive error metadata (never API keys, prompts, or PII).
+      const status =
+        typeof err === 'object' && err !== null && 'status' in err
+          ? (err as { status?: unknown }).status
+          : undefined;
+      const errName = err instanceof Error ? err.name : 'UnknownError';
+      console.error(JSON.stringify({ event: 'ojas_ai_upstream_error', name: errName, status }));
+
       // Never leak raw provider error details to the client.
       if (!aborted) {
         res.write(formatSseEvent({ type: 'error', code: 'upstream_error' }));
         res.end();
       }
     }
+  });
+
+  // Health check endpoint
+  app.get('/api/health', (_req: Request, res: Response) => {
+    res.json({
+      status: 'ok',
+      region: 'asia-south1',
+      maintenanceMode: String(process.env.VITE_MAINTENANCE_MODE ?? '').toLowerCase() === 'true',
+      timestamp: new Date().toISOString(),
+    });
+  });
+
+  // Institutional platform API (validated, rate-limited, idempotent)
+  app.use('/api/platform', createPlatformApiRouter());
+
+  // Baseline & government-grade HTTP security headers
+  app.use((_req, res, next) => {
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    res.setHeader('Permissions-Policy', 'camera=(), microphone=(self), geolocation=(self)');
+    if (IS_PROD) {
+      res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
+      res.setHeader(
+        'Content-Security-Policy',
+        [
+          "default-src 'self'",
+          "base-uri 'self'",
+          "object-src 'none'",
+          "frame-ancestors 'none'",
+          "img-src 'self' data: https: blob:",
+          "font-src 'self' https://fonts.gstatic.com data:",
+          "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+          "script-src 'self' 'unsafe-inline' https://api.mapbox.com https://www.google.com https://www.gstatic.com",
+          "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebasestorage.app https://api.mapbox.com https://events.mapbox.com wss://*.firebaseio.com",
+          "worker-src 'self' blob:",
+        ].join('; '),
+      );
+    }
+    next();
   });
 
   if (!IS_PROD) {
@@ -247,10 +301,29 @@ async function startServer(): Promise<void> {
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');
-    app.use(express.static(distDir));
+    app.use(
+      '/assets',
+      express.static(path.join(distDir, 'assets'), {
+        maxAge: '365d',
+        immutable: true,
+      }),
+    );
+    app.use(
+      express.static(distDir, {
+        maxAge: '7d',
+        setHeaders: (res, filePath) => {
+          if (filePath.endsWith('index.html') || filePath.endsWith('sitemap.xml') || filePath.endsWith('robots.txt')) {
+            res.setHeader('Cache-Control', 'no-cache');
+          } else if (filePath.endsWith('.webp') || filePath.endsWith('.png') || filePath.endsWith('.svg') || filePath.endsWith('.jpg')) {
+            res.setHeader('Cache-Control', 'public, max-age=2592000');
+          }
+        },
+      }),
+    );
     app.use((_req, res) => {
       const indexHtml = path.join(distDir, 'index.html');
       if (fs.existsSync(indexHtml)) {
+        res.setHeader('Cache-Control', 'no-cache');
         res.sendFile(indexHtml);
       } else {
         res.status(404).send('Not found');

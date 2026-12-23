@@ -119,7 +119,7 @@ export function SafetyPage() {
         {/* Persistent high-contrast disclaimer banner */}
         <div
           role="alert"
-          className="mb-8 flex items-start gap-3 rounded-2xl border-2 border-brand-deep bg-brand-deep px-5 py-4 text-white"
+          className="mb-8 flex items-start gap-3 rounded-lg border-2 border-brand-deep bg-brand-deep px-5 py-4 text-white"
         >
           <AlertTriangle aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-gold" />
           <p className="font-sans text-sm sm:text-base font-medium leading-relaxed">
@@ -135,25 +135,25 @@ export function SafetyPage() {
         />
 
         {/* Official Emergency Contacts from DB */}
-        <section className="mt-10 rounded-2xl border border-hairline bg-white p-6 sm:p-8">
+        <section className="mt-10 rounded-lg border border-hairline bg-white p-6 sm:p-8">
           <h2 className="font-serif text-2xl font-medium text-brand-deep">
             {t('safetyPage.contactsTitle')}
           </h2>
 
           {loading ? (
             <div className="mt-5 space-y-3">
-              <div className="h-14 animate-pulse rounded-xl bg-ivory" />
-              <div className="h-14 animate-pulse rounded-xl bg-ivory" />
+              <div className="h-14 animate-pulse rounded-lg bg-ivory" />
+              <div className="h-14 animate-pulse rounded-lg bg-ivory" />
             </div>
           ) : error ? (
-            <div className="mt-5 rounded-xl border border-hairline bg-ivory p-5 text-center">
+            <div className="mt-5 rounded-lg border border-hairline bg-ivory p-5 text-center">
               <p className="font-sans text-sm text-ink-muted">{t('safetyPage.contactsError')}</p>
               <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-3">
                 {t('common.retry')}
               </Button>
             </div>
           ) : contacts.length === 0 ? (
-            <div className="mt-5 rounded-xl border border-dashed border-hairline bg-ivory/75 p-6 text-center">
+            <div className="mt-5 rounded-lg border border-dashed border-hairline bg-ivory/75 p-6 text-center">
               <Phone aria-hidden="true" className="mx-auto h-6 w-6 text-ink-subtle" />
               <p className="mt-3 font-serif text-lg font-medium text-brand-deep">
                 {t('safetyPage.contactsPlaceholder')}
@@ -203,7 +203,7 @@ export function SafetyPage() {
         </section>
 
         {/* Share My Location Tool */}
-        <section className="mt-8 rounded-2xl border border-hairline bg-white p-6 sm:p-8">
+        <section className="mt-8 rounded-lg border border-hairline bg-white p-6 sm:p-8">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <h2 className="font-serif text-2xl font-medium text-brand-deep">
@@ -237,7 +237,7 @@ export function SafetyPage() {
           )}
 
           {coords && (
-            <div className="mt-5 rounded-xl border border-gold/40 bg-ivory p-4">
+            <div className="mt-5 rounded-lg border border-gold/40 bg-ivory p-4">
               <p className="font-sans text-xs font-semibold tracking-wider text-saffron uppercase">
                 {t('safetyPage.coordinatesLabel')}
               </p>
@@ -275,7 +275,7 @@ export function SafetyPage() {
 
         {/* High-contrast service cards */}
         <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
-          <div className="rounded-2xl border border-hairline bg-white p-6">
+          <div className="rounded-lg border border-hairline bg-white p-6">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-blue-800">
               <Shield aria-hidden="true" className="h-5 w-5" />
             </span>
@@ -287,7 +287,7 @@ export function SafetyPage() {
             </p>
           </div>
 
-          <div className="flex flex-col rounded-2xl border border-hairline bg-white p-6">
+          <div className="flex flex-col rounded-lg border border-hairline bg-white p-6">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-red-50 text-red-700">
               <Hospital aria-hidden="true" className="h-5 w-5" />
             </span>
@@ -302,7 +302,7 @@ export function SafetyPage() {
             </Button>
           </div>
 
-          <div className="flex flex-col rounded-2xl border border-hairline bg-white p-6">
+          <div className="flex flex-col rounded-lg border border-hairline bg-white p-6">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-orange-50 text-saffron">
               <SearchCheck aria-hidden="true" className="h-5 w-5" />
             </span>
@@ -317,7 +317,7 @@ export function SafetyPage() {
             </Button>
           </div>
 
-          <div className="flex flex-col rounded-2xl border border-hairline bg-white p-6">
+          <div className="flex flex-col rounded-lg border border-hairline bg-white p-6">
             <span className="flex h-10 w-10 items-center justify-center rounded-full bg-purple-50 text-brand-deep">
               <UserSearch aria-hidden="true" className="h-5 w-5" />
             </span>

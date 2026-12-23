@@ -35,7 +35,7 @@ export function AdminLoadingState({ label = 'Loading records...' }: { label?: st
     <div
       role="status"
       aria-live="polite"
-      className="flex min-h-[240px] flex-col items-center justify-center rounded-xl border border-hairline bg-white px-6 py-12 text-center"
+      className="flex min-h-[240px] flex-col items-center justify-center rounded-lg border border-hairline bg-white px-6 py-12 text-center"
     >
       <Loader2 className="h-6 w-6 animate-spin text-brand" aria-hidden="true" />
       <p className="mt-3 text-sm font-medium text-ink-muted">{label}</p>
@@ -55,7 +55,7 @@ export function AdminEmptyState({
   icon?: ReactNode;
 }) {
   return (
-    <div className="flex min-h-[200px] flex-col items-center justify-center rounded-xl border border-dashed border-hairline bg-ivory/60 px-6 py-12 text-center">
+    <div className="flex min-h-[200px] flex-col items-center justify-center rounded-lg border border-dashed border-hairline bg-ivory/60 px-6 py-12 text-center">
       <div className="flex h-11 w-11 items-center justify-center rounded-full bg-ivory-warm text-ink-subtle">
         {icon ?? <Inbox className="h-5 w-5" aria-hidden="true" />}
       </div>
@@ -78,7 +78,7 @@ export function AdminErrorState({
   return (
     <div
       role="alert"
-      className="flex flex-col items-center justify-center rounded-xl border border-red-200 bg-red-50/70 px-6 py-10 text-center"
+      className="flex flex-col items-center justify-center rounded-lg border border-red-200 bg-red-50/70 px-6 py-10 text-center"
     >
       <AlertCircle className="h-6 w-6 text-red-700" aria-hidden="true" />
       <p className="mt-2.5 max-w-lg text-sm font-medium text-red-900">{message}</p>

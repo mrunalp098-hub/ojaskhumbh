@@ -67,7 +67,7 @@ export function DiscoverPage() {
               {Array.from({ length: 5 }).map((_, idx) => (
                 <div
                   key={idx}
-                  className="overflow-hidden rounded-2xl border border-hairline bg-white"
+                  className="overflow-hidden rounded-lg border border-hairline bg-white"
                 >
                   <div className="aspect-[4/3] animate-pulse bg-ivory" />
                   <div className="space-y-3 p-6">
@@ -79,14 +79,14 @@ export function DiscoverPage() {
               ))}
             </div>
           ) : error ? (
-            <div className="rounded-2xl border border-hairline bg-white px-6 py-14 text-center">
+            <div className="rounded-lg border border-hairline bg-white px-6 py-14 text-center">
               <p className="font-sans text-sm text-ink-muted">{t('discoverPage.errorBody')}</p>
               <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-5">
                 {t('common.retry')}
               </Button>
             </div>
           ) : destinations.length === 0 ? (
-            <div className="flex flex-col items-center rounded-2xl border border-dashed border-hairline bg-white/80 px-6 py-16 text-center">
+            <div className="flex flex-col items-center rounded-lg border border-dashed border-hairline bg-white/80 px-6 py-16 text-center">
               <Compass aria-hidden="true" className="h-8 w-8 text-ink-subtle" />
               <h2 className="mt-4 font-serif text-2xl font-medium text-brand-deep">
                 {t('discoverPage.emptyTitle')}
@@ -106,7 +106,7 @@ export function DiscoverPage() {
                   <Link
                     key={dest.slug}
                     to={`/discover/${dest.slug}`}
-                    className="group flex flex-col overflow-hidden rounded-2xl border border-hairline bg-white transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron"
+                    className="group flex flex-col overflow-hidden rounded-lg border border-hairline bg-white transition-all duration-300 hover:-translate-y-1 hover:border-gold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron"
                   >
                     <div className="relative aspect-[4/3] w-full overflow-hidden bg-brand-deep/5">
                       {imageUrl ? (

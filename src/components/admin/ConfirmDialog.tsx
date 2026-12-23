@@ -39,7 +39,7 @@ export function ConfirmDialog({
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-center justify-center bg-ink/50 p-4 backdrop-blur-[2px]"
+      className="fixed inset-0 z-[70] flex items-center justify-center bg-ink/50 p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby={titleId}
@@ -47,7 +47,7 @@ export function ConfirmDialog({
         if (e.target === e.currentTarget && !loading) onCancel();
       }}
     >
-      <div className="w-full max-w-md rounded-xl border border-hairline bg-white p-6 shadow-xl">
+      <div className="w-full max-w-md rounded-lg border border-hairline bg-white p-6">
         <div className="flex items-start justify-between gap-4">
           <div className="flex items-start gap-3">
             {variant === 'danger' && (

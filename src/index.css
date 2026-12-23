@@ -1,23 +1,33 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand: #3b1f6b;
-  --color-brand-deep: #29134d;
-  --color-brand-soft: #53328a;
-  --color-saffron: #c95f1d;
-  --color-saffron-hover: #ad4e13;
-  --color-saffron-muted: #e07b39;
-  --color-gold: #b8924a;
-  --color-gold-light: #d7b97c;
-  --color-ivory: #faf8f3;
-  --color-ivory-warm: #f3eee3;
-  --color-ink: #1e1a24;
-  --color-ink-muted: #564f61;
-  --color-ink-subtle: #6e6678;
-  --color-hairline: #e4ddd0;
+  /* Solid Institutional Palette: Midnight Navy Blue, Orange, Black & White */
+  --color-brand: #0b2545;
+  --color-brand-deep: #061529;
+  --color-brand-soft: #133b6b;
+  --color-saffron: #f97316;
+  --color-saffron-hover: #ea580c;
+  --color-saffron-muted: #f97316;
+  --color-gold: #f97316;
+  --color-gold-light: #f4f7fa;
+  --color-ivory: #f4f7fa;
+  --color-ivory-warm: #e8eef5;
+  --color-surface: #ffffff;
+  --color-ink: #0a0d12;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #475569;
+  --color-hairline: #cbd5e1;
 
-  --font-serif: "Playfair Display", "Noto Serif", Georgia, "Times New Roman", serif;
+  /* Semantic Status Colors (Solid Only) */
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+  --color-info: #1d4ed8;
+
+  /* Consistent Typography & 8px Radius Token */
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --radius-card: 8px;
 }
 
 @layer base {
@@ -25,6 +35,11 @@
     scroll-behavior: smooth;
     font-family: var(--font-sans);
     background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  body {
+    background-color: var(--color-surface);
     color: var(--color-ink);
   }
 
@@ -38,12 +53,35 @@
 
   :focus-visible {
     outline: 2px solid var(--color-saffron);
-    outline-offset: 3px;
+    outline-offset: 2px;
+  }
+}
+
+/* Institutional print styling for report exports */
+@media print {
+  header,
+  footer,
+  aside,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1f2328 !important;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

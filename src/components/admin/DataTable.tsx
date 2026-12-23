@@ -92,7 +92,7 @@ export function DataTable<T>({
   }
 
   return (
-    <div className="overflow-hidden rounded-xl border border-hairline bg-white">
+    <div className="overflow-hidden rounded-lg border border-hairline bg-white">
       <div className="overflow-x-auto">
         <table className="min-w-full divide-y divide-hairline text-left text-sm">
           <thead className="bg-ivory-warm/70">

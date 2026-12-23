@@ -15,7 +15,7 @@ import { filterCountries, getCountryOptions } from '../../lib/countries';
 import { useLanguage } from '../../i18n/useLanguage';
 
 const CONTROL_BASE =
-  'w-full rounded-xl border border-hairline bg-white px-4 py-3 font-sans text-sm text-ink placeholder:text-ink-subtle/70 transition-colors duration-150 focus:border-brand focus:outline-none focus:ring-2 focus:ring-saffron/30 disabled:cursor-not-allowed disabled:bg-ivory-warm/70 disabled:opacity-70';
+  'w-full rounded-lg border border-hairline bg-white px-4 py-3 font-sans text-sm text-ink placeholder:text-ink-subtle/70 transition-colors duration-150 focus:border-brand focus:outline-none focus:ring-2 focus:ring-saffron/30 disabled:cursor-not-allowed disabled:bg-ivory-warm/70 disabled:opacity-70';
 
 const CONTROL_ERROR = 'border-red-500 focus:border-red-600 focus:ring-red-200';
 
@@ -109,7 +109,7 @@ export function MultiSelectTags({
       id={id}
       role="group"
       aria-invalid={hasError || undefined}
-      className={`flex flex-wrap gap-2 rounded-xl border p-3 ${
+      className={`flex flex-wrap gap-2 rounded-lg border p-3 ${
         hasError ? 'border-red-500 bg-red-50/20' : 'border-hairline bg-ivory/60'
       }`}
     >
@@ -123,7 +123,7 @@ export function MultiSelectTags({
             onClick={() => toggle(opt.value)}
             className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1.5 font-sans text-xs sm:text-[13px] font-medium transition-all duration-150 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron ${
               selected
-                ? 'border-brand bg-brand text-white shadow-xs'
+                ? 'border-brand bg-brand text-white'
                 : 'border-hairline bg-white text-ink-muted hover:border-brand/40 hover:text-brand-deep'
             }`}
           >
@@ -209,7 +209,7 @@ export function SearchableCountrySelect({
       </button>
 
       {open && (
-        <div className="absolute left-0 right-0 z-30 mt-2 overflow-hidden rounded-xl border border-hairline bg-white shadow-lg">
+        <div className="absolute left-0 right-0 z-30 mt-2 overflow-hidden rounded-lg border border-hairline bg-white">
           <div className="relative border-b border-hairline p-2.5">
             <Search
               aria-hidden="true"
@@ -277,7 +277,7 @@ export const ConsentCheckbox = forwardRef<HTMLInputElement, ConsentCheckboxProps
       <div className={`flex flex-col gap-1.5 ${className}`}>
         <label
           htmlFor={id}
-          className={`flex items-start gap-3 rounded-xl border p-4 cursor-pointer transition-colors ${
+          className={`flex items-start gap-3 rounded-lg border p-4 cursor-pointer transition-colors ${
             translatedError
               ? 'border-red-500 bg-red-50/30'
               : 'border-hairline bg-ivory/60 hover:border-brand/30'
@@ -345,7 +345,7 @@ export function FormErrorBanner({ message }: FormErrorBannerProps) {
   return (
     <div
       role="alert"
-      className="flex items-start gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-red-900"
+      className="flex items-start gap-3 rounded-lg border border-red-200 bg-red-50 p-4 text-red-900"
     >
       <AlertCircle aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-red-700" />
       <div className="font-sans text-sm leading-relaxed">

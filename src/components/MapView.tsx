@@ -43,8 +43,8 @@ export interface MapViewProps {
 
 const PUBLIC_MAPBOX_TOKEN = (() => {
   const raw = (import.meta.env.VITE_MAPBOX_TOKEN ?? '').trim();
-  // Never accept secret tokens (sk.*) on the client.
-  if (!raw || raw.startsWith('sk.')) return '';
+  // Accept only real public Mapbox tokens (pk.*); reject secret (sk.*) or placeholder values.
+  if (!raw || !raw.startsWith('pk.') || raw.length < 20) return '';
   return raw;
 })();
 
@@ -97,7 +97,7 @@ export function MapView({
       <div
         role="region"
         aria-label={t('map.notConfiguredTitle')}
-        className={`flex flex-col items-center justify-center rounded-2xl border border-dashed border-hairline bg-white/95 px-6 py-10 text-center ${
+        className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-hairline bg-white px-6 py-10 text-center ${
           compact ? 'min-h-[220px]' : 'h-auto min-h-[260px] py-12'
         }`}
       >
@@ -135,7 +135,7 @@ export function MapView({
   if (compact && locatedPlaces.length === 0) {
     return (
       <div
-        className={`flex flex-col items-center justify-center rounded-2xl border border-dashed border-hairline bg-white/90 px-6 py-10 text-center ${className}`}
+        className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-hairline bg-white/90 px-6 py-10 text-center ${className}`}
       >
         <Compass aria-hidden="true" className="h-6 w-6 text-ink-subtle" />
         <p className="mt-3 font-sans text-sm text-ink-muted">{t('map.coordinatesComingSoon')}</p>
@@ -144,7 +144,7 @@ export function MapView({
   }
 
   return (
-    <div className={`relative overflow-hidden rounded-2xl border border-hairline bg-ivory ${className}`}>
+    <div className={`relative overflow-hidden rounded-lg border border-hairline bg-ivory ${className}`}>
       <Map
         {...viewState}
         onMove={(evt) => setViewState(evt.viewState)}
@@ -159,7 +159,7 @@ export function MapView({
           <Marker latitude={userLocation.latitude} longitude={userLocation.longitude} anchor="center">
             <div
               title={t('map.yourLocation')}
-              className="flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-saffron shadow-md"
+              className="flex h-5 w-5 items-center justify-center rounded-full border-2 border-white bg-saffron"
             >
               <span className="h-2 w-2 rounded-full bg-white" />
             </div>
@@ -186,7 +186,7 @@ export function MapView({
                     }))
                   }
                   aria-label={t('map.clusterLabel', { count: node.items.length })}
-                  className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-white bg-brand-deep font-sans text-xs font-semibold text-white shadow-md transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron"
+                  className="flex h-9 w-9 items-center justify-center rounded-full border-2 border-white bg-brand-deep font-sans text-xs font-semibold text-white transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron"
                 >
                   {node.items.length}
                 </button>
@@ -209,7 +209,7 @@ export function MapView({
                 type="button"
                 onClick={() => setActivePlace(place)}
                 aria-label={place.name}
-                className={`flex h-9 w-9 items-center justify-center rounded-full border-2 border-white text-white shadow-md transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron ${
+                className={`flex h-9 w-9 items-center justify-center rounded-full border-2 border-white text-white transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-saffron ${
                   isSelected ? 'scale-115 ring-2 ring-saffron' : 'hover:scale-105'
                 }`}
                 style={{ backgroundColor: meta.pinColor }}

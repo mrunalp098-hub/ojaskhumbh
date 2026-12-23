@@ -86,7 +86,7 @@ export function VolunteerTrackPage() {
         <form
           onSubmit={handleSubmit(onSubmit)}
           noValidate
-          className="mt-10 rounded-2xl border border-hairline bg-white p-6 sm:p-8 shadow-xs space-y-5"
+          className="mt-10 rounded-lg border border-hairline bg-white p-6 sm:p-8 space-y-5"
         >
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             <FormField
@@ -138,7 +138,7 @@ export function VolunteerTrackPage() {
         {result && (
           <section
             aria-live="polite"
-            className="mt-8 rounded-2xl border border-hairline bg-white p-6 sm:p-8 shadow-xs"
+            className="mt-8 rounded-lg border border-hairline bg-white p-6 sm:p-8"
           >
             <div className="flex flex-wrap items-baseline justify-between gap-4 border-b border-hairline pb-5">
               <div>
@@ -189,7 +189,7 @@ export function VolunteerTrackPage() {
                   return (
                     <li
                       key={step}
-                      className={`flex items-center gap-3 rounded-xl border p-3.5 ${
+                      className={`flex items-center gap-3 rounded-lg border p-3.5 ${
                         isCurrent && isStepRejected
                           ? 'border-red-300 bg-red-50 text-red-900'
                           : isCurrent || completed

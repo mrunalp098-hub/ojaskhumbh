@@ -36,7 +36,7 @@ import type {
 } from '../../types/database';
 import { aggregateByDay, aggregateCounts, isWithinDateRange } from '../../utils/adminUtils';
 
-const CHART_COLORS = ['#3b1f6b', '#c95f1d', '#b8924a', '#53328a', '#2f6f5e', '#6e6678'];
+const CHART_COLORS = ['#0B2545', '#F97316', '#15803D', '#1D4ED8', '#0A0D12', '#475569'];
 
 function ChartCard({
   title,
@@ -50,14 +50,14 @@ function ChartCard({
   children: React.ReactNode;
 }) {
   return (
-    <div className="rounded-xl border border-hairline bg-white p-5">
+    <div className="rounded-lg border border-hairline bg-white p-5">
       <h2 className="font-serif text-lg font-semibold text-ink">{title}</h2>
       {subtitle && <p className="mt-0.5 text-xs text-ink-subtle">{subtitle}</p>}
       <div className="mt-4 h-[260px] w-full">
         {hasData ? (
           children
         ) : (
-          <div className="flex h-full items-center justify-center rounded-lg border border-dashed border-hairline bg-ivory/40 px-4 text-center text-xs text-ink-subtle">
+          <div className="flex h-full items-center justify-center rounded-lg border border-dashed border-hairline bg-ivory px-4 text-center text-xs text-ink-subtle">
             No records in the selected date range yet.
           </div>
         )}
@@ -142,7 +142,7 @@ export function AdminAnalyticsPage() {
     <div className="space-y-6">
       <AdminPageHeader
         title="Analytics"
-        description="Generated strictly from live OJAS 360 database records. Zero third-party tracking."
+        description="Generated strictly from live OjasKumbh 360 database records. Zero third-party tracking."
         actions={
           <button
             type="button"
@@ -156,7 +156,7 @@ export function AdminAnalyticsPage() {
         }
       />
 
-      <div className="flex flex-wrap items-end gap-3 rounded-xl border border-hairline bg-white p-4">
+      <div className="flex flex-wrap items-end gap-3 rounded-lg border border-hairline bg-white p-4">
         <div>
           <label htmlFor="an-from" className="mb-1 block text-[11px] font-semibold uppercase tracking-wider text-ink-subtle">
             From Date
@@ -166,7 +166,7 @@ export function AdminAnalyticsPage() {
             type="date"
             value={fromDate}
             onChange={(e) => setFromDate(e.target.value)}
-            className="rounded-lg border border-hairline bg-ivory/40 px-3 py-1.5 text-xs"
+            className="rounded-lg border border-hairline bg-ivory px-3 py-1.5 text-xs"
           />
         </div>
         <div>
@@ -178,7 +178,7 @@ export function AdminAnalyticsPage() {
             type="date"
             value={toDate}
             onChange={(e) => setToDate(e.target.value)}
-            className="rounded-lg border border-hairline bg-ivory/40 px-3 py-1.5 text-xs"
+            className="rounded-lg border border-hairline bg-ivory px-3 py-1.5 text-xs"
           />
         </div>
         {(fromDate || toDate) && (
@@ -204,11 +204,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Registrations Over Time" subtitle={`${filteredVisitors.length} total`} hasData={regSeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={regSeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Line type="monotone" dataKey="count" stroke="#3b1f6b" strokeWidth={2.5} dot={{ r: 3 }} />
+                <Line type="monotone" dataKey="count" stroke="#0B2545" strokeWidth={2.5} dot={{ r: 3 }} />
               </LineChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -216,11 +216,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Volunteer Applications by Category" subtitle={`${filteredVolunteers.length} total`} hasData={volCategorySeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={volCategorySeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#c95f1d" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="count" fill="#F97316" />
               </BarChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -241,11 +241,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Top Visitor Countries" subtitle={`${filteredProfiles.length} profiles`} hasData={countrySeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={countrySeries} layout="vertical" margin={{ left: 20 }}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis type="number" allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
-                <YAxis type="category" dataKey="label" width={95} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis type="number" allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
+                <YAxis type="category" dataKey="label" width={95} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#3b1f6b" radius={[0, 6, 6, 0]} />
+                <Bar dataKey="count" fill="#0B2545" />
               </BarChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -253,11 +253,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Visitor Interests" hasData={interestSeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={interestSeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 10, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 10, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#b8924a" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="count" fill="#EA580C" />
               </BarChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -265,11 +265,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Partnership Inquiries by Category" subtitle={`${filteredInquiries.length} total`} hasData={inquiryCategorySeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={inquiryCategorySeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 10, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 10, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#53328a" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="count" fill="#1D4ED8" />
               </BarChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -277,11 +277,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Support Requests by Type" subtitle={`${filteredSupport.length} total`} hasData={supportTypeSeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={supportTypeSeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Bar dataKey="count" fill="#2f6f5e" radius={[6, 6, 0, 0]} />
+                <Bar dataKey="count" fill="#15803D" />
               </BarChart>
             </ResponsiveContainer>
           </ChartCard>
@@ -289,11 +289,11 @@ export function AdminAnalyticsPage() {
           <ChartCard title="Support Requests Over Time" hasData={supportTimeSeries.length > 0}>
             <ResponsiveContainer width="100%" height="100%">
               <LineChart data={supportTimeSeries}>
-                <CartesianGrid strokeDasharray="3 3" stroke="#e4ddd0" />
-                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#564f61' }} />
-                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#564f61' }} />
+                <CartesianGrid strokeDasharray="3 3" stroke="#CBD5E1" />
+                <XAxis dataKey="label" tick={{ fontSize: 11, fill: '#0A0D12' }} />
+                <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: '#0A0D12' }} />
                 <Tooltip />
-                <Line type="monotone" dataKey="count" stroke="#c95f1d" strokeWidth={2.5} dot={{ r: 3 }} />
+                <Line type="monotone" dataKey="count" stroke="#F97316" strokeWidth={2.5} dot={{ r: 3 }} />
               </LineChart>
             </ResponsiveContainer>
           </ChartCard>

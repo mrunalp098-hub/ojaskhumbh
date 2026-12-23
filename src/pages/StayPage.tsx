@@ -84,7 +84,7 @@ export function StayPage() {
         />
 
         {/* Filters */}
-        <div className="mt-10 grid grid-cols-1 gap-4 rounded-2xl border border-hairline bg-white p-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 rounded-lg border border-hairline bg-white p-5 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <label htmlFor="stay-type" className="block font-sans text-xs font-semibold tracking-wider text-brand-deep uppercase">
               {t('stayPage.typeLabel')}
@@ -93,7 +93,7 @@ export function StayPage() {
               id="stay-type"
               value={typeFilter}
               onChange={(e) => setTypeFilter(e.target.value as 'all' | AccommodationType)}
-              className="mt-2 w-full rounded-xl border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
+              className="mt-2 w-full rounded-lg border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
             >
               <option value="all">{t('stayPage.typeAll')}</option>
               <option value="hotel">{t('stayPage.typeHotel')}</option>
@@ -110,7 +110,7 @@ export function StayPage() {
               id="stay-area"
               value={areaFilter}
               onChange={(e) => setAreaFilter(e.target.value)}
-              className="mt-2 w-full rounded-xl border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
+              className="mt-2 w-full rounded-lg border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
             >
               <option value="all">{t('stayPage.areaAll')}</option>
               {areas.map((area) => (
@@ -130,7 +130,7 @@ export function StayPage() {
                 id="stay-price"
                 value={priceFilter}
                 onChange={(e) => setPriceFilter(e.target.value)}
-                className="mt-2 w-full rounded-xl border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
+                className="mt-2 w-full rounded-lg border border-hairline bg-ivory px-3.5 py-2.5 font-sans text-sm text-brand-deep focus:border-saffron focus:outline-none"
               >
                 <option value="all">{t('stayPage.priceAll')}</option>
                 {priceRanges.map((range) => (
@@ -148,18 +148,18 @@ export function StayPage() {
           {loading ? (
             <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {Array.from({ length: 3 }).map((_, idx) => (
-                <div key={idx} className="h-52 animate-pulse rounded-2xl border border-hairline bg-white" />
+                <div key={idx} className="h-52 animate-pulse rounded-lg border border-hairline bg-white" />
               ))}
             </div>
           ) : error ? (
-            <div className="rounded-2xl border border-hairline bg-white px-6 py-14 text-center">
+            <div className="rounded-lg border border-hairline bg-white px-6 py-14 text-center">
               <p className="font-sans text-sm text-ink-muted">{t('stayPage.errorBody')}</p>
               <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-5">
                 {t('common.retry')}
               </Button>
             </div>
           ) : filtered.length === 0 ? (
-            <div className="flex flex-col items-center rounded-2xl border border-dashed border-hairline bg-white/80 px-6 py-16 text-center">
+            <div className="flex flex-col items-center rounded-lg border border-dashed border-hairline bg-white/80 px-6 py-16 text-center">
               <BedDouble aria-hidden="true" className="h-8 w-8 text-ink-subtle" />
               <h2 className="mt-4 font-serif text-2xl font-medium text-brand-deep">
                 {t('stayPage.emptyTitle')}
@@ -195,7 +195,7 @@ export function StayPage() {
                 return (
                   <article
                     key={item.id}
-                    className="flex flex-col rounded-2xl border border-hairline bg-white p-6"
+                    className="flex flex-col rounded-lg border border-hairline bg-white p-6"
                   >
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-sans text-xs font-medium tracking-[0.12em] text-saffron uppercase">

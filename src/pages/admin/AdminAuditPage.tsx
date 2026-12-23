@@ -109,7 +109,7 @@ export function AdminAuditPage() {
     <div className="space-y-6">
       <AdminPageHeader
         title="Audit Log"
-        description="Read-only, append-only record of administrative actions across OJAS 360."
+        description="Read-only, append-only record of administrative actions across OjasKumbh 360."
         actions={
           <button
             type="button"
@@ -123,7 +123,7 @@ export function AdminAuditPage() {
         }
       />
 
-      <div className="grid gap-3 rounded-xl border border-hairline bg-white p-4 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-3 rounded-lg border border-hairline bg-white p-4 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative">
           <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-subtle" />
           <input

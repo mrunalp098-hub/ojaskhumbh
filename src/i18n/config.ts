@@ -1,95 +1,79 @@
-import i18n, { type Resource } from 'i18next';
+import i18n from 'i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 import { initReactI18next } from 'react-i18next';
 import enTranslation from '../locales/en/translation.json';
-import frTranslation from '../locales/fr/translation.json';
-import deTranslation from '../locales/de/translation.json';
-import esTranslation from '../locales/es/translation.json';
-import itTranslation from '../locales/it/translation.json';
-import ptTranslation from '../locales/pt/translation.json';
-import nlTranslation from '../locales/nl/translation.json';
-import ruTranslation from '../locales/ru/translation.json';
-import ukTranslation from '../locales/uk/translation.json';
-import plTranslation from '../locales/pl/translation.json';
-import elTranslation from '../locales/el/translation.json';
-import svTranslation from '../locales/sv/translation.json';
-import noTranslation from '../locales/no/translation.json';
-import daTranslation from '../locales/da/translation.json';
-import fiTranslation from '../locales/fi/translation.json';
-import csTranslation from '../locales/cs/translation.json';
-import roTranslation from '../locales/ro/translation.json';
-import huTranslation from '../locales/hu/translation.json';
-import trTranslation from '../locales/tr/translation.json';
-import hrTranslation from '../locales/hr/translation.json';
-import srTranslation from '../locales/sr/translation.json';
-import bgTranslation from '../locales/bg/translation.json';
 import {
   DEFAULT_LANGUAGE,
   LANGUAGE_CODES,
   LANGUAGE_STORAGE_KEY,
-  findMissingTranslationKeys,
   normalizeLanguageCode,
   type LanguageCode,
 } from './languages';
 
-const TRANSLATION_BUNDLES: Record<LanguageCode, Record<string, unknown>> = {
-  en: enTranslation,
-  fr: frTranslation,
-  de: deTranslation,
-  es: esTranslation,
-  it: itTranslation,
-  pt: ptTranslation,
-  nl: nlTranslation,
-  ru: ruTranslation,
-  uk: ukTranslation,
-  pl: plTranslation,
-  el: elTranslation,
-  sv: svTranslation,
-  no: noTranslation,
-  da: daTranslation,
-  fi: fiTranslation,
-  cs: csTranslation,
-  ro: roTranslation,
-  hu: huTranslation,
-  tr: trTranslation,
-  hr: hrTranslation,
-  sr: srTranslation,
-  bg: bgTranslation,
+type LocaleModule = { default: Record<string, unknown> };
+
+const localeLoaders = import.meta.glob<LocaleModule>('../locales/*/translation.json');
+
+const loadedBundles: Partial<Record<LanguageCode, Record<string, unknown>>> = {
+  en: enTranslation as Record<string, unknown>,
 };
 
-const resources: Resource = Object.fromEntries(
-  LANGUAGE_CODES.map((code) => [code, { translation: TRANSLATION_BUNDLES[code] }]),
-);
+export async function loadTranslationBundle(code: LanguageCode): Promise<Record<string, unknown>> {
+  const cached = loadedBundles[code];
+  if (cached) return cached;
+
+  const loader = localeLoaders[`../locales/${code}/translation.json`];
+  if (!loader) return loadedBundles.en ?? {};
+
+  const mod = await loader();
+  const bundle = mod.default ?? {};
+  loadedBundles[code] = bundle;
+  if (!i18n.hasResourceBundle(code, 'translation')) {
+    i18n.addResourceBundle(code, 'translation', bundle, true, true);
+  }
+  return bundle;
+}
+
+export async function loadAllTranslationBundles(): Promise<Record<LanguageCode, Record<string, unknown>>> {
+  await Promise.all(LANGUAGE_CODES.map((code) => loadTranslationBundle(code)));
+  return loadedBundles as Record<LanguageCode, Record<string, unknown>>;
+}
 
 function syncDocumentLanguage(code: string) {
   if (typeof document === 'undefined') return;
   const normalized = normalizeLanguageCode(code);
   document.documentElement.lang = normalized;
   document.documentElement.dir = 'ltr';
+
+  const ogLocale = document.querySelector('meta[property="og:locale"]');
+  if (ogLocale) ogLocale.setAttribute('content', normalized);
 }
 
-function runDevMissingKeyCheck() {
-  if (!import.meta.env.DEV) return;
-  for (const code of LANGUAGE_CODES) {
-    if (code === DEFAULT_LANGUAGE) continue;
-    const missing = findMissingTranslationKeys(
-      TRANSLATION_BUNDLES[DEFAULT_LANGUAGE],
-      TRANSLATION_BUNDLES[code],
-    );
-    if (missing.length > 0) {
-      console.warn(
-        `[i18n] Missing ${missing.length} translation key(s) in "${code}":`,
-        missing,
-      );
-    }
-  }
-}
+const initialDetected =
+  typeof window !== 'undefined'
+    ? normalizeLanguageCode(
+        window.localStorage.getItem(LANGUAGE_STORAGE_KEY) ||
+          window.navigator.language ||
+          DEFAULT_LANGUAGE,
+      )
+    : DEFAULT_LANGUAGE;
+
+const originalChangeLanguage = i18n.changeLanguage.bind(i18n);
+
+i18n.changeLanguage = async (lng?: string, callback?: Parameters<typeof originalChangeLanguage>[1]) => {
+  const normalized = normalizeLanguageCode(lng);
+  await loadTranslationBundle(normalized);
+  return originalChangeLanguage(normalized, callback);
+};
 
 void i18n
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
-    resources,
+    resources: {
+      en: { translation: enTranslation },
+    },
+    lng: DEFAULT_LANGUAGE,
     supportedLngs: [...LANGUAGE_CODES],
     nonExplicitSupportedLngs: true,
     load: 'languageOnly',
@@ -106,14 +90,17 @@ void i18n
       convertDetectedLanguage: (lng: string) => normalizeLanguageCode(lng),
     },
   })
-  .then(() => {
-    syncDocumentLanguage(i18n.resolvedLanguage ?? i18n.language);
-    runDevMissingKeyCheck();
+  .then(async () => {
+    syncDocumentLanguage(initialDetected);
+    if (initialDetected !== DEFAULT_LANGUAGE) {
+      await loadTranslationBundle(initialDetected);
+      await originalChangeLanguage(initialDetected);
+    }
   });
 
 i18n.on('languageChanged', (lng: string) => {
   syncDocumentLanguage(lng);
 });
 
-export { TRANSLATION_BUNDLES };
+export { enTranslation };
 export default i18n;

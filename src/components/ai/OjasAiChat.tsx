@@ -486,8 +486,8 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
     <div
       className={`flex flex-col overflow-hidden bg-white ${
         mode === 'page'
-          ? 'min-h-[490px] max-h-[calc(100dvh-18rem)] rounded-2xl border border-hairline shadow-sm'
-          : 'h-full rounded-2xl border border-hairline shadow-2xl'
+          ? 'min-h-[490px] max-h-[calc(100dvh-18rem)] rounded-lg border border-hairline'
+          : 'h-full rounded-lg border border-hairline'
       }`}
     >
       {/* Top Bar */}
@@ -624,7 +624,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
                       type="button"
                       disabled={isStreaming}
                       onClick={() => void sendMessage(suggestion)}
-                      className="rounded-xl border border-hairline bg-white px-3.5 py-2.5 text-left text-xs leading-snug text-ink transition-colors hover:border-gold hover:bg-ivory-warm disabled:opacity-50 sm:text-[13px]"
+                      className="rounded-lg border border-hairline bg-white px-3.5 py-2.5 text-left text-xs leading-snug text-ink transition-colors hover:border-gold hover:bg-ivory-warm disabled:opacity-50 sm:text-[13px]"
                     >
                       {suggestion}
                     </button>
@@ -638,7 +638,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
             if (message.role === 'user') {
               return (
                 <div key={message.id} className="flex justify-end">
-                  <div className="max-w-[85%] rounded-2xl rounded-br-sm bg-brand-deep px-4 py-3 text-sm leading-relaxed text-white shadow-xs">
+                  <div className="max-w-[85%] rounded-lg rounded-br-sm bg-brand-deep px-4 py-3 text-sm leading-relaxed text-white">
                     <span className="sr-only">{t('ai.youLabel')}: </span>
                     <p className="whitespace-pre-wrap break-words">{message.content}</p>
                   </div>
@@ -662,7 +662,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
 
             return (
               <div key={message.id} className="flex flex-col items-start gap-2">
-                <div className="w-full max-w-[92%] rounded-2xl rounded-bl-sm border border-hairline bg-white px-4 py-3 shadow-xs">
+                <div className="w-full max-w-[92%] rounded-lg rounded-bl-sm border border-hairline bg-white px-4 py-3">
                   <span className="sr-only">{t('ai.assistantLabel')}: </span>
 
                   {message.errorCode ? (
@@ -751,7 +751,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
                           key={followUp}
                           type="button"
                           onClick={() => void sendMessage(followUp)}
-                          className="rounded-xl border border-gold/50 bg-white px-3 py-1.5 text-left text-xs text-brand-deep transition-colors hover:bg-ivory-warm"
+                          className="rounded-lg border border-gold/50 bg-white px-3 py-1.5 text-left text-xs text-brand-deep transition-colors hover:bg-ivory-warm"
                         >
                           {followUp}
                         </button>
@@ -795,7 +795,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
               }}
               onKeyDown={handleKeyDown}
               placeholder={t('ai.inputPlaceholder')}
-              className={`max-h-28 w-full resize-none rounded-xl border border-hairline bg-ivory/60 px-3.5 text-ink placeholder:text-ink-subtle focus:border-brand focus:bg-white focus:outline-none ${
+              className={`max-h-28 w-full resize-none rounded-lg border border-hairline bg-ivory/60 px-3.5 text-ink placeholder:text-ink-subtle focus:border-brand focus:bg-white focus:outline-none ${
                 mode === 'widget'
                   ? 'min-h-[54px] py-2 text-xs leading-[1.4]'
                   : 'min-h-[44px] py-2.5 text-sm leading-snug'
@@ -810,7 +810,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
               disabled={isStreaming}
               aria-label={isListening ? t('ai.stopListening') : t('ai.listen')}
               title={isListening ? t('ai.stopListening') : t('ai.listen')}
-              className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border transition-colors ${
+              className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border transition-colors ${
                 isListening
                   ? 'border-saffron bg-saffron/10 text-saffron'
                   : 'border-hairline bg-ivory text-brand-deep hover:border-gold hover:bg-ivory-warm'
@@ -825,7 +825,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
               type="button"
               onClick={handleStop}
               aria-label={t('ai.stop')}
-              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-xl bg-saffron px-4 text-xs font-medium text-white transition-colors hover:bg-saffron-hover"
+              className="inline-flex h-11 shrink-0 items-center gap-1.5 rounded-lg bg-saffron px-4 text-xs font-medium text-white transition-colors hover:bg-saffron-hover"
             >
               <Square className="h-3.5 w-3.5 fill-current" />
               <span>{t('ai.stop')}</span>
@@ -835,7 +835,7 @@ export function OjasAiChat({ mode, onClose }: OjasAiChatProps) {
               type="submit"
               aria-label={t('ai.send')}
               disabled={!inputValue.trim()}
-              className="inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-xl bg-brand-deep px-4 text-xs font-medium text-white transition-colors hover:bg-brand disabled:opacity-45"
+              className="inline-flex h-11 shrink-0 items-center justify-center gap-1.5 rounded-lg bg-brand-deep px-4 text-xs font-medium text-white transition-colors hover:bg-brand disabled:opacity-45"
             >
               <Send className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">{t('ai.send')}</span>

@@ -73,7 +73,7 @@ export function TransportPage() {
             <section
               key={id}
               id={id}
-              className="flex flex-col rounded-2xl border border-hairline bg-white p-6 scroll-mt-28"
+              className="flex flex-col rounded-lg border border-hairline bg-white p-6 scroll-mt-28"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-ivory text-brand-deep">
@@ -100,11 +100,11 @@ export function TransportPage() {
 
           {loading ? (
             <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
-              <div className="h-24 animate-pulse rounded-2xl border border-hairline bg-white" />
-              <div className="h-24 animate-pulse rounded-2xl border border-hairline bg-white" />
+              <div className="h-24 animate-pulse rounded-lg border border-hairline bg-white" />
+              <div className="h-24 animate-pulse rounded-lg border border-hairline bg-white" />
             </div>
           ) : error ? (
-            <div className="mt-6 rounded-2xl border border-hairline bg-white p-6 text-center">
+            <div className="mt-6 rounded-lg border border-hairline bg-white p-6 text-center">
               <p className="font-sans text-sm text-ink-muted">{t('transportPage.errorBody')}</p>
               <Button type="button" variant="secondary" size="sm" onClick={load} className="mt-4">
                 {t('common.retry')}
@@ -117,7 +117,7 @@ export function TransportPage() {
           ) : (
             <div className="mt-6 grid grid-cols-1 gap-5 md:grid-cols-2">
               {hubs.map((hub) => (
-                <article key={hub.id} className="rounded-2xl border border-hairline bg-white p-5">
+                <article key={hub.id} className="rounded-lg border border-hairline bg-white p-5">
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="flex items-center gap-2.5">
                       <CategoryIcon category={hub.category} className="h-4 w-4 text-saffron" />
